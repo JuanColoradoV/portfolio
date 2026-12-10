@@ -1,3 +1,7 @@
 .impeccable/
 .DS_Store
 .claude/
+
+# backups
+*.bak
+*.bak-*
