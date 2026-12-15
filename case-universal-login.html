@@ -68,7 +68,7 @@
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=14" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=15" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -108,7 +108,7 @@
       </div>
     </div>
 
-    <div class="case-section"><div class="case-section__inner"><p class="case-nda-note">Under NDA, so this page covers decisions, not internals. Screens use placeholder data; some diagrams were redrawn for this page. Status: designed and prototyped, with no rollout numbers to report.</p></div></div>
+    <div class="case-section"><div class="case-section__inner"><p class="case-nda-note">Under NDA, so this page covers the decisions and leaves out internals. Screens use placeholder data; some diagrams were redrawn for this page. Status: designed and prototyped, with no rollout numbers to report.</p></div></div>
     <div class="case-section" id="summary">
       <div class="case-section__inner">
         <h2 class="case-section__heading">The one-minute version.</h2>
@@ -312,7 +312,7 @@
       <div class="case-section__inner">
         <h2 class="case-section__heading">Error and edge states.</h2>
         <p class="case-section__text">Flows are judged on their worst moments, so I audited each board for errors. That produced the rules below.</p>
-        <ul class="case-bullets"><li><strong>Generic inline errors, on purpose.</strong> A wrong password and an unknown account get the same message, &ldquo;Incorrect email or password. Please try again.&rdquo; A specific message would let anyone discover who has an account, so this is a security decision, not a copy one.</li><li><strong>The escape valve.</strong> <em>Use legacy sign in</em> exists because routing will sometimes guess wrong, and shared machines make that likely. How often people use it is also a signal, which is why it appears in the measurement plan.</li><li><strong>Invites that expire.</strong> The expired screen says so plainly, tells people to ask their admin for a new link, and reminds anyone who already asked that it can take a few minutes and to check spam. A used link and a failed submit get their own copy.</li><li><strong>Consent that can fail.</strong> Every state offers Cancel or Back to the partner app. Timeouts, a failed connection, no practice chosen, a user who is not allowed to connect apps, an expired session and a denial each end on a screen with a way out.</li><li><strong>The dismissed state.</strong> If someone closes first-time setup, a persistent prompt says how many steps are left, so closing is never a dead end.</li></ul>
+        <ul class="case-bullets"><li><strong>Generic inline errors, on purpose.</strong> A wrong password and an unknown account get the same message, &ldquo;Incorrect email or password. Please try again.&rdquo; A specific message would let anyone discover who has an account, so the message is a security decision.</li><li><strong>The escape valve.</strong> <em>Use legacy sign in</em> exists because routing will sometimes guess wrong, and shared machines make that likely. How often people use it is also a signal, which is why it appears in the measurement plan.</li><li><strong>Invites that expire.</strong> The expired screen says so plainly, tells people to ask their admin for a new link, and reminds anyone who already asked that it can take a few minutes and to check spam. A used link and a failed submit get their own copy.</li><li><strong>Consent that can fail.</strong> Every state offers Cancel or Back to the partner app. Timeouts, a failed connection, no practice chosen, a user who is not allowed to connect apps, an expired session and a denial each end on a screen with a way out.</li><li><strong>The dismissed state.</strong> If someone closes first-time setup, a persistent prompt says how many steps are left, so closing is never a dead end.</li></ul>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
@@ -340,7 +340,7 @@
     <div class="case-section section--alt" id="wizard">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Migration: the wizard prototype.</h2>
-        <p class="case-section__text">To test the admin experience early, I prototyped the wizard as a real React component, not only a Figma flow. The prototype extends the three design steps with a fourth: understand what changes, review each person and the email their invite goes to, send invites with a summary, then track who has converted and resend links. It takes people and their status as input and exposes two hooks, one to send invites and one to resend.</p>
+        <p class="case-section__text">To test the admin experience early, I prototyped the wizard as a real React component as well as a Figma flow. The prototype extends the three design steps with a fourth: understand what changes, review each person and the email their invite goes to, send invites with a summary, then track who has converted and resend links. It takes people and their status as input and exposes two hooks, one to send invites and one to resend.</p>
         <p class="case-section__text"><strong>Testing with admins.</strong> I put the prototype in front of practice admins to validate the admin-led conversion and invite flow. It gave a clearer read on the flow than boards alone, and it shaped the flow.</p>
         <p class="case-section__text">It is a prototype. A demo button simulates conversions so a stakeholder can watch the progress bar fill and see the success state, and that button is meant to be removed when a real backend is wired up.</p>
       </div>
