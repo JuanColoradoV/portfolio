@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs><style>
+    .k{font-size:11px;fill:#7a7266;text-transform:uppercase;letter-spacing:1.4px;font-weight:600}
+    .t{font-size:22px;font-weight:700;fill:#17140F}
+    .b{font-size:14px;font-weight:600;fill:#17140F;text-anchor:middle}
+    .s{font-size:12px;fill:#5b5448;text-anchor:middle}
+    .l{font-size:12px;font-weight:700;fill:#C23E22}
+    .m{font-size:12px;fill:#5b5448}
+  </style>
+  <marker id="a" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto-start-reverse"><polygon points="0 0,9 3.5,0 7" fill="#17140F"/></marker>
+  <marker id="c" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto-start-reverse"><polygon points="0 0,9 3.5,0 7" fill="#C23E22"/></marker></defs>
+  <rect width="1200" height="540" rx="16" fill="#F4EFE6"/>
+  <text x="40" y="40" class="k">Universal Login, routing as a system</text>
+  <text x="40" y="68" class="t">Pick the practice first, then the email decides the path</text>
+
+  <rect x="30" y="148" width="140" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="100" y="176" class="b">Select practice</text><text x="100" y="196" class="s">(the tenant)</text>
+  <line x1="170" y1="180" x2="183" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <polygon points="185,180 270,130 355,180 270,230" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
+  <text x="270" y="177" class="b" style="font-size:13px">Flag on for</text><text x="270" y="194" class="b" style="font-size:13px">this practice?</text>
+  <line x1="270" y1="230" x2="270" y2="290" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="280" y="262" class="l">No</text>
+  <rect x="190" y="292" width="160" height="62" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="270" y="318" class="b">Legacy sign-in</text><text x="270" y="338" class="s">unchanged until converted</text>
+
+  <line x1="355" y1="180" x2="383" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="362" y="170" class="l">Yes</text>
+  <rect x="385" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="460" y="176" class="b">Email-first</text><text x="460" y="196" class="s">one field, one decision</text>
+  <line x1="535" y1="180" x2="558" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <polygon points="560,180 645,130 730,180 645,230" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
+  <text x="645" y="177" class="b" style="font-size:13px">Email already</text><text x="645" y="194" class="b" style="font-size:13px">on universal?</text>
+  <line x1="645" y1="230" x2="645" y2="290" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="655" y="262" class="l">No</text>
+  <rect x="560" y="292" width="170" height="64" rx="10" fill="#C23E22"/>
+  <text x="645" y="318" class="b" style="fill:#fff">Conversion</text><text x="645" y="338" class="s" style="fill:#fff">invite link, set a password</text>
+
+  <line x1="730" y1="180" x2="758" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="737" y="170" class="l">Yes</text>
+  <rect x="760" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="835" y="176" class="b">Universal sign-in</text><text x="835" y="196" class="s">password, then MFA</text>
+  <line x1="910" y1="180" x2="933" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <polygon points="935,180 1020,130 1105,180 1020,230" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
+  <text x="1020" y="184" class="b" style="font-size:13px">Who is asking?</text>
+  <line x1="1020" y1="230" x2="1020" y2="290" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="1030" y="262" class="l">Our portal</text>
+  <rect x="940" y="292" width="160" height="62" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="1020" y="318" class="b">Consent auto-accepts</text><text x="1020" y="338" class="s">then land in the app</text>
+  <line x1="1020" y1="130" x2="1020" y2="104" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="1030" y="120" class="l" style="text-anchor:start">Third-party app</text>
+  <rect x="930" y="40" width="180" height="62" rx="10" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
+  <text x="1020" y="66" class="b">Review access request</text><text x="1020" y="86" class="s">explicit Allow or Deny</text>
+
+  <path d="M835 212 V430 H270 V356" fill="none" stroke="#C23E22" stroke-width="1.8" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#c)"/>
+  <text x="560" y="422" class="l" style="text-anchor:middle">Use legacy sign in: the escape valve, always available</text>
+
+  <text x="40" y="478" class="m">Redrawn for this page from the flow boards. The feature flag is checked after the practice is chosen, not after the password.</text>
+  <text x="40" y="500" class="m">The web portal reads a browser cookie to route; the practice apps start from an email check. The patient app was deferred.</text>
+</svg>

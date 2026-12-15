@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs><style>
+    .k{font-size:11px;fill:#7a7266;text-transform:uppercase;letter-spacing:1.4px;font-weight:600}
+    .t{font-size:22px;font-weight:700;fill:#17140F}
+    .h{font-size:16px;font-weight:700;fill:#17140F}
+    .b{font-size:14px;font-weight:600;fill:#17140F}
+    .s{font-size:13px;fill:#5b5448}
+    .w{font-size:13px;fill:#fff}
+    .m{font-size:12px;fill:#5b5448}
+  </style>
+  <marker id="a" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#17140F"/></marker></defs>
+  <rect width="1200" height="560" rx="16" fill="#F4EFE6"/>
+  <text x="40" y="40" class="k">The pivot, June 17 to 19</text>
+  <text x="40" y="68" class="t">From users converting themselves to admins converting their team</text>
+
+  <rect x="40" y="96" width="540" height="240" rx="14" fill="#fff" stroke="#CFC7B8"/>
+  <text x="64" y="128" class="h">User-led (the first design)</text>
+  <text x="64" y="150" class="s">Each person meets the new flow when they sign in</text>
+  <text x="64" y="188" class="b">Why it stopped working</text>
+  <text x="64" y="214" class="s">1. Two login paths to explain: legacy, then universal</text>
+  <text x="64" y="240" class="s">2. Cookie routing fails on shared front-desk machines</text>
+  <text x="64" y="266" class="s">3. Username and password, then email and password</text>
+  <text x="64" y="292" class="s">4. No good answer for people on several devices</text>
+  <text x="64" y="318" class="s" style="fill:#C23E22;font-weight:700">Escape valves help, but the root cause stays</text>
+
+  <rect x="620" y="96" width="540" height="240" rx="14" fill="#17140F"/>
+  <text x="644" y="128" class="h" style="fill:#fff">Admin-led (the decision)</text>
+  <text x="644" y="150" class="w" style="opacity:.8">The practice admin controls the conversion</text>
+  <text x="644" y="188" class="b" style="fill:#E0674A">What changes</text>
+  <text x="644" y="214" class="w">1. Admin confirms each person&#8217;s email in a panel</text>
+  <text x="644" y="240" class="w">2. The system pre-creates every identity</text>
+  <text x="644" y="266" class="w">3. One invite per person, one-time use, 3-day expiry</text>
+  <text x="644" y="292" class="w">4. The invitee only sets a password, no email step</text>
+  <text x="644" y="318" class="w" style="fill:#E0674A;font-weight:700">The same invite later onboards new hires</text>
+
+  <text x="40" y="378" class="k">Rollout per practice, in three phases</text>
+  <rect x="40" y="394" width="350" height="92" rx="12" fill="#fff" stroke="#CFC7B8"/>
+  <text x="60" y="422" class="h">1 &#183; Staging</text>
+  <text x="60" y="446" class="s">Admin prepares, reviews emails,</text><text x="60" y="466" class="s">accounts are pre-created</text>
+  <line x1="390" y1="440" x2="425" y2="440" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <rect x="425" y="394" width="350" height="92" rx="12" fill="#C23E22"/>
+  <text x="445" y="422" class="h" style="fill:#fff">2 &#183; Conversion</text>
+  <text x="445" y="446" class="w">Legacy and universal both work,</text><text x="445" y="466" class="w">invites go out (about 3 days)</text>
+  <line x1="775" y1="440" x2="810" y2="440" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <rect x="810" y="394" width="350" height="92" rx="12" fill="#fff" stroke="#CFC7B8"/>
+  <text x="830" y="422" class="h">3 &#183; Universal only</text>
+  <text x="830" y="446" class="s">Legacy sign-in switches off for the</text><text x="830" y="466" class="s">practice once active users converted</text>
+  <text x="40" y="524" class="m">Redrawn for this page. First wave: 10 early-access practices, then 100. Conversion happens in the web portal only.</text>
+</svg>
