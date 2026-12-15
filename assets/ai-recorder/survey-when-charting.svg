@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">When charting gets done</title><desc id="d">Horizontal bars. Right after the visit 21, during the visit 8, end of the day 6, days later 4, other 2.</desc>
+<rect width="720" height="484" rx="16" fill="#F4EFE6"/>
+<text x="28" y="52" font-size="27" font-weight="700" fill="#17140F">When charting gets done</text>
+<text x="28" y="83" font-size="17" fill="#4A4339">41 responses</text>
+<line x1="228" y1="108" x2="228" y2="390" stroke="#17140F" stroke-width="1.5"/>
+<text x="214" y="147.7" font-size="19" fill="#17140F" text-anchor="end">Right after the visit</text>
+<rect x="228" y="124.8" width="340.0" height="32.5" rx="3" fill="#C23E22"/>
+<text x="578.0" y="148.2" font-size="21" font-weight="700" fill="#17140F">21</text>
+<text x="214" y="203.7" font-size="19" fill="#17140F" text-anchor="end">During the visit</text>
+<rect x="228" y="180.8" width="129.5" height="32.5" rx="3" fill="#5B7A66"/>
+<text x="367.5" y="204.2" font-size="21" font-weight="700" fill="#17140F">8</text>
+<text x="214" y="259.6" font-size="19" fill="#17140F" text-anchor="end">End of the day</text>
+<rect x="228" y="236.8" width="97.1" height="32.5" rx="3" fill="#5B7A66"/>
+<text x="335.1" y="260.2" font-size="21" font-weight="700" fill="#17140F">6</text>
+<text x="214" y="315.6" font-size="19" fill="#17140F" text-anchor="end">Days later</text>
+<rect x="228" y="292.8" width="64.8" height="32.5" rx="3" fill="#5B7A66"/>
+<text x="302.8" y="316.2" font-size="21" font-weight="700" fill="#17140F">4</text>
+<text x="214" y="371.6" font-size="19" fill="#17140F" text-anchor="end">Other</text>
+<rect x="228" y="348.8" width="32.4" height="32.5" rx="3" fill="#8C8576"/>
+<text x="270.4" y="372.2" font-size="21" font-weight="700" fill="#17140F">2</text>
+<text x="28" y="462" font-size="19" font-weight="600" fill="#17140F">21 finish right after the visit, at a computer.</text>
+</svg>

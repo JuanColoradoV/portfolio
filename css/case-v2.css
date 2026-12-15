@@ -314,3 +314,17 @@ html{scroll-padding-top:96px}
 .case-v2 .case-image-grid--deck{grid-template-columns:repeat(2,minmax(0,1fr))}
 .case-v2 .case-image-grid--deck>.case-image--wide{grid-column:1/-1}
 @media(max-width:700px){.case-v2 .case-image-grid--deck{grid-template-columns:1fr}}
+
+/* 2026-12-15: survey case study blocks (charts, quotes, finding-to-decision table) */
+.case-v2 .survey-charts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-v2 .survey-charts .case-image__diagram{padding:0;width:100%;height:auto;display:block}
+.case-v2 .survey-quotes{margin:1.5rem 0 2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.case-v2 .survey-quote{margin:0;padding:1.25rem 1.4rem;border-left:4px solid var(--case-blue);background:rgba(255,254,250,.78);border-radius:0 var(--case-radius-sm) var(--case-radius-sm) 0}
+.case-v2 .survey-quote blockquote{margin:0 0 .9rem}
+.case-v2 .survey-quote blockquote p{color:var(--case-ink);font-size:1.2rem;font-weight:520;line-height:1.45;letter-spacing:-.01em}
+.case-v2 .survey-quote figcaption{color:#4A4339;font-family:var(--jdc-mono);font-size:.78rem;line-height:1.5}
+.case-v2 .survey-quote figcaption span{display:block;color:var(--case-ink);font-weight:600}
+.case-v2 .ul-table--map tbody th{width:34%;font-weight:520;line-height:1.5}
+.case-v2 .ul-table--map td{width:33%}
+@media(max-width:860px){.case-v2 .survey-charts,.case-v2 .survey-quotes{grid-template-columns:1fr}}
+.case-v2 .ul-table--map{margin-bottom:1.75rem}

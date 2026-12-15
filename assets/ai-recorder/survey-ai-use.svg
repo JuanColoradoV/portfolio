@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How often clinicians use the AI Assistant</title><desc id="d">Horizontal bars. Never 26, almost never 3, sometimes 0, often 4, always 8. 29 of 41 never or almost never use the AI Assistant.</desc>
+<rect width="720" height="484" rx="16" fill="#F4EFE6"/>
+<text x="28" y="51" font-size="25" font-weight="700" fill="#17140F">How often clinicians use the AI Assistant</text>
+<text x="28" y="82" font-size="17" fill="#4A4339">41 responses, July to August 2026</text>
+<line x1="198" y1="106" x2="198" y2="388" stroke="#17140F" stroke-width="1.5"/>
+<text x="184" y="145.7" font-size="19" fill="#17140F" text-anchor="end">Never</text>
+<rect x="198" y="122.8" width="380.0" height="32.5" rx="3" fill="#C23E22"/>
+<text x="588.0" y="146.2" font-size="21" font-weight="700" fill="#17140F">26</text>
+<text x="184" y="201.7" font-size="19" fill="#17140F" text-anchor="end">Almost never</text>
+<rect x="198" y="178.8" width="43.8" height="32.5" rx="3" fill="#C23E22"/>
+<text x="251.8" y="202.2" font-size="21" font-weight="700" fill="#17140F">3</text>
+<text x="184" y="257.6" font-size="19" fill="#17140F" text-anchor="end">Sometimes</text>
+<text x="208.0" y="258.2" font-size="21" font-weight="700" fill="#17140F">0</text>
+<text x="184" y="313.6" font-size="19" fill="#17140F" text-anchor="end">Often</text>
+<rect x="198" y="290.8" width="58.5" height="32.5" rx="3" fill="#5B7A66"/>
+<text x="266.5" y="314.2" font-size="21" font-weight="700" fill="#17140F">4</text>
+<text x="184" y="369.6" font-size="19" fill="#17140F" text-anchor="end">Always</text>
+<rect x="198" y="346.8" width="116.9" height="32.5" rx="3" fill="#5B7A66"/>
+<text x="324.9" y="370.2" font-size="21" font-weight="700" fill="#17140F">8</text>
+<text x="28" y="437" font-size="19" font-weight="600" fill="#17140F">29 of 41 never or almost never use it.</text>
+<text x="28" y="462" font-size="19" font-weight="600" fill="#17140F">12 use it often or always.</text>
+</svg>

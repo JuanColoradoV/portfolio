@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">Where notes get taken in the room</title><desc id="d">Horizontal bars. Directly in Symplast 21, do not take notes 13, on paper 5, in another app 2. The 20 who do not type in Symplast include nobody who uses the recorder often or always.</desc>
+<rect width="720" height="484" rx="16" fill="#F4EFE6"/>
+<text x="28" y="52" font-size="27" font-weight="700" fill="#17140F">Where notes get taken in the room</text>
+<text x="28" y="83" font-size="17" fill="#4A4339">41 responses</text>
+<line x1="228" y1="108" x2="228" y2="334" stroke="#17140F" stroke-width="1.5"/>
+<text x="214" y="147.7" font-size="19" fill="#17140F" text-anchor="end">Directly in Symplast</text>
+<rect x="228" y="124.8" width="340.0" height="32.5" rx="3" fill="#5B7A66"/>
+<text x="578.0" y="148.2" font-size="21" font-weight="700" fill="#17140F">21</text>
+<text x="214" y="203.7" font-size="19" fill="#17140F" text-anchor="end">Don&#x27;t take notes</text>
+<rect x="228" y="180.8" width="210.5" height="32.5" rx="3" fill="#C23E22"/>
+<text x="448.5" y="204.2" font-size="21" font-weight="700" fill="#17140F">13</text>
+<text x="214" y="259.6" font-size="19" fill="#17140F" text-anchor="end">On paper</text>
+<rect x="228" y="236.8" width="81.0" height="32.5" rx="3" fill="#C23E22"/>
+<text x="319.0" y="260.2" font-size="21" font-weight="700" fill="#17140F">5</text>
+<text x="214" y="315.6" font-size="19" fill="#17140F" text-anchor="end">Another app</text>
+<rect x="228" y="292.8" width="32.4" height="32.5" rx="3" fill="#C23E22"/>
+<text x="270.4" y="316.2" font-size="21" font-weight="700" fill="#17140F">2</text>
+<text x="28" y="462" font-size="19" font-weight="600" fill="#17140F">20 do not type in Symplast. None of them use the recorder.</text>
+</svg>

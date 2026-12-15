@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How the survey was structured</title><desc id="d">Flow diagram. Section 1, seven questions on the current charting workflow, leads to question 8 on where clinicians reach EHR notes, then question 9 on how often they use the AI Assistant. If the answer is never or almost never, the survey asks question 10, what is holding you back, and ends. If the answer is sometimes, often or always, it asks six experience questions, 11 to 16.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#17140F"/></marker></defs>
+<rect width="1200" height="600" rx="16" fill="#F4EFE6"/>
+<text x="28" y="48" font-size="28" font-weight="700" fill="#17140F">How the survey was built</text>
+<text x="28" y="76" font-size="17" fill="#4A4339">16 questions, 2 sections, about 5 to 7 minutes. Typeform, July to August 2026.</text>
+<text x="28" y="130" font-size="15" font-weight="700" letter-spacing="1.2" fill="#4A4339">SECTION 1: CURRENT CHARTING WORKFLOW</text>
+<text x="450" y="130" font-size="15" font-weight="700" letter-spacing="1.2" fill="#4A4339">SECTION 2: USING THE AI ASSISTANT</text>
+<rect x="28" y="150" width="330" height="190" rx="12" fill="#FFFDF8" stroke="#5B7A66" stroke-width="2"/>
+<text x="193.0" y="190.9" font-size="17" font-weight="700" fill="#17140F" text-anchor="middle">Q1 to Q7</text>
+<text x="193.0" y="214.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">Screen open with the patient</text>
+<text x="193.0" y="238.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">Notes in the room</text>
+<text x="193.0" y="262.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">When charting gets done</text>
+<text x="193.0" y="286.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">Where the notes are used</text>
+<text x="193.0" y="310.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">Q3, Q4 and Q6 appear only if they apply</text>
+<path d="M358 245 L448 245" stroke="#17140F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<rect x="450" y="190" width="250" height="110" rx="12" fill="#FFFDF8" stroke="#5B7A66" stroke-width="2"/>
+<text x="575.0" y="226.9" font-size="17" font-weight="700" fill="#17140F" text-anchor="middle">Q8</text>
+<text x="575.0" y="250.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">Where do you open</text>
+<text x="575.0" y="274.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">your EHR notes?</text>
+<path d="M700 245 L770 245" stroke="#17140F" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<rect x="772" y="190" width="230" height="110" rx="12" fill="#17140F" stroke="#17140F" stroke-width="2"/>
+<text x="887.0" y="226.9" font-size="17" font-weight="700" fill="#F4EFE6" text-anchor="middle">Q9</text>
+<text x="887.0" y="250.9" font-size="17" font-weight="400" fill="#F4EFE6" text-anchor="middle">How often do you use</text>
+<text x="887.0" y="274.9" font-size="17" font-weight="400" fill="#F4EFE6" text-anchor="middle">the AI Assistant?</text>
+<path d="M1002 245 L1052 245" stroke="#17140F" stroke-width="2.5"/>
+<path d="M1052 245 L1052 168" stroke="#C23E22" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<path d="M1052 245 L1052 372" stroke="#5B7A66" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<rect x="900" y="100" width="272" height="68" rx="12" fill="#FFFDF8" stroke="#C23E22" stroke-width="2"/>
+<text x="1036.0" y="128.0" font-size="17" font-weight="700" fill="#17140F" text-anchor="middle">Q10</text>
+<text x="1036.0" y="151.9" font-size="17" font-weight="400" fill="#17140F" text-anchor="middle">What is holding you back?</text>
+<rect x="900" y="374" width="272" height="150" rx="12" fill="#FFFDF8" stroke="#5B7A66" stroke-width="2"/>
+<text x="1036.0" y="399.2" font-size="15" font-weight="700" fill="#17140F" text-anchor="middle">Q11 to Q16</text>
+<text x="1036.0" y="421.2" font-size="15" font-weight="400" fill="#17140F" text-anchor="middle">What the AI should know</text>
+<text x="1036.0" y="443.2" font-size="15" font-weight="400" fill="#17140F" text-anchor="middle">Was the note what you expected</text>
+<text x="1036.0" y="465.2" font-size="15" font-weight="400" fill="#17140F" text-anchor="middle">What you do next, action items</text>
+<text x="1036.0" y="487.2" font-size="15" font-weight="400" fill="#17140F" text-anchor="middle">Lost or unsure recordings</text>
+<text x="1036.0" y="509.2" font-size="15" font-weight="400" fill="#17140F" text-anchor="middle">One-sentence description</text>
+<text x="1064" y="210" font-size="15" font-weight="700" fill="#C23E22">Never or</text>
+<text x="1064" y="229" font-size="15" font-weight="700" fill="#C23E22">almost never</text>
+<text x="1064" y="298" font-size="15" font-weight="700" fill="#3F5C4B">Sometimes,</text>
+<text x="1064" y="317" font-size="15" font-weight="700" fill="#3F5C4B">often or always</text>
+<text x="28" y="400" font-size="17" font-weight="700" fill="#17140F">Why this shape</text>
+<text x="28" y="428" font-size="16" fill="#4A4339">A survey reached every practice quickly, before any interviews.</text>
+<text x="28" y="454" font-size="16" fill="#4A4339">Branching meant people who skip the AI answered one</text>
+<text x="28" y="480" font-size="16" fill="#4A4339">question about why, instead of six about an experience they</text>
+<text x="28" y="506" font-size="16" fill="#4A4339">have not had. It also means we hold few words from them.</text>
+</svg>
