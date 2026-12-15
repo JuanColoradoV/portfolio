@@ -18,7 +18,7 @@
   <line x1="170" y1="180" x2="183" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
 
   <polygon points="185,180 270,130 355,180 270,230" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
-  <text x="270" y="177" class="b" style="font-size:13px">Flag on for</text><text x="270" y="194" class="b" style="font-size:13px">this practice?</text>
+  <text x="270" y="177" class="b" style="font-size:13px">Practice</text><text x="270" y="194" class="b" style="font-size:13px">enabled?</text>
   <line x1="270" y1="230" x2="270" y2="290" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
   <text x="280" y="262" class="l">No</text>
   <rect x="190" y="292" width="160" height="62" rx="10" fill="#fff" stroke="#CFC7B8"/>
@@ -27,7 +27,7 @@
   <line x1="355" y1="180" x2="383" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
   <text x="362" y="170" class="l">Yes</text>
   <rect x="385" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
-  <text x="460" y="176" class="b">Email-first</text><text x="460" y="196" class="s">one field, one decision</text>
+  <text x="460" y="176" class="b">Sign-in screen</text><text x="460" y="196" class="s">email and password</text>
   <line x1="535" y1="180" x2="558" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
 
   <polygon points="560,180 645,130 730,180 645,230" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
@@ -57,6 +57,6 @@
   <path d="M835 212 V430 H270 V356" fill="none" stroke="#C23E22" stroke-width="1.8" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#c)"/>
   <text x="560" y="422" class="l" style="text-anchor:middle">Use legacy sign in: the escape valve, always available</text>
 
-  <text x="40" y="478" class="m">Redrawn for this page from the flow boards. The feature flag is checked after the practice is chosen, not after the password.</text>
-  <text x="40" y="500" class="m">The web portal reads a browser cookie to route; the practice apps start from an email check. The patient app was deferred.</text>
+  <text x="40" y="478" class="m">Redrawn for this page from the flow boards. The practice is chosen first, so every later step knows where the user is.</text>
+  <text x="40" y="500" class="m">Simplified for this page.</text>
 </svg>

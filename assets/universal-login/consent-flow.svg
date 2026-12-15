@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" font-family="Geist, Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs><style>
+    .k{font-size:11px;fill:#7a7266;text-transform:uppercase;letter-spacing:1.4px;font-weight:600}
+    .t{font-size:22px;font-weight:700;fill:#17140F}
+    .b{font-size:14px;font-weight:600;fill:#17140F;text-anchor:middle}
+    .s{font-size:12px;fill:#5b5448;text-anchor:middle}
+    .l{font-size:12px;font-weight:700;fill:#C23E22}
+    .m{font-size:12px;fill:#5b5448}
+  </style>
+  <marker id="a" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#17140F"/></marker>
+  <marker id="c" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#C23E22"/></marker></defs>
+  <rect width="1200" height="440" rx="16" fill="#F4EFE6"/>
+  <text x="40" y="40" class="k">Third-party consent, as a flow</text>
+  <text x="40" y="68" class="t">A partner app asks, the user decides, and every failure has an exit</text>
+
+  <rect x="30" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
+  <text x="105" y="176" class="b">Partner app</text><text x="105" y="196" class="s">requests access</text>
+  <line x1="180" y1="180" x2="228" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <rect x="230" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="305" y="176" class="b">User signs in</text><text x="305" y="196" class="s">same sign-in as the portal</text>
+  <line x1="380" y1="180" x2="428" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <rect x="430" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="505" y="176" class="b">Picks a practice</text><text x="505" y="196" class="s">Allow stays disabled</text>
+  <line x1="580" y1="180" x2="628" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <rect x="630" y="148" width="150" height="64" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="705" y="176" class="b">Reviews permissions</text><text x="705" y="196" class="s">view only or view and edit</text>
+  <line x1="780" y1="180" x2="828" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <polygon points="830,180 905,135 980,180 905,225" fill="#fff" stroke="#17140F" stroke-width="1.4"/>
+  <text x="905" y="185" class="b" style="font-size:13px">Allow or deny?</text>
+  <line x1="980" y1="180" x2="1028" y2="180" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="984" y="170" class="l">Allow</text>
+  <rect x="1030" y="148" width="140" height="64" rx="10" fill="#C23E22"/>
+  <text x="1100" y="176" class="b" style="fill:#fff">Token issued</text><text x="1100" y="196" class="s" style="fill:#fff">back to Partner app</text>
+
+  <line x1="905" y1="225" x2="905" y2="290" stroke="#17140F" stroke-width="1.6" marker-end="url(#a)"/>
+  <text x="915" y="262" class="l">Deny</text>
+  <rect x="810" y="292" width="190" height="62" rx="10" fill="#fff" stroke="#CFC7B8"/>
+  <text x="905" y="318" class="b">Exit screen</text><text x="905" y="338" class="s">no token, back to Partner app</text>
+
+  <text x="40" y="272" class="k">When something goes wrong</text>
+  <line x1="505" y1="212" x2="505" y2="290" stroke="#C23E22" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#c)"/>
+  <rect x="425" y="292" width="160" height="62" rx="10" fill="#fff" stroke="#C23E22"/>
+  <text x="505" y="318" class="b">Wrong practice</text><text x="505" y="338" class="s">say so, pick again</text>
+
+  <line x1="705" y1="212" x2="705" y2="290" stroke="#C23E22" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#c)"/>
+  <rect x="625" y="292" width="160" height="62" rx="10" fill="#fff" stroke="#C23E22"/>
+  <text x="705" y="318" class="b">Request expired</text><text x="705" y="338" class="s">restart from Partner app</text>
+
+  <text x="40" y="388" class="m">Redrawn for this page. Our own portal skips the review step: consent auto-accepts and the user lands in the app.</text>
+  <text x="40" y="410" class="m">Partner app is a placeholder name. Every failure ends on a screen with a way out: Cancel, Back to the partner app, or try again.</text>
+</svg>

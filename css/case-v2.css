@@ -297,3 +297,12 @@ html{scroll-padding-top:96px}
 .case-v2 .nav__links li:nth-last-child(2) .nav__link{font-weight:600}
 .case-v2 .spec-mode-btn{display:none!important}
 .case-v2 .nav__links{border-bottom:0}
+
+/* Universal Login case study: compact evidence tables */
+.case-v2 .ul-table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.55;margin-top:1.25rem}
+.case-v2 .ul-table caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.case-v2 .ul-table th,.case-v2 .ul-table td{padding:.65rem .75rem .65rem 0;border-top:1px solid var(--case-line);text-align:left;vertical-align:top}
+.case-v2 .ul-table thead th{border-top:0;color:#4A4339;font-family:var(--jdc-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.case-v2 .ul-table tbody th{width:42%;color:var(--case-ink);font-weight:640}
+.case-v2 .ul-table td{color:#4A4339}
+@media (max-width:640px){.case-v2 .ul-table tbody th{width:46%}}

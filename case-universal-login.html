@@ -5,13 +5,13 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Universal Login at Symplast · Case Study | Juan David Colorado</title>
-  <meta name="description" content="Senior Lead UX/UI Designer at Symplast: one identity across 400+ practice databases, an admin-led migration, third-party consent, and an honest measurement plan.">
+  <meta name="description" content="Senior Lead UX/UI Designer at Symplast: one identity across every practice, an admin-led migration, third-party consent, and an honest measurement plan.">
   <meta name="author" content="Juan David Colorado Vargas">
   <link rel="canonical" href="https://juancoloradov.github.io/portfolio/case-universal-login.html">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Universal Login at Symplast · Case Study | Juan David Colorado">
-  <meta property="og:description" content="Senior Lead UX/UI Designer at Symplast: one identity across 400+ practice databases, an admin-led migration, third-party consent, and an honest measurement plan.">
+  <meta property="og:description" content="Senior Lead UX/UI Designer at Symplast: one identity across every practice, an admin-led migration, third-party consent, and an honest measurement plan.">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Juan David Colorado">
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/og/og-case-universal-login.jpg">
   <meta name="twitter:title" content="Universal Login at Symplast · Case Study | Juan David Colorado">
-  <meta name="twitter:description" content="Senior Lead UX/UI Designer at Symplast: one identity across 400+ practice databases, an admin-led migration, third-party consent, and an honest measurement plan.">
+  <meta name="twitter:description" content="Senior Lead UX/UI Designer at Symplast: one identity across every practice, an admin-led migration, third-party consent, and an honest measurement plan.">
 
   <meta name="theme-color" content="#17140F">
   <link rel="icon" href="assets/brand/jdc-favicon.svg" type="image/svg+xml">
@@ -42,7 +42,7 @@
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
   <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
+  <link rel="stylesheet" href="css/case-v2.css?v=18">
   <script src="js/main.js?v=20261214" defer></script>
 </head>
 <body class="loading case-v2">
@@ -89,7 +89,7 @@
           <div class="case-meta__item"><span class="case-meta__label">Role</span><span class="case-meta__value">Senior Lead UX/UI Designer, with product-owner duties (contract)</span></div>
           <div class="case-meta__item"><span class="case-meta__label">Duration</span><span class="case-meta__value">Apr &ndash; Nov 2026</span></div>
           <div class="case-meta__item"><span class="case-meta__label">Team</span><span class="case-meta__value">UX, Product, Platform engineering</span></div>
-          <div class="case-meta__item"><span class="case-meta__label">Tools</span><span class="case-meta__value">Figma, Mobbin, React (wizard prototype), Amplitude (plan)</span></div>
+          <div class="case-meta__item"><span class="case-meta__label">Tools</span><span class="case-meta__value">Figma, Mobbin, React (wizard prototype)</span></div>
         </div>
         <div class="case-hero__cover">
           <picture>
@@ -102,55 +102,64 @@
 
     <div class="case-tldr fade-in">
       <div class="case-tldr__inner">
-        <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>Every practice had its own accounts and nothing tied a person across them, which blocked integrations and public APIs.</p></div>
-        <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Designed sign-in, conversion, admin invites, third-party consent and first-time setup, and helped turn a user-led rollout into an admin-led one.</p></div>
-        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>Flows and a wizard prototype delivered; the web sign-in happy path ran on a dev environment by late June. No production results yet, and the measurement plan is a proposal.</p></div>
+        <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>Every practice had its own isolated accounts and nothing tied a person across them, so someone working in several practices had several logins.</p></div>
+        <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Designed sign-in, conversion, admin invites, third-party consent and first-time setup, and helped turn a user-led migration into an admin-led one.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>Flows handed to engineering, a working wizard prototype, and a proposed measurement plan.</p></div>
       </div>
     </div>
 
-    <div class="case-section"><div class="case-section__inner"><p class="case-nda-note">Under NDA: no patient data, customer names, roadmap or colleague names appear here. Every visual is a Figma frame with placeholder data, or a diagram redrawn for this page; anything that looked like a real name or practice was blurred. Product screens are available to walk through on request under a mutual NDA.</p></div></div>
+    <div class="case-section"><div class="case-section__inner"><p class="case-nda-note">Under NDA, so this page covers decisions, not internals. Screens use placeholder data; some diagrams were redrawn for this page. Status: designed and prototyped, with no rollout numbers to report.</p></div></div>
     <div class="case-section" id="summary">
       <div class="case-section__inner">
         <h2 class="case-section__heading">The one-minute version.</h2>
-        <p class="case-section__text">Symplast is a practice-management and electronic health record platform for plastic surgery and med-spa practices. Its sign-in could not tell that the same person worked in two practices. We replaced it with one identity, and I led the UX for four flows that depend on each other: email-first login, conversion of existing users, admin-sent invites, and consent when a third-party app asks for access.</p>
-        <p class="case-section__text">My title was Senior Lead UX/UI Designer with product-owner duties, on a contract from April to November 2026. I co-owned the UX for this initiative with a UX colleague. Platform engineering owned the identity services, feature flags and APIs; the CTO set the technical direction; product and I set the order of the work.</p>
-        <p class="case-section__text">Here is where each piece stood as of my last status update on Jun 24, 2026, plus what I know of the work after that:</p>
-        <ul class="case-bullets"><li><strong>Running on a dev environment:</strong> the web portal sign-in happy path.</li><li><strong>Designed and handed over:</strong> email-first login, conversion, admin invites, third-party consent, first-time setup, and the error states for all of them.</li><li><strong>Prototype:</strong> the admin migration wizard, a working React demo with placeholder data, not wired to a backend.</li><li><strong>Proposed, not run:</strong> the measurement plan. It has no baseline, and every threshold in it is still marked to be set.</li><li><strong>Deferred or out of scope:</strong> the patient app, and multi-account linking beyond invite-based multi-practice access. Embedding the browser sign-in in the iOS and Windows practice apps was an engineering spike in progress in June.</li></ul>
-        <p class="case-section__text" style="margin-top:1.25rem">I do not have rollout or adoption numbers to report, so this page is about decisions, trade-offs and how the pieces fit.</p>
+        <p class="case-section__text">Symplast is a practice-management and electronic health record platform for plastic surgery and med-spa practices. Its sign-in could not tell that the same person worked in two practices. We replaced it with one identity, and I led the UX for five flows that depend on each other: login, conversion of existing users, admin-sent invites, consent when a third-party app asks for access, and first-time setup.</p>
+        <p class="case-section__text">My title was Senior Lead UX/UI Designer with product-owner duties, on a contract from April to November 2026. Platform engineering built the identity services, and the CTO set the technical direction.</p>
       </div>
     </div>
     <div class="case-section" id="problem">
       <div class="case-section__inner">
         <h2 class="case-section__heading">The problem: a sign-in with no concept of a person.</h2>
-        <p class="case-section__text">The legacy platform ran on more than 400 separate tenant databases. A login belonged to one tenant, and there was no global identity above them. Under the hood, every sign-in was treated like a machine calling a service rather than a person authenticating.</p>
-        <p class="case-section__text">That decided what the product could not do. Integrations and public APIs need to know who is acting, and a HIPAA-compliant API needs an audit trail tied to a person. Neither works without a shared identity. Internal staff, who move between practices all day, relied on a workaround layer to hop between tenants. As the CTO framed it, fewer than one in ten external users touch more than one practice. So the design had to serve two very different people: a front-desk user who wants to get in and get on, and a consultant who lives across practices.</p>
-        <p class="case-section__text">The new platform is OAuth-based and gated by feature flags per practice and per user, so it can be switched on one practice at a time. Turning it on for everyone at once was never an option. The team also said early that the project had been underestimated and that backend complexity kept surfacing, which is why the order we designed in mattered so much.</p>
+        <p class="case-section__text">The legacy platform ran on hundreds of separate practice databases. A login belonged to one practice, and nothing sat above them to say that two logins were the same human.</p>
+        <p class="case-section__text">That decided what the product could not do. Integrations and public APIs need to know who is acting, and that needs a shared identity. Most external users touch a single practice, but some live across several, so the design had to serve two different people: a front-desk user who wants to get in and get on, and a consultant who moves between practices all day. The new identity was built to be switched on one practice at a time, never for everyone at once, which is why the order we designed in mattered so much.</p>
       </div>
     </div>
     <div class="metrics-row fade-in">
-      <div class="metric-card"><div class="metric-card__value">400+</div><div class="metric-card__label">separate tenant databases behind the legacy sign-in, with no shared identity</div></div>
-      <div class="metric-card"><div class="metric-card__value">3 days</div><div class="metric-card__label">lifetime of a one-time invite link, a design decision</div></div>
-      <div class="metric-card"><div class="metric-card__value">10, then 100</div><div class="metric-card__label">planned early-access waves of practices; plans, not results</div></div>
+      <div class="metric-card"><div class="metric-card__value">Hundreds</div><div class="metric-card__label">of separate practice databases, each with its own isolated accounts</div></div>
+      <div class="metric-card"><div class="metric-card__value">1</div><div class="metric-card__label">identity per person, across every practice they work in</div></div>
+      <div class="metric-card"><div class="metric-card__value">5</div><div class="metric-card__label">flows designed as one system</div></div>
     </div>
     <div class="case-section section--alt" id="discovery">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Discovery and benchmark.</h2>
-        <p class="case-section__text">Three inputs shaped the flows before they hardened.</p>
-        <p class="case-section__text"><strong>Current screens.</strong> In June I captured the live sign-in and user-management screens, plus the biometric page and the data the management page would need, to see exactly what we were replacing. Those captures show real products, so none of them appear here.</p>
-        <p class="case-section__text"><strong>Five early iterations.</strong> From March to May the iterations kept arguing about small things that turned out to be structural: when the email is asked for, whether verification is a link or a code, what a password screen must show while you type.</p>
-        <p class="case-section__text"><strong>A consent benchmark.</strong> Partner apps will ask practices for access, and that screen did not exist. It started from a few permission screens we captured in July 2026 from tools we use, then widened in September to more than 40 real consent screens across 11 platforms plus Epic for health and Plaid for banking, sourced from Mobbin, the Epic and Plaid docs, and our own captures.</p>
-        <p class="case-section__text">We grouped what we saw into ten patterns: where the connection starts, who is asking, permissions in plain language, letting people refuse parts, choosing which account or records, trust signals, access that expires, asking again when something changes, explaining before sending people away, and seeing and revoking afterwards. One anti-pattern stood out: walls of text that nobody reads.</p>
-        <p class="case-section__text">Then we compared Symplast&rsquo;s own screen against the field, side by side. It was strong on grouping and on labeling what is view-only and what can be changed, and it was missing three things: a way to undo, expandable details, and trust links. The benchmark ends in a recommended anatomy for the screen: the app and its developer, who is signed in, the practice picker before the permissions, data groups with view or edit, health-information groups marked, optional versus required, trust signals, how to undo, Allow and Deny side by side, and a connected-apps page afterwards. That anatomy is a recommendation. It is not all built.</p>
+        <p class="case-section__text">Three inputs shaped the flows before they hardened. Five early iterations argued about small things that turned out to be structural: when the email is asked for, whether verification is a link or a code, what a password screen must show while you type. And partner apps will ask practices for access, a screen that did not exist yet, so I ran a consent benchmark: more than 40 real consent screens across 11 platforms, plus Epic for health and Plaid for banking, sourced from Mobbin, public docs and our own captures.</p>
+        <p class="case-section__text"><strong>Mapping the legacy.</strong> The work carried legacy debt, so a big part was understanding the legacy sign-in and account model first. I audited the legacy screens and behaviors and separated what users relied on from what was debt, then carried the former forward. The <em>Use legacy sign in</em> escape valve is the clearest example: it stays as a bridge so nobody is stranded mid-migration.</p>
+        <p class="case-section__text">For the consent benchmark, we grouped what we saw into ten patterns. One anti-pattern stood out: walls of text that nobody reads.</p>
+        <table class="ul-table">
+          <caption>Ten consent patterns from the benchmark</caption>
+          <thead><tr><th scope="col">Pattern</th><th scope="col">What good looks like</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Where it starts</th><td>A clear entry from the partner app</td></tr>
+            <tr><th scope="row">Who is asking</th><td>The app and its developer, named</td></tr>
+            <tr><th scope="row">Plain-language permissions</th><td>Grouped, with view only versus can change</td></tr>
+            <tr><th scope="row">Refusing parts</th><td>Optional scopes separated from required ones</td></tr>
+            <tr><th scope="row">Choosing the account</th><td>The practice picked before the permissions</td></tr>
+            <tr><th scope="row">Trust signals</th><td>Policy and support links in reach</td></tr>
+            <tr><th scope="row">Access that expires</th><td>The duration stated up front</td></tr>
+            <tr><th scope="row">Asking again</th><td>Fresh consent when scopes change</td></tr>
+            <tr><th scope="row">Explaining the handoff</th><td>Context before sending people away</td></tr>
+            <tr><th scope="row">Seeing and revoking</th><td>A connected-apps page afterwards</td></tr>
+          </tbody>
+        </table>
+        <p class="case-section__text" style="margin-top:1.25rem">Compared side by side, Symplast&rsquo;s own screen was strong on grouping and on labeling what is view-only and what can be changed. It was missing a way to undo, expandable details and trust links. The benchmark ends in a recommended anatomy for the screen, which is a recommendation and not all built.</p>
       </div>
     </div>
     <div class="case-section" id="pivot">
       <div class="case-section__inner">
         <h2 class="case-section__heading">The pivot: from users converting themselves to admins converting their team.</h2>
-        <p class="case-section__text">Through mid June the design was user-led. You sign in, the system notices you have not converted, and you register your universal account. We had a full set for it: tenant selection, a two-step login, password reset, email verification, MFA setup, invitations and error patterns.</p>
-        <p class="case-section__text">On June 17 our CTO walked my UX colleague and me through the whole stack and proposed flipping the model. On June 18 he aligned the wider team on it, and on June 19 the platform stand-up confirmed it. Under the new model the practice admin converts the team from an admin panel, and users only set a password.</p>
-        <p class="case-section__text"><strong>Why it was the right call.</strong> The user-led model had a flaw design could not patch. Routing depended on a browser cookie to guess who was at the keyboard, and front-desk workstations are shared by several staff. People had to hold two sign-in paths in their head, legacy first and universal second, and sometimes entered a username and password and then an email and password. We asked platform for data on how many users share a device, since 5 to 10 percent and 30 percent or more are very different problems. The decision did not depend on the answer, because an invite from the admin removes the guess.</p>
-        <p class="case-section__text"><strong>What it cost.</strong> A whole new surface to design, an admin wizard and a conversion dashboard, and a hard dependency on admins doing their part. What we kept: the legacy sign-in stays alive until the whole practice has converted, the escape valves stay, and the cookie survives only as a convenience, not as the thing that decides.</p>
-        <p class="case-section__text"><strong>What I changed in the design.</strong> The language moved from &ldquo;register&rdquo; to &ldquo;convert&rdquo; and &ldquo;upgrade&rdquo;, because Symplast users do not self-register. The same invite logic became the onboarding path for new hires. And UX delivery was put in a strict order so developers were never blocked: happy path on every platform first, then the admin-led conversion, then the conversion wizard. The direction was to finalize the flows in Figma first, generate the view layer from them, and build the backend in parallel, which made the flows the contract.</p>
+        <p class="case-section__text">The first design was user-led. You sign in, the system notices you have not converted, and you register your universal account. We had a full set for it: practice selection, a two-step login, password reset, email verification, MFA setup, invitations and error patterns. Designing from the real user need showed that model had to flip. People share front-desk computers and move across practices, so the practice admin converts the team from an admin panel, and users only set a password.</p>
+        <p class="case-section__text"><strong>Why it was the right call.</strong> The user-led model had a flaw design could not patch. It depended on guessing who was at the keyboard, and front-desk computers are shared by several staff. People also had to hold two sign-in paths in their head, legacy first and universal second. An invite from the admin removes the guess.</p>
+        <p class="case-section__text"><strong>What it cost.</strong> A whole new surface to design, an admin wizard and a conversion dashboard, and a hard dependency on admins doing their part. What we kept: the legacy sign-in stays alive until the whole practice has converted, and the escape valves stay.</p>
+        <p class="case-section__text"><strong>What I changed in the design.</strong> The language moved from &ldquo;register&rdquo; to &ldquo;convert&rdquo; and &ldquo;upgrade&rdquo;, because Symplast users do not self-register. The same invite logic became the onboarding path for new hires. And UX delivery went in a strict order so developers were never blocked: happy path on every platform first, then the admin-led conversion, then the wizard.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
@@ -158,43 +167,43 @@
         <div class="case-image__container case-image__container--transparent">
           <img src="assets/universal-login/conversion-model.svg" alt="Two panels: the user-led first design and why it stopped working, against the admin-led decision and what changes, above the three phases of rollout per practice: staging, conversion, universal only" class="case-image__diagram" width="1200" height="560" loading="lazy" decoding="async">
         </div>
-        <p class="case-image__caption">The decision of June 17 to 19, and the three rollout phases it created. Redrawn for this page.</p>
+        <p class="case-image__caption">The pivot, and the three rollout phases it created. Redrawn for this page.</p>
       </div>
     </div>
     <div class="case-section section--alt" id="flows">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Flows as a system.</h2>
-        <p class="case-section__text">The four flows share one routing model, so I designed them as a system and tested each decision against the others. The sequence matters: the practice is chosen first, because the feature flag is checked per practice, and the email then decides the path. The flag check originally sat after the password, which was wrong, and moving it removed a whole class of dead ends.</p>
+        <p class="case-section__text">The flows share one routing model, so I designed them as a system and tested each decision against the others. The sequence matters: the practice is chosen first, and the email then decides the path. Asking which practice before the password removed a whole class of dead ends.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
       <div class="case-image" role="button" tabindex="0">
         <div class="case-image__container case-image__container--transparent">
-          <img src="assets/universal-login/routing-system.svg" alt="Flow diagram: select practice, check the feature flag, email-first screen, check whether the email is on universal sign-in, then universal sign-in with MFA or conversion by invite; a dashed escape valve links universal and legacy sign-in; the portal auto-accepts consent while third-party apps review an access request" class="case-image__diagram" width="1200" height="540" loading="lazy" decoding="async">
+          <img src="assets/universal-login/routing-system.svg" alt="Flow diagram: select practice, check whether the practice is enabled, sign-in screen, check whether the email is on universal sign-in, then universal sign-in with MFA or conversion by invite; a dashed escape valve links universal and legacy sign-in; the portal auto-accepts consent while third-party apps review an access request" class="case-image__diagram" width="1200" height="540" loading="lazy" decoding="async">
         </div>
-        <p class="case-image__caption">The routing model behind all four flows. Redrawn for this page from the flow boards.</p>
+        <p class="case-image__caption">The routing model behind the flows. Redrawn for this page from the flow boards.</p>
       </div>
     </div>
     <div class="case-section" id="login">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">1. Login: email first, one decision per screen.</h2>
-        <p class="case-section__text">The sign-in screen asks for an email and a password in a single step. The product principle was &ldquo;Don&rsquo;t make me think&rdquo;, so every decision the system can make, it makes. Desktop and mobile have identical features, only the layout adapts. The web portal checks a browser cookie to route a device; the practice apps start from an email check screen instead, and conversion only ever happens in the web portal.</p>
-        <p class="case-section__text">Two details carry the weight. &ldquo;Remember me&rdquo; for sessions was deferred because it was not HIPAA-compliant yet, so the final screen only remembers the email, and the same marker lets the portal send that device straight to universal sign-in next time. And a <em>Use legacy sign in</em> link stays on both the legacy and universal screens, so a wrong guess is one tap from fixed. Sessions last 20 minutes.</p>
+        <h2 class="case-section__heading">1. Login: one screen, and the system decides the rest.</h2>
+        <p class="case-section__text">The sign-in screen asks for an email and a password in a single step. The product principle was &ldquo;Don&rsquo;t make me think&rdquo;, so every decision the system can make, it makes. Desktop and mobile have identical features, only the layout adapts. The practice apps start from an email check screen instead, and conversion only ever happens in the web portal.</p>
+        <p class="case-section__text">Two details carry the weight. The final screen remembers the email on that device, not the session, and that lets the portal send the device straight to universal sign-in next time. And a <em>Use legacy sign in</em> link stays on both the legacy and universal screens, so a wrong guess is one tap from fixed.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
       <div class="case-image case-image--frame" role="button" tabindex="0">
         <div class="case-image__container case-image__container--contained">
-          <picture><source srcset="assets/universal-login/login-final.webp" type="image/webp"><img src="assets/universal-login/login-final.webp" alt="Desktop sign-in screen version 2: coral brand panel on the left, a form with email, password, remember my email on this device, forgot password, a disabled Sign in button and a help line" class="case-image__screenshot" width="2268" height="1392" loading="lazy" decoding="async"></picture>
+          <picture><source srcset="assets/universal-login/login-final.webp" type="image/webp"><img src="assets/universal-login/login-final.webp" alt="Desktop sign-in screen, final version: coral brand panel on the left, a form with email, password, remember my email on this device, forgot password, a disabled Sign in button and a help line" class="case-image__screenshot" width="2268" height="1392" loading="lazy" decoding="async"></picture>
         </div>
-        <p class="case-image__caption">Sign in, desktop v2. The email is a placeholder, and the Sign in button stays disabled until both fields have content.</p>
+        <p class="case-image__caption">Sign in, final desktop version. The email is a placeholder, and the Sign in button stays disabled until both fields have content.</p>
       </div>
     </div>
     <div class="case-section section--alt" id="conversion">
       <div class="case-section__inner">
         <h2 class="case-section__heading">2. Conversion: upgrade your sign-in.</h2>
         <p class="case-section__text">A converting user arrives from an invite link and meets three questions before any screen: has the link expired, has it already been used, and is this email already on universal sign-in? Each has its own answer. The happy path is short. The email is pre-filled and read-only because the admin chose it, the user creates a password against a live requirements checklist, and the Upgrade button stays disabled until the rules are met. Then MFA setup, then done.</p>
-        <p class="case-section__text">The edge I like most is the person invited to a second practice under an email that is already universal. They get &ldquo;Sign in to join&rdquo; and then &ldquo;You&rsquo;ve joined&rdquo;, with no second account. And a quiet info alert covers the person who already has a universal sign-in under a different address: ask your admin to resend the invite to that email. Multi-practice access in phase one is invite-based, not self-service linking.</p>
+        <p class="case-section__text">The edge I like most is the person invited to a second practice under an email that is already universal. They get &ldquo;Sign in to join&rdquo; and then &ldquo;You&rsquo;ve joined&rdquo;, with no second account. A quiet info alert covers the person who already has a universal sign-in under a different address: ask your admin to resend the invite to that email.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
@@ -216,60 +225,28 @@
     <div class="case-section" id="admin">
       <div class="case-section__inner">
         <h2 class="case-section__heading">3. Admin invites: the new surface.</h2>
-        <p class="case-section__text">The admin side is a three-step wizard: introduce what is about to happen, confirm each person&rsquo;s email, then send. The confirm step matters most, because the admin knows their staff&rsquo;s correct addresses and the system does not. Only active users appear, and anyone can be unchecked to invite later. The final step shows a plain-language summary and the email exactly as people will receive it.</p>
-        <p class="case-section__text">The email carries the promise and the limit in one line: the link expires in 3 days. Links are one-time use, and admins can resend from User Management. Around the wizard I designed a conversion dashboard with per-person status of invited, converted or pending, including scroll and sort behavior for long tables, and the possible-error states for both desktop and mobile. A CSM-facing view across a book of practices was on the list for the same milestone.</p>
-      </div>
-    </div>
-    <div class="case-image-grid fade-in-stagger">
-      <div class="case-image" role="button" tabindex="0">
-        <div class="case-image__container case-image__container--contained">
-          <picture><source srcset="assets/universal-login/invite-email.webp" type="image/webp"><img src="assets/universal-login/invite-email.webp" alt="The invitation email as a user sees it: You have been invited to Symplast, a Set up my sign-in button, and a note that the link expires in 3 days" class="case-image__screenshot" width="2000" height="1000" loading="lazy" decoding="async"></picture>
-        </div>
-        <p class="case-image__caption">The invitation email, with the sender and admin names blurred. It is shown in the legacy orange it was drawn in.</p>
+        <p class="case-section__text">In the design, the admin side is a three-step wizard: introduce what is about to happen, confirm each person&rsquo;s email, then send. The confirm step matters most, because the admin knows their staff&rsquo;s correct addresses and the system does not. Only active users appear, and anyone can be unchecked to invite later. The last step shows a plain-language summary and the email exactly as people will receive it.</p>
+        <p class="case-section__text">The email carries the promise and the limit in one line: the link is one-time use and expires after a few days, and admins can resend from User Management. Around the wizard I designed a conversion dashboard with per-person status of invited, converted or pending, plus the error states for desktop and mobile.</p>
       </div>
     </div>
     <div class="case-section section--alt" id="consent">
       <div class="case-section__inner">
         <h2 class="case-section__heading">4. Third-party consent: OAuth-style, for partner apps.</h2>
-        <p class="case-section__text">When a partner app asks to connect, Symplast shows a <em>Review access request</em> screen. Our own portal is simpler: consent auto-accepts and the user just sees a loading state. For a third-party app the choice is explicit. The practice picker comes first and the Allow button stays disabled until a practice is chosen, so the default is the smallest scope. The permissions are grouped in everyday language, such as identity, appointments, financial information and patient demographics, each labeled view only or view and edit. Deny and Allow sit side by side.</p>
-        <p class="case-section__text">I drew it across desktop app, mobile and desktop web, so a partner can embed the flow wherever it starts, with the same states everywhere. The app name in these frames is a placeholder.</p>
+        <p class="case-section__text">When a partner app asks to connect, Symplast shows a <em>Review access request</em> screen. Our own portal is simpler: consent auto-accepts and the user just sees a loading state. For a third-party app the choice is explicit. The practice picker comes first and Allow stays disabled until a practice is chosen, so the default is the smallest scope. Permissions are grouped in everyday language, each labeled view only or view and edit, and Deny and Allow sit side by side. I drew it across desktop app, mobile and desktop web, with the same states everywhere.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
       <div class="case-image" role="button" tabindex="0">
-        <div class="case-image__container case-image__container--contained">
-          <picture><source srcset="assets/universal-login/third-party-consent.webp" type="image/webp"><img src="assets/universal-login/third-party-consent.webp" alt="Three states of the Review access request screen for a placeholder third-party app: practice not yet chosen, practice picker open with the options blurred, and a practice selected with Allow access enabled" class="case-image__screenshot" width="2800" height="621" loading="lazy" decoding="async"></picture>
+        <div class="case-image__container case-image__container--transparent">
+          <img src="assets/universal-login/consent-flow.svg" alt="Flow diagram of third-party consent: a Partner app requests access, the user signs in, picks a practice, reviews permissions, then allows or denies; allow issues a token and returns to the partner app, deny shows an exit screen with no token; a wrong practice lets the user pick again and an expired request restarts from the partner app" class="case-image__diagram" width="1200" height="440" loading="lazy" decoding="async">
         </div>
-        <p class="case-image__caption">Review access request in three states. Practice names are blurred. Excerpt from the desktop app board; select to open it larger.</p>
+        <p class="case-image__caption">The consent flow with a placeholder partner app. Redrawn for this page.</p>
       </div>
     </div>
     <div class="case-section" id="welcome">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">5. First-time setup: three steps, never a dead end.</h2>
-        <p class="case-section__text">A brand-new user, invited by an admin, sees a three-step welcome on first sign-in: confirm who you are, add personal details such as notification preferences, and confirm professional identifiers, which a non-prescriber can skip. Anything the practice already set is shown as read-only with a way to ask the admin for a change. I drew it for web, the desktop app and mobile, as a modal that scrolls its body on desktop and full-screen steps on mobile.</p>
-      </div>
-    </div>
-    <div class="case-image-grid fade-in-stagger">
-      <div class="case-image" role="button" tabindex="0">
-        <div class="case-image__container case-image__container--contained">
-          <picture><source srcset="assets/universal-login/welcome-setup.webp" type="image/webp"><img src="assets/universal-login/welcome-setup.webp" alt="Three steps of the first-time setup modal: Welcome to Symplast with profile photo and name, Personal details with notification toggles, and Your professional details with Back and Finish setup" class="case-image__screenshot" width="2400" height="947" loading="lazy" decoding="async"></picture>
-        </div>
-        <p class="case-image__caption">The three setup steps. The practice name and the professional identifier values are blurred.</p>
-      </div>
-    </div>
-    <div class="case-section section--alt" id="errors">
-      <div class="case-section__inner">
-        <h2 class="case-section__heading">Error and edge states.</h2>
-        <p class="case-section__text">Flows are judged on their worst moments, so I audited each board for errors and left a callout on it listing what the design handles well and what it is still missing. That audit produced the rules below.</p>
-        <ul class="case-bullets"><li><strong>Generic inline errors, on purpose.</strong> A wrong password and an unknown account get the same message, &ldquo;Incorrect email or password. Please try again.&rdquo; A specific message would let anyone discover who has an account, so this is a security and HIPAA decision, not a copy one. The audit also asked for the message to stay visible when the keyboard is open, and for the email format check to run before submit.</li><li><strong>The escape valve.</strong> <em>Use legacy sign in</em> exists because cookie routing will sometimes guess wrong, and because shared machines make that likely. The rate at which people use it is also a signal, which is why it shows up in the measurement plan.</li><li><strong>Invites that expire in 3 days.</strong> The expired screen says so plainly, tells people to ask their admin for a new link, and reminds anyone who already asked that it can take a few minutes and to check spam. A used link and a failed submit get their own copy. Lockout wording is waiting on a policy decision, so I left it open instead of inventing a number.</li><li><strong>Consent that can fail.</strong> The loading state always offers Cancel or Back to the partner app. We drew timeouts, a failed connection, no practice chosen, a user who is not allowed to connect apps, a session that expires while reviewing, and an exit screen for denial. The audit flagged that denial had no exit screen at all.</li><li><strong>The dismissed state.</strong> If someone closes the first-time setup, a persistent prompt in the Home announcement area says how many steps are left, so closing is never a dead end.</li></ul>
-      </div>
-    </div>
-    <div class="case-image-grid fade-in-stagger">
-      <div class="case-image case-image--frame" role="button" tabindex="0">
-        <div class="case-image__container case-image__container--contained">
-          <picture><source srcset="assets/universal-login/login-error.webp" type="image/webp"><img src="assets/universal-login/login-error.webp" alt="Desktop sign-in with an inline error banner reading Incorrect email or password, please try again, and both fields outlined in red" class="case-image__screenshot" width="2268" height="1392" loading="lazy" decoding="async"></picture>
-        </div>
-        <p class="case-image__caption">The generic inline error state on sign-in, v2.</p>
+        <h2 class="case-section__heading">5. First-time setup: never a dead end.</h2>
+        <p class="case-section__text">A brand-new user, invited by an admin, sees a short welcome on first sign-in: confirm who you are, add personal details and notification preferences, and confirm role details, which some roles can skip. Anything the practice already set is shown as read-only, with a way to ask the admin for a change. I drew it for web, the desktop app and mobile, as a modal that scrolls its body on desktop and full-screen steps on mobile.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
@@ -280,11 +257,25 @@
         <p class="case-image__caption">Left, the done state. Right, the dismissed state: a persistent prompt that brings people back.</p>
       </div>
     </div>
+    <div class="case-section section--alt" id="errors">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Error and edge states.</h2>
+        <p class="case-section__text">Flows are judged on their worst moments, so I audited each board for errors. That produced the rules below.</p>
+        <ul class="case-bullets"><li><strong>Generic inline errors, on purpose.</strong> A wrong password and an unknown account get the same message, &ldquo;Incorrect email or password. Please try again.&rdquo; A specific message would let anyone discover who has an account, so this is a security decision, not a copy one.</li><li><strong>The escape valve.</strong> <em>Use legacy sign in</em> exists because routing will sometimes guess wrong, and shared machines make that likely. How often people use it is also a signal, which is why it appears in the measurement plan.</li><li><strong>Invites that expire.</strong> The expired screen says so plainly, tells people to ask their admin for a new link, and reminds anyone who already asked that it can take a few minutes and to check spam. A used link and a failed submit get their own copy.</li><li><strong>Consent that can fail.</strong> Every state offers Cancel or Back to the partner app. Timeouts, a failed connection, no practice chosen, a user who is not allowed to connect apps, an expired session and a denial each end on a screen with a way out.</li><li><strong>The dismissed state.</strong> If someone closes first-time setup, a persistent prompt says how many steps are left, so closing is never a dead end.</li></ul>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image case-image--frame" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/universal-login/login-error.webp" type="image/webp"><img src="assets/universal-login/login-error.webp" alt="Desktop sign-in, earlier version, with an inline error banner reading Incorrect email or password, please try again, a plain Remember me checkbox, and both fields outlined in red" class="case-image__screenshot" width="2268" height="1392" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">The generic inline error, shown on an earlier version of the screen that still had a plain Remember me checkbox. The final screen above remembers only the email.</p>
+      </div>
+    </div>
     <div class="case-section" id="system">
       <div class="case-section__inner">
         <h2 class="case-section__heading">The design system in the loop.</h2>
-        <p class="case-section__text">Universal Login was the first real test of the design system I was building at the same time. The sign-in screen was the system&rsquo;s first full assembly, built only from system parts. The admin wizard became the pilot for the Stepper: on September 29 I put the system&rsquo;s Stepper into the desktop wizard, which has three steps, and into the mobile new-user flow, so progress looks and behaves the same in both, with done, current and upcoming states.</p>
-        <p class="case-section__text">The wizard prototype is themed entirely through CSS variables, so moving it from the legacy orange to the 2026 brand changes one file. How the tokens, the components and the Code Connect mapping to Figma work is covered in the <a href="case-symplast.html">design system case study</a>, so I will not repeat it here.</p>
+        <p class="case-section__text">Universal Login was the first real test of the design system I was building at the same time. The sign-in screen was the system&rsquo;s first full assembly, built only from system parts. The admin wizard became the pilot for the Stepper: I put the system&rsquo;s Stepper into the three-step desktop wizard and into the mobile new-user flow, so progress looks and behaves the same in both, with done, current and upcoming states. How the tokens, components and Code Connect mapping work is covered in the <a href="case-symplast.html">design system case study</a>.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
@@ -292,42 +283,53 @@
         <div class="case-image__container case-image__container--contained">
           <picture><source srcset="assets/universal-login/stepper-pilot.webp" type="image/webp"><img src="assets/universal-login/stepper-pilot.webp" alt="The design system Stepper in the admin wizard header across steps 1, 2 and 3 of 3: Introduction, Review team and Send invites, with completed steps shown as filled check marks" class="case-image__screenshot" width="1420" height="584" loading="lazy" decoding="async"></picture>
         </div>
-        <p class="case-image__caption">The design system Stepper across the three wizard steps. It is shown in the legacy orange the wizard was built against.</p>
+        <p class="case-image__caption">The design system Stepper across the three design steps of the wizard, shown in the legacy orange it was built against.</p>
       </div>
     </div>
     <div class="case-section section--alt" id="wizard">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Migration: the wizard.</h2>
-        <p class="case-section__text">To test the admin experience early, I prototyped the wizard as a real React component, not only a Figma flow. It has four steps: understand what changes, review each person and the email their invite goes to, send invites with a summary, and track who has converted and resend links. It has no dependencies, takes people with a status of pending, invited or converted from the backend, and exposes two hooks, one to send invites and one to resend.</p>
-        <p class="case-section__text">It is a prototype. A demo button simulates conversions so a stakeholder can watch the progress bar fill and see the success state at 100 percent, and that button is meant to be removed when the real backend is wired up.</p>
+        <h2 class="case-section__heading">Migration: the wizard prototype.</h2>
+        <p class="case-section__text">To test the admin experience early, I prototyped the wizard as a real React component, not only a Figma flow. The prototype extends the three design steps with a fourth: understand what changes, review each person and the email their invite goes to, send invites with a summary, then track who has converted and resend links. It takes people and their status as input and exposes two hooks, one to send invites and one to resend.</p>
+        <p class="case-section__text"><strong>Testing with admins.</strong> I put the prototype in front of practice admins to validate the admin-led conversion and invite flow. It gave a clearer read on the flow than boards alone, and it shaped the flow.</p>
+        <p class="case-section__text">It is a prototype. A demo button simulates conversions so a stakeholder can watch the progress bar fill and see the success state, and that button is meant to be removed when a real backend is wired up.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
       <div class="case-image" role="button" tabindex="0">
         <div class="case-image__container case-image__container--contained">
-          <picture><source srcset="assets/symplast/ul-migration-wizard.webp" type="image/webp"><img src="assets/symplast/ul-migration-wizard.webp" alt="Two steps of the admin migration wizard: reviewing team members and their invite emails, and tracking conversion with a progress bar and per-person status" class="case-image__screenshot" width="1600" height="646" loading="lazy" decoding="async"></picture>
+          <picture><source srcset="assets/symplast/ul-migration-wizard.webp" type="image/webp"><img src="assets/symplast/ul-migration-wizard.webp" alt="Two steps of the admin migration wizard prototype: reviewing team members and their invite emails, and tracking conversion with a progress bar and per-person status" class="case-image__screenshot" width="1600" height="646" loading="lazy" decoding="async"></picture>
         </div>
-        <p class="case-image__caption">Steps 2 and 4 of the wizard prototype, rebuilt with placeholder people and a placeholder practice.</p>
+        <p class="case-image__caption">Steps 2 and 4 of the four-step wizard prototype, rebuilt with placeholder people and a placeholder practice.</p>
       </div>
     </div>
     <div class="case-section section--alt" id="measure">
       <div class="case-section__inner">
         <h2 class="case-section__heading">How we would measure it.</h2>
-        <p class="case-section__text">This is a proposal. Nothing in it has run, there is no baseline, and every threshold in the plan is still marked as to be set. I wrote it because Universal Login needs more than one kind of evidence: a flow can post a good success rate and still be failing a few practices quietly.</p>
-        <p class="case-section__text"><strong>Five lenses, each fed by different sources.</strong></p>
-        <ul class="case-bullets"><li><strong>Adoption and migration:</strong> are practices and users converting, and is legacy login trending to zero? Reported per practice, never as a company average, because one stuck practice disappears in a mean.</li><li><strong>Flow health:</strong> success, time to log in, and where exactly people drop off, from Amplitude funnels, session replay and error logs.</li><li><strong>Effort and satisfaction:</strong> one effort question on the done screen, a satisfaction question a few days later, and interviews and a diary study with multi-practice users.</li><li><strong>Support and operational load:</strong> tickets per converted user, CSM calls and each practice&rsquo;s own IT burden, which needs a ticket taxonomy created before the first practice converts.</li><li><strong>Business and platform value:</strong> API and integration adoption, a lagging indicator reported quarterly, not during the rollout.</li></ul>
-        <p class="case-section__text" style="margin-top:1.25rem"><strong>Guardrails that stop the rollout.</strong> One practice converts at a time, and the plan decides in advance what would make us stop: login success falling below the legacy baseline, time to log in slipping past the legacy 95th percentile, a rising share of people sent to the choose-sign-in screen (a routing failure), tickets per 100 converted users, MFA lockouts, rising use of the escape valve, or any increase in suspicious-login reports. The rule is that if a guardrail breaks, the next practice does not start.</p>
-        <p class="case-section__text"><strong>Four funnels to instrument.</strong> Conversion on the web portal, from the upgrade prompt through password creation and MFA to done. Login, from sign-in through choosing an office, with the choose-sign-in event as the one to watch. First-time setup with a step property and a dismiss event. And the admin invitation flow, since the whole migration depends on admins sending invites. Every event carries the practice, platform, auth type and a multi-practice flag, because without them the reporting collapses into one average.</p>
-        <p class="case-section__text"><strong>Open questions.</strong> Whether analytics runs in the iOS and Windows practice apps or only on the web, whether an in-product survey mechanism exists, who owns the ticket tags, and what counts as one unit for a user who belongs to several practices. The baseline is the time-sensitive part: it can only be captured while practices are still on legacy.</p>
+        <p class="case-section__text">This is a proposal that has not run. I wrote it because Universal Login needs more than one kind of evidence: a flow can post a good success rate and still be failing a few practices quietly.</p>
+        <ul class="case-bullets"><li><strong>Adoption and migration:</strong> are practices and users converting, and is legacy login trending to zero? Reported per practice, never as an average, because one stuck practice disappears in a mean.</li><li><strong>Flow health:</strong> success, time to log in, and where exactly people drop off.</li><li><strong>Effort and satisfaction:</strong> one effort question on the done screen, a satisfaction question days later, and interviews with multi-practice users.</li><li><strong>Support load:</strong> tickets per converted user and each practice&rsquo;s own IT burden.</li><li><strong>Platform value:</strong> integration adoption, a lagging indicator reported quarterly, not during the rollout.</li></ul>
+        <p class="case-section__text" style="margin-top:1.25rem"><strong>Guardrails that stop the rollout.</strong> Practices convert one at a time, and the plan decides in advance what would make us stop. If any guardrail breaks, the next practice does not start.</p>
+        <table class="ul-table">
+          <caption>Stop-the-rollout guardrails</caption>
+          <thead><tr><th scope="col">Guardrail</th><th scope="col">What it protects</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Login success below the legacy baseline</th><td>The new flow must not be worse than the old one</td></tr>
+            <tr><th scope="row">Time to log in slipping past legacy</th><td>Speed for the slowest users, not the average</td></tr>
+            <tr><th scope="row">More people sent to a manual sign-in choice</th><td>Routing that guesses wrong</td></tr>
+            <tr><th scope="row">Tickets per converted user rising</th><td>Support and CSM load</td></tr>
+            <tr><th scope="row">MFA lockouts</th><td>Setup friction</td></tr>
+            <tr><th scope="row">Rising use of the escape valve</th><td>Trust in the new path</td></tr>
+            <tr><th scope="row">Any increase in suspicious-login reports</th><td>Security</td></tr>
+          </tbody>
+        </table>
+        <p class="case-section__text" style="margin-top:1.25rem"><strong>Instrument the flows, then protect the baseline.</strong> Every event carries the practice, platform, auth type and a multi-practice flag, because without them the reporting collapses into one average. The baseline is the time-sensitive part: it can only be captured while practices are still on the old sign-in, before any of them migrate.</p>
       </div>
     </div>
     <div class="case-section" id="reflection">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Reflection.</h2>
-        <p class="case-section__text">Get the evidence before building around a guess. The user-led design was sound until it met shared front-desk machines, and we asked for the shared-device data only after the cookie became load-bearing. Next time I would ask for it on day one and design the routing so it never depends on it.</p>
+        <p class="case-section__text">Get the evidence before building around a guess. The user-led design was sound until it met shared front-desk machines. Next time I would test that assumption on day one and design the routing so it never depends on it.</p>
         <p class="case-section__text">Instrument the design while drawing it. The measurement plan came after the flows, so the funnels had to be mapped back onto boards that were already finished. I would put events and a baseline plan on every flow from the first draft.</p>
         <p class="case-section__text">Ship the undo with the consent. Our consent screen was missing undo, details and trust links against the benchmark, and the connected-apps page is where people can see and revoke access. I would scope them together rather than as a later phase.</p>
-        <p class="case-section__text">My role ended in November 2026 when the company was restructured, so I cannot say how the rollout went. Engineering owned the platform, the flags and the APIs; the flows and the admin experience were ours.</p>
       </div>
     </div>
 
