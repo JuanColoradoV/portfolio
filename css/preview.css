@@ -196,6 +196,9 @@ a:focus-visible{outline:3px solid var(--acid-on-dark);outline-offset:4px;border-
 .career{padding:0 1.5rem;list-style:none;border:1px solid var(--line-d);border-radius:var(--radius-md);background:rgba(255,255,255,.025)}
 .career li{padding:1.5rem 0;display:grid;grid-template-columns:8.5rem 1fr;gap:2rem;border-bottom:1px solid var(--line-d)}
 .career li:last-child{border-bottom:0}
+.career li.career__group{display:block;padding:1.1rem 0 .9rem}
+.career__group h3{font-size:var(--t-label);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dark-2)}
+.career__group p{margin-top:.35rem;color:var(--text-dark);font-size:var(--t-small);line-height:1.55}
 .career time{padding-top:.4rem;font-size:.68rem;letter-spacing:.04em;text-transform:none;color:var(--text-dark-2)}
 .career strong{display:block;font-size:1.35rem;font-weight:600;letter-spacing:-.02em}
 .career span{display:block;margin-top:.4rem;color:var(--text-dark);font-size:var(--t-small);line-height:1.6}
