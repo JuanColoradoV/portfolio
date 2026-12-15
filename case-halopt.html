@@ -5,13 +5,13 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado</title>
-  <meta name="description" content="Equity partner at HaloPT, a physical-therapy platform. I designed the Editorial Clinical design system and the product, and built most of it with Claude Code and Codex: patient app, camera rep counting, clinic desk.">
+  <meta name="description" content="HaloPT case study: the Editorial Clinical design system, a patient app with camera rep counting, and a clinic desk, designed and built by Juan Colorado.">
   <meta name="author" content="Juan David Colorado Vargas">
   <link rel="canonical" href="https://juancoloradov.github.io/portfolio/case-halopt.html">
 
   <!-- Open Graph -->
   <meta property="og:title" content="HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado">
-  <meta property="og:description" content="Equity partner at HaloPT, a physical-therapy platform. I designed the Editorial Clinical design system and the product, and built most of it with Claude Code and Codex.">
+  <meta property="og:description" content="HaloPT case study: the Editorial Clinical design system, a patient app with camera rep counting, and a clinic desk, designed and built by Juan Colorado.">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Juan David Colorado">
@@ -21,7 +21,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado">
-  <meta name="twitter:description" content="Equity partner at HaloPT, a physical-therapy platform. I designed the Editorial Clinical design system and the product, and built most of it with Claude Code and Codex.">
+  <meta name="twitter:description" content="HaloPT case study: the Editorial Clinical design system, a patient app with camera rep counting, and a clinic desk, designed and built by Juan Colorado.">
   <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/mocks/halopt-og.jpg">
 
   <meta name="theme-color" content="#FAFAF8">
@@ -39,8 +39,8 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css?v=20260730c">
-  <link rel="stylesheet" href="css/case-v2.css?v=9">
-  <link rel="stylesheet" href="css/case-halopt.css?v=2">
+  <link rel="stylesheet" href="css/case-v2.css?v=10">
+  <link rel="stylesheet" href="css/case-halopt.css?v=3">
   <script src="js/main.js?v=20260705c" defer></script>
 </head>
 <body class="loading case-v2">
@@ -81,7 +81,7 @@
         <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
         <p class="case-hero__company">HaloPT &middot; Aug 2026 &ndash; present &middot; In testing with real users</p>
         <h1 class="case-hero__title">A clinical design system, shipped as a real product</h1>
-        <p class="case-hero__subtitle">I am an equity partner at HaloPT, a physical-therapy platform for clinics and their patients. I designed the product and its design system, then built most of it with Claude Code and Codex: tokens, patient app, camera rep counting and the clinic desk.</p>
+        <p class="case-hero__subtitle">HaloPT is a personal project I build in my free time, as an equity partner. It is a physical-therapy platform for clinics and their patients. I made the product and design decisions and designed its design system, then built most of it, using Claude Code and Codex as tools to move faster: tokens, patient app, camera rep counting and the clinic desk.</p>
 
         <div class="case-meta">
           <div class="case-meta__item">
@@ -99,6 +99,10 @@
           <div class="case-meta__item">
             <span class="case-meta__label">Tools</span>
             <span class="case-meta__value">Figma, Pencil, Flutter, Next.js, Claude Code, Codex</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Design system</span>
+            <span class="case-meta__value"><a href="ds-halopt.html">Explore Editorial Clinical &rarr;</a></span>
           </div>
         </div>
         <div class="case-hero__cover">
@@ -153,6 +157,7 @@
         <h2 class="hp-h2">Editorial Clinical: one contract, three surfaces.</h2>
         <p class="hp-text">I built the design system as a contract first and a library second. <strong>Editorial Clinical</strong> is a token file that the Next.js web app, the Flutter app and the email templates all consume. The look is warm paper, near-black ink and two accents (sage for clinical and signed, clay for patient warmth), with an editorial serif for headlines so the product reads as calm rather than dashboard-like. The tagline in the file is &ldquo;Less aurora; more morning rounds&rdquo;: it replaced an earlier glassmorphism direction.</p>
         <figure class="case-image" role="button" tabindex="0" style="margin:2rem 0"><img src="assets/mocks/halopt-ds-board.webp" alt="Editorial Clinical spec sheet: color tokens, type roles, status pills, field, confirm dialog and the desk patient view" width="2400" height="1350" loading="lazy" decoding="async"><figcaption class="case-image__caption">Editorial Clinical at a glance: tokens, type roles and components from the shipped library.</figcaption></figure>
+        <p class="hp-cta-row"><a class="hp-cta" href="ds-halopt.html">Explore the design system &rarr;</a><span class="hp-cta-note">A public reference page: color, type, spacing, rebuilt components, accessibility notes and tokens to code.</span></p>
 
         <h3 class="hp-h3">Tokens</h3>
         <p class="hp-text">Colors are authored in OKLCH and carry computed sRGB hex values, with light and dark modes and a white-label override. Each token has a description that says what it is for, so a developer or an AI agent can pick the right one without asking me. Swatches below use the real values from <code>tokens.json</code>.</p>
@@ -181,7 +186,7 @@
         <h3 class="hp-h3">From tokens to code</h3>
         <p class="hp-text">The same sage token, in the contract and in each platform that paints it. The web uses CSS variables mapped into Tailwind; Flutter uses precomputed constants; email uses hex-only utility classes because mail clients ignore variables and <code>oklch()</code>.</p>
         <div class="hp-codes">
-          <div class="hp-code"><div class="hp-code__head">designs/system/tokens.json</div><pre>"sage": {
+          <div class="hp-code"><div class="hp-code__head">designs/system/tokens.json</div><pre tabindex="0" role="region" aria-label="Code sample, scrollable">"sage": {
   "$type": "color",
   "$description": "Primary brand accent: clinical,
     recovery, vitals, signed",
@@ -190,13 +195,13 @@
   "modes": { "dark": { "oklch": "0.78 0.110 162",
                        "hex": "#70CDA2" } }
 }</pre></div>
-          <div class="hp-code"><div class="hp-code__head">web &middot; brand.css + tailwind.config.js</div><pre>:root { --sage: oklch(0.52 0.075 162); }
+          <div class="hp-code"><div class="hp-code__head">web &middot; brand.css + tailwind.config.js</div><pre tabindex="0" role="region" aria-label="Code sample, scrollable">:root { --sage: oklch(0.52 0.075 162); }
 [data-theme="dark"] { --sage: oklch(0.78 0.110 162); }
 
 /* tailwind.config.js */
 sage: { DEFAULT: 'var(--sage)',
         deep: 'var(--sage-deep)', ... }</pre></div>
-          <div class="hp-code"><div class="hp-code__head">flutter &middot; halo_tokens.dart</div><pre>// Source of truth: designs/system/tokens.json
+          <div class="hp-code"><div class="hp-code__head">flutter &middot; halo_tokens.dart</div><pre tabindex="0" role="region" aria-label="Code sample, scrollable">// Source of truth: designs/system/tokens.json
 static const Color sage     = Color(0xFF3D765C);
 static const Color sageDeep = Color(0xFF074F35);
 static const Color sageSoft = Color(0xFFCEEDDC);
@@ -262,6 +267,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
           <li><b>Pulse on every counted rep.</b> The count is confirmed with a small pulse, so the patient knows a rep registered without reading numbers.</li>
           <li><b>Seated arm exercises.</b> Not every patient can stand. Arm exercises such as the pendulum are designed for a seated position, and the engine counts full swings on the moving arm.</li>
           <li><b>The patient can always finish without the camera.</b> Leaving or finishing is never blocked by tracking. Stepping out of view pauses rather than ends the set.</li>
+          <li><b>No number is better than a wrong number.</b> When the camera cannot track the movement, it shows no count. It asks the patient to step back inside the on-screen guide, then counting resumes.</li>
           <li><b>Telemetry without patient identity.</b> Usage signals carry no patient identity, and the app never shows degrees, scores or a diagnosis to the patient.</li>
           <li><b>The therapist sets the arm range.</b> Targets belong to the clinician, not to a default.</li>
           <li><b>Four-week trend for the therapist.</b> Check-ins roll up to a four-week view, so the visit starts from a trend and not from memory.</li>

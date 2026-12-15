@@ -83,3 +83,12 @@
 
 .case-v2 .case-hero__cover{aspect-ratio:auto}
 .case-v2 .case-hero__cover img{height:auto;object-fit:contain}
+
+/* Link to the standalone design-system reference page */
+.case-v2 .case-meta__value a{color:var(--case-mint);text-decoration:underline;text-underline-offset:3px}
+.case-v2 .case-meta__value a:hover{color:var(--case-white)}
+.case-v2 .hp-cta-row{max-width:var(--case-max);margin:0 auto 2rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.25rem}
+.case-v2 .hp-cta{min-height:48px;padding:.75rem 1.4rem;display:inline-flex;align-items:center;border-radius:var(--case-radius-sm);background:var(--case-ink);color:var(--case-paper);font-size:.95rem;font-weight:600;letter-spacing:-.005em;text-decoration:none;transition:background .15s,transform .15s}
+.case-v2 .hp-cta:hover{background:#2a352f;transform:translateY(-1px)}
+.case-v2 .hp-cta-note{max-width:52ch;color:#4f5752;font-size:.9rem;line-height:1.55}
+@media(prefers-reduced-motion:reduce){.case-v2 .hp-cta{transition:none}.case-v2 .hp-cta:hover{transform:none}}

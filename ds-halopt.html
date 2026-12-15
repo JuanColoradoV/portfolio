@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editorial Clinical: the HaloPT design system reference | Juan David Colorado</title>
+  <meta name="description" content="Reference for Editorial Clinical, the design system I created for HaloPT: color, type, spacing, radius and elevation tokens, rebuilt components, accessibility decisions and tokens to code for web, Flutter and email.">
+  <meta name="author" content="Juan David Colorado Vargas">
+  <link rel="canonical" href="https://juancoloradov.github.io/portfolio/ds-halopt.html">
+
+  <meta property="og:title" content="Editorial Clinical: the HaloPT design system reference | Juan David Colorado">
+  <meta property="og:description" content="Tokens, components and accessibility decisions of the Editorial Clinical design system I created for HaloPT. One token contract for web, Flutter and email.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Juan David Colorado">
+  <meta property="og:url" content="https://juancoloradov.github.io/portfolio/ds-halopt.html">
+  <meta property="og:image" content="https://juancoloradov.github.io/portfolio/assets/mocks/halopt-og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Editorial Clinical: the HaloPT design system reference | Juan David Colorado">
+  <meta name="twitter:description" content="Tokens, components and accessibility decisions of the Editorial Clinical design system I created for HaloPT.">
+  <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/mocks/halopt-og.jpg">
+
+  <meta name="theme-color" content="#FAFAF8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+
+  <link rel="stylesheet" href="css/styles.css?v=20260730c">
+  <link rel="stylesheet" href="css/case-v2.css?v=10">
+  <link rel="stylesheet" href="css/ds-halopt.css?v=1">
+  <script src="js/main.js?v=20260705c" defer></script>
+</head>
+<body class="loading case-v2 ds-page">
+  <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
+  <script>document.body.classList.remove('loading');document.body.classList.add('loaded');</script>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/juan-colorado-mark.svg" alt="" width="64" height="64"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Senior Product Designer</small></span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="theme-toggle__moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
+        <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=11" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+        <li class="nav__indicator" aria-hidden="true"></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <main id="main" class="ds">
+
+    <header class="ds-hero">
+      <div class="ds-wrap">
+        <a href="case-halopt.html#system" class="ds-back">&larr; Back to the HaloPT case</a>
+        <p class="ds-eyebrow">HaloPT &middot; Design system reference &middot; v2.1.0</p>
+        <h1 class="ds-title">Editorial <em>Clinical</em></h1>
+        <p class="ds-lede">Less aurora; more morning rounds. A light-first system of warm paper, near-black ink and two accents, built as one token contract for the web app, the Flutter app and email.</p>
+        <p class="ds-byline">Created by Juan Colorado. This page rebuilds the tokens and components in plain HTML and CSS from the contract, with sample data only.</p>
+        <nav class="ds-toc" aria-label="On this page">
+          <a href="#intro">Intro</a>
+          <a href="#color">Color</a>
+          <a href="#type">Typography</a>
+          <a href="#shape">Space, radius, elevation</a>
+          <a href="#components">Components</a>
+          <a href="#a11y">Accessibility</a>
+          <a href="#code">Tokens to code</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 1. Intro -->
+    <section class="ds-section" id="intro" aria-labelledby="intro-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">01 &middot; Intro</p>
+        <h2 class="ds-h2" id="intro-h">One contract, three surfaces.</h2>
+        <div class="ds-cols">
+          <div>
+            <p class="ds-text"><strong>Editorial Clinical</strong> is the HaloPT design system, version 2.1.0. It is light-first paper with ink, sage and clay families, and it replaced an earlier Aurora glassmorphism direction. Its tagline is &ldquo;Less aurora; more morning rounds.&rdquo;</p>
+            <p class="ds-text">A single file, <code>tokens.json</code>, is the contract for color, type and radius. It is not generated into code: each platform mirrors it by hand, and the mirrors are the contract. Source values are authored in OKLCH with computed sRGB hex alongside them.</p>
+          </div>
+          <div>
+            <h3 class="ds-h3 ds-h3--tight">Principles, as written in the contract</h3>
+            <ul class="ds-principles">
+              <li><b>Light-first.</b> Warm paper is the default surface. Dark and a white-label &ldquo;Peak&rdquo; theme are defined but not switched on in the product.</li>
+              <li><b>Ink, sage, clay.</b> Sage carries clinical, recovery and signed states. Clay carries patient warmth and encouragement.</li>
+              <li><b>Every token says what it is for.</b> Each one has a description, so a developer or an agent can choose the right one.</li>
+              <li><b>Emphasis is not the default.</b> Subheads are roman, not italic.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="ds-h3">How each surface consumes it</h3>
+        <div class="ds-surfaces">
+          <div class="ds-card ds-surface">
+            <p class="ds-mono-label">Web &middot; Next.js</p>
+            <h4>CSS variables and Tailwind</h4>
+            <p>OKLCH values as CSS custom properties. Tailwind maps colors, type scale, radius and shadow to those variables. Light is the default theme.</p>
+          </div>
+          <div class="ds-card ds-surface">
+            <p class="ds-mono-label">App &middot; Flutter</p>
+            <h4>Precomputed constants</h4>
+            <p>Static color and dimension constants in hex, and bundled Newsreader, Geist and Geist Mono. The app is locked to the light theme.</p>
+          </div>
+          <div class="ds-card ds-surface">
+            <p class="ds-mono-label">Email</p>
+            <h4>Hex-only utility classes</h4>
+            <p>No CSS variables and no <code>oklch()</code>, because mail clients ignore them. Web-safe font fallbacks stand in for the brand fonts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Color -->
+    <section class="ds-section ds-section--alt" id="color" aria-labelledby="color-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">02 &middot; Color tokens</p>
+        <h2 class="ds-h2" id="color-h">Paper, ink, sage and clay.</h2>
+        <p class="ds-text">Swatches are generated from <code>tokens.json</code>: light-mode value, OKLCH source and the usage written in the contract. Dark values and the Peak white-label override (slate and amber in place of sage and clay) exist in the file and are not shown here because the product ships light.</p>
+        <p class="ds-note"><strong>Hint ink.</strong> <code>ink-4</code> is shown as authored in the contract, #95918F. The shipped web and Flutter apps paint #76706D instead, for contrast. See <a href="#a11y">Accessibility</a>.</p>
+<h3 class="ds-h3">Surfaces and rules</h3>
+<ul class="sws" role="list">
+<li class="sw"><div class="sw__chip sw__chip--edge" style="background:#FBFAF7"></div><div class="sw__meta"><b>paper</b><code>#FBFAF7</code><span class="sw__ok">oklch(0.985 0.004 85)</span><span class="sw__use">Warm off-white page surface</span></div></li>
+<li class="sw"><div class="sw__chip sw__chip--edge" style="background:#F5F3EF"></div><div class="sw__meta"><b>paper-2</b><code>#F5F3EF</code><span class="sw__ok">oklch(0.965 0.006 85)</span><span class="sw__use">Card raise — single-step elevation</span></div></li>
+<li class="sw"><div class="sw__chip sw__chip--edge" style="background:#ECE9E4"></div><div class="sw__meta"><b>paper-3</b><code>#ECE9E4</code><span class="sw__ok">oklch(0.935 0.008 85)</span><span class="sw__use">Deep raise — two-step elevation, skeleton bg</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#DAD7D0"></div><div class="sw__meta"><b>rule</b><code>#DAD7D0</code><span class="sw__ok">oklch(0.88 0.010 85)</span><span class="sw__use">Hairline rules and dividers</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#BBB7AF"></div><div class="sw__meta"><b>rule-strong</b><code>#BBB7AF</code><span class="sw__ok">oklch(0.78 0.012 85)</span><span class="sw__use">Stronger rule — input borders</span></div></li>
+</ul>
+<h3 class="ds-h3">Ink</h3>
+<ul class="sws" role="list">
+<li class="sw"><div class="sw__chip" style="background:#16100D"></div><div class="sw__meta"><b>ink</b><code>#16100D</code><span class="sw__ok">oklch(0.18 0.012 50)</span><span class="sw__use">Warm near-black — primary text and chrome</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#37312E"></div><div class="sw__meta"><b>ink-2</b><code>#37312E</code><span class="sw__ok">oklch(0.32 0.010 50)</span><span class="sw__use">Secondary ink — body and subheads</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#67625F"></div><div class="sw__meta"><b>ink-3</b><code>#67625F</code><span class="sw__ok">oklch(0.50 0.008 50)</span><span class="sw__use">Muted ink — captions, helper text</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#95918F"></div><div class="sw__meta"><b>ink-4</b><code>#95918F</code><span class="sw__ok">oklch(0.66 0.006 50)</span><span class="sw__use">Hint ink — placeholders, separators</span></div></li>
+</ul>
+<h3 class="ds-h3">Sage: clinical, signed</h3>
+<ul class="sws" role="list">
+<li class="sw"><div class="sw__chip" style="background:#3D765C"></div><div class="sw__meta"><b>sage</b><code>#3D765C</code><span class="sw__ok">oklch(0.52 0.075 162)</span><span class="sw__use">Primary brand accent — clinical, recovery, vitals, signed</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#074F35"></div><div class="sw__meta"><b>sage-deep</b><code>#074F35</code><span class="sw__ok">oklch(0.38 0.080 162)</span><span class="sw__use">Locked / signed accent</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#CEEDDC"></div><div class="sw__meta"><b>sage-soft</b><code>#CEEDDC</code><span class="sw__ok">oklch(0.92 0.040 162)</span><span class="sw__use">Sage tint background — banners, tags</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#A2D1B8"></div><div class="sw__meta"><b>sage-edge</b><code>#A2D1B8</code><span class="sw__ok">oklch(0.82 0.060 162)</span><span class="sw__use">Sage tag/banner border</span></div></li>
+</ul>
+<h3 class="ds-h3">Clay: patient warmth</h3>
+<ul class="sws" role="list">
+<li class="sw"><div class="sw__chip" style="background:#C56A3E"></div><div class="sw__meta"><b>clay</b><code>#C56A3E</code><span class="sw__ok">oklch(0.62 0.130 45)</span><span class="sw__use">Secondary accent — patient warmth, encouragement</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#97400D"></div><div class="sw__meta"><b>clay-deep</b><code>#97400D</code><span class="sw__ok">oklch(0.48 0.130 45)</span><span class="sw__use">Clay deep — pressed, headlines on clay</span></div></li>
+<li class="sw"><div class="sw__chip sw__chip--edge" style="background:#FFE6D1"></div><div class="sw__meta"><b>clay-soft</b><code>#FFE6D1</code><span class="sw__ok">oklch(0.94 0.040 60)</span><span class="sw__use">Clay tint background</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#FDC2A2"></div><div class="sw__meta"><b>clay-edge</b><code>#FDC2A2</code><span class="sw__ok">oklch(0.86 0.080 50)</span><span class="sw__use">Clay tag/banner border</span></div></li>
+</ul>
+<h3 class="ds-h3">Status</h3>
+<ul class="sws" role="list">
+<li class="sw"><div class="sw__chip" style="background:#398261"></div><div class="sw__meta"><b>ok</b><code>#398261</code><span class="sw__ok">oklch(0.55 0.090 162)</span><span class="sw__use">Status — success</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#2E7B9C"></div><div class="sw__meta"><b>info</b><code>#2E7B9C</code><span class="sw__ok">oklch(0.55 0.090 230)</span><span class="sw__use">Status — informational</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#D0901E"></div><div class="sw__meta"><b>warn</b><code>#D0901E</code><span class="sw__ok">oklch(0.70 0.140 75)</span><span class="sw__use">Status — warning</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#753E00"></div><div class="sw__meta"><b>warn-deep</b><code>#753E00</code><span class="sw__ok">oklch(0.42 0.130 75)</span><span class="sw__use">Warning text on warn-soft bg</span></div></li>
+<li class="sw"><div class="sw__chip sw__chip--edge" style="background:#FFEFD5"></div><div class="sw__meta"><b>warn-soft</b><code>#FFEFD5</code><span class="sw__ok">oklch(0.96 0.040 75)</span><span class="sw__use">Warning banner background</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#EAC490"></div><div class="sw__meta"><b>warn-edge</b><code>#EAC490</code><span class="sw__ok">oklch(0.84 0.080 75)</span><span class="sw__use">Warning border</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#BF3F36"></div><div class="sw__meta"><b>crit</b><code>#BF3F36</code><span class="sw__ok">oklch(0.55 0.165 28)</span><span class="sw__use">Status — critical / error</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#861210"></div><div class="sw__meta"><b>crit-deep</b><code>#861210</code><span class="sw__ok">oklch(0.40 0.150 28)</span><span class="sw__use">AA-compliant text on crit-soft</span></div></li>
+<li class="sw"><div class="sw__chip sw__chip--edge" style="background:#FFE2DC"></div><div class="sw__meta"><b>crit-soft</b><code>#FFE2DC</code><span class="sw__ok">oklch(0.94 0.040 28)</span><span class="sw__use">Critical banner / tag background</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#FBB7AE"></div><div class="sw__meta"><b>crit-edge</b><code>#FBB7AE</code><span class="sw__ok">oklch(0.84 0.080 28)</span><span class="sw__use">Critical border</span></div></li>
+</ul>
+<h3 class="ds-h3">Pain ramp, 0 to 10</h3>
+<ul class="sws" role="list">
+<li class="sw"><div class="sw__chip" style="background:#467F64"></div><div class="sw__meta"><b>pain-0</b><code>#467F64</code><span class="sw__ok">oklch(0.55 0.075 162)</span><span class="sw__use">Pain ramp 0/10 — none</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#8A8B3E"></div><div class="sw__meta"><b>pain-3</b><code>#8A8B3E</code><span class="sw__ok">oklch(0.62 0.100 110)</span><span class="sw__use">Pain ramp 3/10 — mild</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#D0901E"></div><div class="sw__meta"><b>pain-5</b><code>#D0901E</code><span class="sw__ok">oklch(0.70 0.140 75)</span><span class="sw__use">Pain ramp 5/10 — moderate</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#CD632D"></div><div class="sw__meta"><b>pain-7</b><code>#CD632D</code><span class="sw__ok">oklch(0.62 0.150 45)</span><span class="sw__use">Pain ramp 7/10 — high</span></div></li>
+<li class="sw"><div class="sw__chip" style="background:#BF3F36"></div><div class="sw__meta"><b>pain-9</b><code>#BF3F36</code><span class="sw__ok">oklch(0.55 0.165 28)</span><span class="sw__use">Pain ramp 9/10 — severe</span></div></li>
+</ul>
+
+      </div>
+    </section>
+
+    <!-- 3. Typography -->
+    <section class="ds-section" id="type" aria-labelledby="type-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">03 &middot; Typography</p>
+        <h2 class="ds-h2" id="type-h">An editorial serif, a quiet sans.</h2>
+        <p class="ds-text">Three families do all the work: Newsreader for display and headlines, Geist for interface and body, Geist Mono for eyebrows and numbers. The contract names a fallback chain for each.</p>
+        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader, Geist and Geist Mono are not self-hosted in this portfolio, and its policy allows only same-origin fonts, so they are not loaded here. The specimens below use the closest available face and show real sizes, weights, line heights and tracking from the contract: Newsreader falls back to the contract&rsquo;s own serif chain (Charter, Iowan Old Style, Georgia), Geist to the portfolio&rsquo;s Inter, and Geist Mono to its JetBrains Mono. Letterforms differ slightly from the shipped app.</p>
+        <div class="ds-families">
+          <div class="ds-card ds-family">
+            <p class="ds-mono-label">Serif &middot; display</p>
+            <p class="ds-family__sample ds-serif" aria-hidden="true">Aa</p>
+            <h4>Newsreader</h4>
+            <p class="ds-family__stack">Stack: &lsquo;Newsreader&rsquo;, &lsquo;Charter&rsquo;, &lsquo;Iowan Old Style&rsquo;, Georgia, serif</p>
+            <p class="ds-family__fb">Shown here with: Charter / Georgia fallback</p>
+          </div>
+          <div class="ds-card ds-family">
+            <p class="ds-mono-label">Sans &middot; UI and body</p>
+            <p class="ds-family__sample ds-sans" aria-hidden="true">Aa</p>
+            <h4>Geist</h4>
+            <p class="ds-family__stack">Stack: &lsquo;Geist&rsquo;, &lsquo;S&ouml;hne&rsquo;, ui-sans-serif, system-ui, sans-serif</p>
+            <p class="ds-family__fb">Shown here with: Inter (loaded locally)</p>
+          </div>
+          <div class="ds-card ds-family">
+            <p class="ds-mono-label">Mono &middot; eyebrow, numbers</p>
+            <p class="ds-family__sample ds-mono" aria-hidden="true">Aa</p>
+            <h4>Geist Mono</h4>
+            <p class="ds-family__stack">Stack: &lsquo;Geist Mono&rsquo;, &lsquo;JetBrains Mono&rsquo;, ui-monospace, monospace</p>
+            <p class="ds-family__fb">Shown here with: JetBrains Mono (loaded locally)</p>
+          </div>
+        </div>
+        <h3 class="ds-h3">Type scale</h3>
+        <div class="ds-scale">
+<div class="ty"><div class="ty__spec"><b>display</b><span>Newsreader · 88/0.98 · 400</span><span>tracking -0.025em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.025em;line-height:0.98;font-size:min(88px,9.78vw);">Morning rounds</p></div>
+<div class="ty"><div class="ty__spec"><b>display-italic</b><span>Newsreader · 56/1.0 · 400 · italic</span><span>tracking -0.025em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.025em;line-height:1.0;font-size:min(56px,6.22vw);font-style:italic;">The visit continues at home.</p></div>
+<div class="ty"><div class="ty__spec"><b>headline</b><span>Newsreader · 32/1.1 · 400</span><span>tracking -0.02em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.02em;line-height:1.1;font-size:32px;">Today, in one calm view</p></div>
+<div class="ty"><div class="ty__spec"><b>subhead</b><span>Newsreader · 20/1.3 · 400</span><span>tracking -0.012em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.012em;line-height:1.3;font-size:20px;">Follow-up with your therapist</p></div>
+<div class="ty"><div class="ty__spec"><b>body</b><span>Geist · 16/1.5 · 400</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:400;letter-spacing:0em;line-height:1.5;font-size:16px;">Do the three exercises below, then tell us how each one went. Stop if a movement hurts or feels unsafe.</p></div>
+<div class="ty"><div class="ty__spec"><b>row-title</b><span>Geist · 16/1.5 · 500</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:500;letter-spacing:0em;line-height:1.5;font-size:16px;">Heel slides</p></div>
+<div class="ty"><div class="ty__spec"><b>body-sm</b><span>Geist · 14/1.45 · 400</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:400;letter-spacing:0em;line-height:1.45;font-size:14px;">3 sets of 10 · Left knee</p></div>
+<div class="ty"><div class="ty__spec"><b>label</b><span>Geist · 14/1.45 · 500</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:500;letter-spacing:0em;line-height:1.45;font-size:14px;">Save changes</p></div>
+<div class="ty"><div class="ty__spec"><b>caption</b><span>Geist · 13/1.4 · 500</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:500;letter-spacing:0em;line-height:1.4;font-size:13px;">Updated 2 hours ago</p></div>
+<div class="ty"><div class="ty__spec"><b>eyebrow</b><span>Geist Mono · 11/1.2 · 600 · uppercase</span><span>tracking 0.14em</span></div><p class="ty__sample" style="font-family:var(--mono);font-weight:600;letter-spacing:0.14em;line-height:1.2;font-size:11px;text-transform:uppercase;">Today · 4 visits</p></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Shape -->
+    <section class="ds-section ds-section--alt" id="shape" aria-labelledby="shape-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">04 &middot; Spacing, radius, elevation</p>
+        <h2 class="ds-h2" id="shape-h">A 4 px grid and soft paper shadows.</h2>
+
+        <h3 class="ds-h3">Spacing</h3>
+        <p class="ds-text">Ten steps on a 4 px base grid. Bars are drawn at true width.</p>
+        <ul class="ds-spacing" role="list">
+<li class="sp"><span class="sp__k">space-1</span><span class="sp__bar" style="width:4px" aria-hidden="true"></span><span class="sp__v">4 px · 0.25rem</span></li>
+<li class="sp"><span class="sp__k">space-2</span><span class="sp__bar" style="width:8px" aria-hidden="true"></span><span class="sp__v">8 px · 0.5rem</span></li>
+<li class="sp"><span class="sp__k">space-3</span><span class="sp__bar" style="width:12px" aria-hidden="true"></span><span class="sp__v">12 px · 0.75rem</span></li>
+<li class="sp"><span class="sp__k">space-4</span><span class="sp__bar" style="width:16px" aria-hidden="true"></span><span class="sp__v">16 px · 1rem</span></li>
+<li class="sp"><span class="sp__k">space-5</span><span class="sp__bar" style="width:20px" aria-hidden="true"></span><span class="sp__v">20 px · 1.25rem</span></li>
+<li class="sp"><span class="sp__k">space-6</span><span class="sp__bar" style="width:24px" aria-hidden="true"></span><span class="sp__v">24 px · 1.5rem</span></li>
+<li class="sp"><span class="sp__k">space-8</span><span class="sp__bar" style="width:32px" aria-hidden="true"></span><span class="sp__v">32 px · 2rem</span></li>
+<li class="sp"><span class="sp__k">space-10</span><span class="sp__bar" style="width:40px" aria-hidden="true"></span><span class="sp__v">40 px · 2.5rem</span></li>
+<li class="sp"><span class="sp__k">space-12</span><span class="sp__bar" style="width:48px" aria-hidden="true"></span><span class="sp__v">48 px · 3rem</span></li>
+<li class="sp"><span class="sp__k">space-16</span><span class="sp__bar" style="width:64px" aria-hidden="true"></span><span class="sp__v">64 px · 4rem</span></li>
+
+        </ul>
+
+        <h3 class="ds-h3">Radius</h3>
+        <p class="ds-text">Six steps, plus a separate 8 px <code>radius-control</code> defined for web controls. The controls that ship today still use <code>radius-2</code> (10 px), and the buttons and fields below follow what ships.</p>
+        <ul class="ds-radii" role="list">
+<li class="rd"><div class="rd__box" style="border-radius:6px" aria-hidden="true"></div><b>radius-1</b><code>6px</code><span>Tight — small chips</span></li>
+<li class="rd"><div class="rd__box" style="border-radius:10px" aria-hidden="true"></div><b>radius-2</b><code>10px</code><span>Flutter Material buttons and inputs</span></li>
+<li class="rd"><div class="rd__box" style="border-radius:8px" aria-hidden="true"></div><b>radius-control</b><code>8px</code><span>Control radius for web buttons and inputs. Distinct from radius-2.</span></li>
+<li class="rd"><div class="rd__box" style="border-radius:14px" aria-hidden="true"></div><b>radius-3</b><code>14px</code><span>Cards, modals</span></li>
+<li class="rd"><div class="rd__box" style="border-radius:20px" aria-hidden="true"></div><b>radius-4</b><code>20px</code><span>Hero / large surfaces</span></li>
+<li class="rd"><div class="rd__box" style="border-radius:999px" aria-hidden="true"></div><b>radius-pill</b><code>999px</code><span>Pills, avatars</span></li>
+
+        </ul>
+
+        <h3 class="ds-h3">Elevation</h3>
+        <p class="ds-text">Three shadow steps, each a one-pixel rule plus a soft, low-opacity blur, so cards sit on the page like paper rather than glass. Focus is a separate ring: two pixels of paper, then two pixels of <code>sage-deep</code>.</p>
+        <ul class="ds-shadows" role="list">
+<li class="sh"><div class="sh__box" style="box-shadow:0 1px 0 #DAD7D0, 0 1px 2px rgba(40,30,20,0.04)" aria-hidden="true"></div><b>shadow-1</b><span>Card resting — paper-soft</span></li>
+<li class="sh"><div class="sh__box" style="box-shadow:0 1px 0 #DAD7D0, 0 6px 18px -8px rgba(40,30,20,0.10)" aria-hidden="true"></div><b>shadow-2</b><span>Card hover / popover</span></li>
+<li class="sh"><div class="sh__box" style="box-shadow:0 1px 0 #D6D3CC, 0 16px 40px -16px rgba(40,30,20,0.18)" aria-hidden="true"></div><b>shadow-3</b><span>Modal / dropdown</span></li>
+
+          <li class="sh"><div class="sh__box sh__box--focus" aria-hidden="true"></div><b>shadow-focus</b><span>Keyboard focus ring. Sage-deep on paper.</span></li>
+        </ul>
+
+        <div class="ds-two">
+          <div>
+            <h3 class="ds-h3">Touch targets</h3>
+            <ul class="ds-targets" role="list">
+<li><span class="tt__box" style="height:44px;min-width:44px" aria-hidden="true"></span><b>minimum</b><code>44px</code><span>WCAG minimum</span></li><li><span class="tt__box" style="height:48px;min-width:48px" aria-hidden="true"></span><b>comfortable</b><code>48px</code><span>Recommended</span></li><li><span class="tt__box" style="height:56px;min-width:56px" aria-hidden="true"></span><b>large</b><code>56px</code><span>Primary session actions</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="ds-h3">Motion</h3>
+            <p class="ds-text">Four durations and two easings. Reduced motion is respected in the web app.</p>
+            <ul class="ds-motion" role="list"><li><b>micro</b><code>120ms</code></li><li><b>fast</b><code>160ms</code></li><li><b>normal</b><code>240ms</code></li><li><b>slow</b><code>360ms</code></li><li><b>ease-out</b><code>cubic-bezier(0.33, 1, 0.68, 1)</code></li><li><b>ease-in-out</b><code>cubic-bezier(0.65, 0, 0.35, 1)</code></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Components -->
+    <section class="ds-section" id="components" aria-labelledby="comp-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">05 &middot; Components</p>
+        <h2 class="ds-h2" id="comp-h">Rebuilt from the tokens, with their states.</h2>
+        <p class="ds-text">Everything below is plain HTML and CSS using the values above. Static state labels show states that are normally triggered by the pointer or keyboard. All names and data are samples.</p>
+
+        <!-- Buttons -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Buttons</h3>
+          <div class="ds-demo ds-demo--paper">
+            <div class="ds-row">
+              <div class="ds-item"><button type="button" class="btn btn--primary">Save changes</button><span class="ds-state">Primary &middot; ink</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--sage">Mark as done</button><span class="ds-state">Secondary &middot; sage</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--ghost">Cancel</button><span class="ds-state">Ghost</span></div>
+            </div>
+            <div class="ds-row">
+              <div class="ds-item"><button type="button" class="btn btn--primary is-hover">Save changes</button><span class="ds-state">Hover</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--primary is-focus">Save changes</button><span class="ds-state">Focus</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--primary" disabled>Save changes</button><span class="ds-state">Disabled</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--ghost" disabled>Cancel</button><span class="ds-state">Disabled &middot; ghost</span></div>
+            </div>
+            <div class="ds-row ds-row--end">
+              <div class="ds-item"><button type="button" class="btn btn--primary btn--sm">Save</button><span class="ds-state">Small &middot; 32 px</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--primary">Save</button><span class="ds-state">Default &middot; 40 px</span></div>
+              <div class="ds-item"><button type="button" class="btn btn--primary btn--lg">Start today&rsquo;s exercises</button><span class="ds-state">Large &middot; 56 px, session actions</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fields -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Fields</h3>
+          <div class="ds-demo ds-demo--paper ds-fields">
+            <div class="ds-item ds-item--col">
+              <label for="f-default" class="field__label">Email</label>
+              <input id="f-default" class="input" type="email" placeholder="name@example.com" autocomplete="off">
+              <span class="field__hint">We only use it to send the invite.</span>
+              <span class="ds-state">Default</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <label for="f-focus" class="field__label">Email</label>
+              <input id="f-focus" class="input is-focus" type="email" value="name@example.com">
+              <span class="field__hint">We only use it to send the invite.</span>
+              <span class="ds-state">Focus &middot; sage-deep border and ring</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <label for="f-error" class="field__label">Email</label>
+              <input id="f-error" class="input" type="email" value="name@example" aria-invalid="true" aria-describedby="f-error-msg">
+              <span class="field__error" id="f-error-msg"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.5v5.5M10 13.4v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Enter an email address like name@example.com.</span>
+              <span class="ds-state">Error &middot; border plus a sentence</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <label for="f-dis" class="field__label">Clinic</label>
+              <input id="f-dis" class="input" type="text" value="Set by your clinic" disabled>
+              <span class="field__hint">Only an admin can change this.</span>
+              <span class="ds-state">Disabled</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pills -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Status pills</h3>
+          <div class="ds-demo ds-demo--paper">
+            <div class="ds-row">
+              <div class="ds-item"><span class="pill"><span class="dot" aria-hidden="true"></span>Scheduled</span><span class="ds-state">Neutral</span></div>
+              <div class="ds-item"><span class="pill pill--sage"><span class="dot" aria-hidden="true"></span>Signed</span><span class="ds-state">Sage</span></div>
+              <div class="ds-item"><span class="pill pill--clay"><span class="dot" aria-hidden="true"></span>Due</span><span class="ds-state">Clay</span></div>
+              <div class="ds-item"><span class="pill pill--warn"><span class="dot" aria-hidden="true"></span>Review</span><span class="ds-state">Warning</span></div>
+              <div class="ds-item"><span class="pill pill--crit"><span class="dot" aria-hidden="true"></span>No-show</span><span class="ds-state">Critical</span></div>
+            </div>
+            <p class="ds-fine">The label is always the signal; the tone is the echo. Pill text uses the deep value of each family on its soft background.</p>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Cards</h3>
+          <div class="ds-demo ds-demo--paper2 ds-cards">
+            <div class="ds-item ds-item--col">
+              <div class="card"><p class="ds-mono-label">Today</p><h4 class="card__title">Home program</h4><p>Three exercises, about ten minutes.</p></div>
+              <span class="ds-state">Card &middot; radius-3, shadow-1</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <div class="card card--hover"><p class="ds-mono-label">Today</p><h4 class="card__title">Home program</h4><p>Three exercises, about ten minutes.</p></div>
+              <span class="ds-state">Interactive card &middot; hover: shadow-2, sage-edge</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <div class="card card--flat"><p class="ds-mono-label">Note</p><h4 class="card__title">Flat card</h4><p>Paper-2 surface with a rule and no shadow.</p></div>
+              <span class="ds-state">Flat &middot; paper-2</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alert -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Alert banner</h3>
+          <div class="ds-demo ds-demo--paper ds-alerts">
+            <div class="ds-item ds-item--col">
+              <div class="alert alert--success"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m6.4 10.2 2.4 2.4 4.8-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><div><p class="alert__title">Note signed</p><p class="alert__text">Signing locks the note.</p></div></div>
+              <span class="ds-state">Success &middot; role=status</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <div class="alert alert--warning"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 2.8 18 16.5H2L10 2.8Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 8v3.6M10 14v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><p class="alert__title">Forms are due</p><p class="alert__text">Two intake forms are still missing for this visit.</p></div></div>
+              <span class="ds-state">Warning &middot; role=alert</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <div class="alert alert--error"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.5v5.5M10 13.4v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><p class="alert__title">Couldn&rsquo;t load messages</p><p class="alert__text">Check your connection and try again.</p></div></div>
+              <span class="ds-state">Error &middot; role=alert</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <div class="alert alert--info"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9v5M10 6.2v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><p class="alert__title">Camera stays on this phone</p><p class="alert__text">No video is saved.</p></div></div>
+              <span class="ds-state">Info &middot; role=status</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exercise row -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Exercise row: Done, Partial, Couldn&rsquo;t</h3>
+          <p class="ds-text">The patient app asks how each exercise went with three choices and no keyboard. The selected choice takes the sage-soft fill and a check, so it never depends on color alone.</p>
+          <div class="ds-demo ds-demo--paper ds-exlist">
+            <div class="ds-item ds-item--col">
+              <fieldset class="ex">
+                <legend class="ex__legend"><span class="ex__name">Heel slides</span><span class="ex__rx">3 sets of 10 &middot; Left knee</span></legend>
+                <div class="ex__choices">
+                  <label class="chip"><input type="radio" name="ex1" value="done" checked><span>Done</span></label>
+                  <label class="chip"><input type="radio" name="ex1" value="partial"><span>Partial</span></label>
+                  <label class="chip"><input type="radio" name="ex1" value="couldnt"><span>Couldn&rsquo;t</span></label>
+                </div>
+              </fieldset>
+              <span class="ds-state">Done selected</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <fieldset class="ex">
+                <legend class="ex__legend"><span class="ex__name">Straight leg raise</span><span class="ex__rx">2 sets of 12 &middot; Left leg</span></legend>
+                <div class="ex__choices">
+                  <label class="chip"><input type="radio" name="ex2" value="done"><span>Done</span></label>
+                  <label class="chip"><input type="radio" name="ex2" value="partial"><span>Partial</span></label>
+                  <label class="chip"><input type="radio" name="ex2" value="couldnt" checked><span>Couldn&rsquo;t</span></label>
+                </div>
+              </fieldset>
+              <span class="ds-state">Couldn&rsquo;t selected</span>
+            </div>
+            <div class="ds-item ds-item--col">
+              <fieldset class="ex">
+                <legend class="ex__legend"><span class="ex__name">Seated knee extension</span><span class="ex__rx">3 sets of 8 &middot; Left knee</span></legend>
+                <div class="ex__choices">
+                  <label class="chip"><input type="radio" name="ex3" value="done"><span>Done</span></label>
+                  <label class="chip"><input type="radio" name="ex3" value="partial"><span>Partial</span></label>
+                  <label class="chip"><input type="radio" name="ex3" value="couldnt"><span>Couldn&rsquo;t</span></label>
+                </div>
+              </fieldset>
+              <span class="ds-state">Not answered yet</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desk Today -->
+        <div class="ds-block">
+          <h3 class="ds-h3">Clinic desk: Today row</h3>
+          <p class="ds-text">On the desk board, a column header in the eyebrow style with a count, then one row per visit: the patient in the serif subhead, and a body-small line that joins the visit kind, the therapist and, when finished, &ldquo;Done&rdquo;.</p>
+          <div class="ds-demo ds-demo--paper">
+            <section class="desk" aria-labelledby="desk-h">
+              <header class="desk__head"><h4 class="desk__title" id="desk-h">Today</h4><span class="desk__count" aria-label="2 remaining">2</span></header>
+              <ul class="desk__list" role="list">
+                <li class="visit">
+                  <p class="visit__name">Sample patient A</p>
+                  <p class="visit__line">Follow-up &middot; Therapist 1</p>
+                  <span class="ds-state">Upcoming</span>
+                </li>
+                <li class="visit visit--done">
+                  <p class="visit__name">Sample patient B</p>
+                  <p class="visit__line">Follow-up &middot; Therapist 2 &middot; <b>Done</b></p>
+                  <span class="ds-state">Done &middot; line in sage-deep</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Accessibility -->
+    <section class="ds-section ds-section--alt" id="a11y" aria-labelledby="a11y-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">06 &middot; Accessibility notes</p>
+        <h2 class="ds-h2" id="a11y-h">Contrast decisions, with the numbers.</h2>
+        <div class="ds-note ds-note--lead">
+          <p><strong>Hint ink, measured and changed.</strong> In the contract, <code>ink-4</code> is #95918F. On paper (#FBFAF7) it measures <b>2.99:1</b>, which fails WCAG 1.4.3 for the text it carries. The shipped web and Flutter apps use <b>#76706D at 4.67:1</b>. The difference is recorded as a named exception in the system README instead of being patched silently, and a script checks the mirrors against the contract.</p>
+        </div>
+        <p class="ds-text">Ratios below are computed from the hex values in <code>tokens.json</code> with the WCAG 2.x relative-luminance formula. The 4.5:1 threshold applies to normal text; 3:1 applies to large text and to interface graphics.</p>
+        <div class="ds-tablewrap" role="region" aria-label="Contrast ratios" tabindex="0">
+          <table class="ds-table">
+            <caption class="visually-hidden">Contrast ratios of Editorial Clinical color pairs</caption>
+            <thead><tr><th scope="col">Pair</th><th scope="col">Ratio</th><th scope="col">Result</th><th scope="col">Values</th><th scope="col">Used for</th></tr></thead>
+            <tbody>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#16100D" aria-hidden="true">Aa</span>ink on paper</th><td class="num">18.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#16100D on #FBFAF7</td><td>Primary text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#37312E" aria-hidden="true">Aa</span>ink-2 on paper</th><td class="num">12.26:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#37312E on #FBFAF7</td><td>Body text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#67625F" aria-hidden="true">Aa</span>ink-3 on paper</th><td class="num">5.77:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#67625F on #FBFAF7</td><td>Captions, helper text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#95918F" aria-hidden="true">Aa</span>ink-4 contract value on paper</th><td class="num">2.99:1</td><td><span class="ct__tag ct__tag--no">Fails 3:1</span></td><td>#95918F on #FBFAF7</td><td>Hint ink as authored in the contract</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#76706D" aria-hidden="true">Aa</span>ink-4 shipped value on paper</th><td class="num">4.67:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#76706D on #FBFAF7</td><td>Hint ink in the web and Flutter apps</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#16100D;color:#FBFAF7" aria-hidden="true">Aa</span>paper on ink</th><td class="num">18.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#FBFAF7 on #16100D</td><td>Primary button label</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#3D765C;color:#FBFAF7" aria-hidden="true">Aa</span>paper on sage</th><td class="num">5.10:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#FBFAF7 on #3D765C</td><td>Sage button label</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#074F35" aria-hidden="true">Aa</span>sage-deep on paper</th><td class="num">9.23:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#074F35 on #FBFAF7</td><td>Focus ring, links, signed</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#CEEDDC;color:#074F35" aria-hidden="true">Aa</span>sage-deep on sage-soft</th><td class="num">7.70:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#074F35 on #CEEDDC</td><td>Sage pill and banner text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FFE6D1;color:#97400D" aria-hidden="true">Aa</span>clay-deep on clay-soft</th><td class="num">5.73:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#97400D on #FFE6D1</td><td>Clay pill text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FFEFD5;color:#753E00" aria-hidden="true">Aa</span>warn-deep on warn-soft</th><td class="num">7.59:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#753E00 on #FFEFD5</td><td>Warning text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FFE2DC;color:#861210" aria-hidden="true">Aa</span>crit-deep on crit-soft</th><td class="num">8.14:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#861210 on #FFE2DC</td><td>Critical pill text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#BF3F36" aria-hidden="true">Aa</span>crit on paper</th><td class="num">5.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#BF3F36 on #FBFAF7</td><td>Error title, error border</td></tr>
+
+            </tbody>
+          </table>
+        </div>
+        <h3 class="ds-h3">Other decisions</h3>
+        <ul class="ds-principles ds-principles--wide">
+          <li><b>Color is the echo, never the only signal.</b> Error fields set <code>aria-invalid</code> and show a sentence. Status pills carry a word. The exercise choices add a check to the selected fill.</li>
+          <li><b>One focus ring everywhere.</b> Two pixels of paper and two of <code>sage-deep</code>, which measures 9.23:1 against paper.</li>
+          <li><b>Touch targets.</b> 44 px minimum, 48 px comfortable, 56 px for primary session actions.</li>
+          <li><b>Reduced motion</b> is respected in the web app.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Tokens to code -->
+    <section class="ds-section" id="code" aria-labelledby="code-h">
+      <div class="ds-wrap">
+        <p class="ds-kicker">07 &middot; Tokens to code</p>
+        <h2 class="ds-h2" id="code-h">The same token on every surface.</h2>
+        <p class="ds-text">One token, <code>sage</code>, as it appears in the contract and in each platform that paints it. Tailwind classes resolve to the CSS variable, so a theme change reaches every utility.</p>
+        <div class="ds-codes">
+          <figure class="ds-code"><figcaption>Contract &middot; tokens.json</figcaption><pre><code>"sage": {
+  "$type": "color",
+  "$value": { "oklch": "0.52 0.075 162",
+              "hex": "#3D765C" }
+}</code></pre></figure>
+          <figure class="ds-code"><figcaption>CSS variable &middot; web</figcaption><pre><code>:root { --sage: oklch(0.52 0.075 162); }
+
+.pill { background: var(--sage); }</code></pre></figure>
+          <figure class="ds-code"><figcaption>Tailwind class &middot; web</figcaption><pre><code>/* tailwind.config.js */
+sage: { DEFAULT: 'var(--sage)',
+        deep: 'var(--sage-deep)' }
+
+&lt;button class="bg-sage text-paper"&gt;</code></pre></figure>
+          <figure class="ds-code"><figcaption>Dart constant &middot; Flutter</figcaption><pre><code>static const Color sage     = Color(0xFF3D765C);
+static const Color sageDeep = Color(0xFF074F35);</code></pre></figure>
+          <figure class="ds-code"><figcaption>Email class &middot; hex only</figcaption><pre><code>.email-sage { color: #3D765C; }
+.email-sage-deep { color: #074F35; }</code></pre></figure>
+        </div>
+        <p class="ds-fine ds-fine--page">Because no codegen step exists, the mirroring is checked by a script that compares the real CSS, Tailwind config, Dart constants and email utilities with the contract.</p>
+        <a href="case-halopt.html#system" class="ds-back ds-back--end">&larr; Back to the HaloPT case</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a></p>
+      <ul class="footer__links">
+        <li><a href="index.html#work" class="footer__link">Work</a></li>
+        <li><a href="index.html#live" class="footer__link">Live Sites</a></li>
+        <li><a href="index.html#experience" class="footer__link">Experience</a></li>
+        <li><a href="index.html#contact" class="footer__link">Contact</a></li>
+      </ul>
+      <div class="footer__connect">
+        <a class="footer__email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
+        <a class="footer__social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="assets/brand/linkedin-mark.svg" alt="" width="24" height="24"></a>
+        <a class="footer__social" href="https://behance.net/juancolorado" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on Behance"><img src="assets/brand/behance-mark.svg" alt="" width="28" height="24"></a>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>

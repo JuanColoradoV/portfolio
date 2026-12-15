@@ -219,6 +219,10 @@ html{scroll-padding-top:96px}
 .case-v2 .case-image:not(.case-image--frame):not(.case-image--phone) .case-image__container--contained{padding-top:0;background:transparent}
 .case-v2 .case-image:not(.case-image--frame):not(.case-image--phone) .case-image__container--contained::after{display:none}
 .case-v2 .case-image:not(.case-image--frame):not(.case-image--phone) .case-image__container--contained::before{top:12px}
+/* Keyboard-scrollable code and table regions */
+.case-v2 [role="region"][tabindex]:focus-visible{outline:3px solid var(--case-blue-text);outline-offset:2px}
+/* Boards larger than their source file: cap at native width so they stay sharp */
+.case-v2 .case-image__container--native{width:100%;max-width:var(--native,100%);margin-inline:auto}
 /* Details used to fold process material */
 .case-v2 .case-process>summary{max-width:920px;margin:2rem auto;padding:1rem;font:inherit;font-weight:600;cursor:pointer;color:var(--case-ink)}
 .case-v2 .case-hero__note{max-width:68ch;margin-top:1rem;color:#bac1bd;font-size:.9rem;line-height:1.6}
