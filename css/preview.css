@@ -1,6 +1,7 @@
-@font-face{font-family:Inter;src:url('../assets/fonts/inter-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
-@font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-italic-var.woff2') format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:'Schibsted Grotesk';src:url('../assets/fonts/schibsted-grotesk-var.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Schibsted Grotesk';src:url('../assets/fonts/schibsted-grotesk-italic-var.woff2') format('woff2');font-weight:400 900;font-style:italic;font-display:swap}
+@font-face{font-family:'Brygada 1918';src:url('../assets/fonts/brygada-1918-var.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:'Brygada 1918';src:url('../assets/fonts/brygada-1918-italic-var.woff2') format('woff2');font-weight:400 700;font-style:italic;font-display:swap}
 @font-face{font-family:JetBrains;src:url('../assets/fonts/jetbrains-mono-var.woff2') format('woff2');font-weight:100 800;font-display:swap}
 
 /* ── Tokens ───────────────────────────────────────────────────
@@ -17,7 +18,7 @@
   --acid-on-light:#97400D;
   --sage-deep:#3D765C;
   --bruja:#3A2C63;
-  --serif:'Newsreader',Georgia,serif;
+  --serif:'Brygada 1918',Georgia,serif;
   --mint:#a9d8c2;
   --sage:#b6d7c3;
   --forest:#202923;
@@ -51,7 +52,7 @@
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:var(--paper);line-height:1.5;-webkit-font-smoothing:antialiased}
+body{font-family:'Schibsted Grotesk',system-ui,sans-serif;background:var(--ink);color:var(--paper);line-height:1.5;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--acid);color:var(--ink)}
 img{display:block;width:100%}
 a{color:inherit;text-decoration:none}
@@ -62,8 +63,8 @@ a:focus-visible{outline:3px solid var(--acid-on-dark);outline-offset:4px;border-
 .skip{position:fixed;left:1rem;top:-4rem;z-index:100;padding:.75rem 1rem;background:var(--acid);color:var(--ink);border-radius:var(--radius-sm)}
 .skip:focus{top:1rem}
 
-/* Shared label style: Inter, sentence case, no tracking. Mono is kept only for .project__index (see Editorial skin), .proof dt and numeric data (.career time). */
-.eyebrow,.project__meta,.more-card__meta,.writing-card__meta,.hero__facts dt,.hero__avail,.live-card__info,.live-pill,.stage-card__label,.stage-card__tag,.stage-card__chrome span,.stage-note,.experience cite,.identity__role,.button,.text-link,.site-head nav,footer,.writing-card__copy strong{font-family:Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;text-transform:none;letter-spacing:0}
+/* Shared label style: Schibsted Grotesk, sentence case, no tracking. Mono is kept only for .project__index (see Editorial skin), .proof dt and numeric data (.career time). */
+.eyebrow,.project__meta,.more-card__meta,.writing-card__meta,.hero__facts dt,.hero__avail,.live-card__info,.live-pill,.stage-card__label,.stage-card__tag,.stage-card__chrome span,.stage-note,.experience cite,.identity__role,.button,.text-link,.site-head nav,footer,.writing-card__copy strong{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:.8125rem;font-weight:500;text-transform:none;letter-spacing:0}
 .proof dt,.career time{font-family:JetBrains,monospace;font-size:var(--t-label);text-transform:uppercase;letter-spacing:.08em}
 
 /* ── Header ─────────────────────────────────────────────────── */
@@ -304,9 +305,9 @@ html{background:#101412;scroll-padding-top:96px}
 .project__links{grid-column:1;display:flex;flex-wrap:wrap;gap:0 2.25rem}
 
 /* ═══ Editorial Clinical skin (2026-12-14) ═══════════════════════
-   Warm paper, ink, HaloPT clay. Newsreader (self-hosted, OFL) for display,
-   Inter for text, mono only on .project__index/.proof dt/numeric data. */
-h1,h2,.project h3,.more-card strong,.hero h1,.section-head h2,.live__head h2,.experience h2,.writing-card h2,.contact h2{font-family:'Newsreader',Georgia,serif;font-weight:400;letter-spacing:-.015em}
+   Warm paper, ink, HaloPT clay. Brygada 1918 (self-hosted, OFL) for display,
+   Schibsted Grotesk for text, mono only on .project__index/.proof dt/numeric data. */
+h1,h2,.project h3,.more-card strong,.hero h1,.section-head h2,.live__head h2,.experience h2,.writing-card h2,.contact h2{font-family:'Brygada 1918',Georgia,serif;font-weight:400;letter-spacing:-.015em}
 @media(min-width:1041px){.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}}
 .button{font-size:.9375rem}
 .button--light{background:var(--acid);border-color:var(--acid);color:var(--ink)}
@@ -318,7 +319,7 @@ h1,h2,.project h3,.more-card strong,.hero h1,.section-head h2,.live__head h2,.ex
 
 /* Selected work: serif index on the left, content on the right */
 .project{grid-template-columns:clamp(6rem,10vw,9.5rem) minmax(0,1fr);overflow:clip}
-.project__index{grid-column:1;grid-row:1/3;position:sticky;top:6rem;align-self:start;justify-self:start;padding:clamp(1.25rem,2.5vw,2.5rem) 0 0 clamp(1.25rem,2.2vw,2.25rem);border:0;border-radius:0;font-family:'Newsreader',Georgia,serif;font-size:clamp(3.5rem,6vw,5.5rem);font-weight:400;line-height:1;letter-spacing:-.02em;text-transform:none;color:var(--acid)}
+.project__index{grid-column:1;grid-row:1/3;position:sticky;top:6rem;align-self:start;justify-self:start;padding:clamp(1.25rem,2.5vw,2.5rem) 0 0 clamp(1.25rem,2.2vw,2.25rem);border:0;border-radius:0;font-family:'Brygada 1918',Georgia,serif;font-size:clamp(3.5rem,6vw,5.5rem);font-weight:400;line-height:1;letter-spacing:-.02em;text-transform:none;color:var(--acid)}
 .project--green .project__index{color:var(--acid-on-light)}
 .project__visual{grid-column:2;grid-row:1}
 .project__copy{grid-column:2;grid-row:2}
@@ -351,4 +352,11 @@ h1,h2,.project h3,.more-card strong,.hero h1,.section-head h2,.live__head h2,.ex
 
 .contact__brand{font-weight:600}
 h2,.project h3,.more-card strong{text-wrap:balance}
-.stack dt{font-family:Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.stack dt{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+
+/* Brygada 1918 tuning (2026-12-14): wider and lower-contrast than Newsreader, so slightly smaller display sizes and a touch more leading */
+.hero h1{font-size:clamp(2.9rem,5.5vw,5.4rem);line-height:1.03;letter-spacing:-.02em}
+.section-head h2,.live__head h2,.experience h2{line-height:1.06;letter-spacing:-.02em}
+.project h3{line-height:1.12}
+.more-card strong{line-height:1.18}
+@media(max-width:1040px){.hero h1{font-size:clamp(2.6rem,11vw,3.5rem)}}

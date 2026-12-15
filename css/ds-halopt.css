@@ -1,6 +1,6 @@
 /* Editorial Clinical: HaloPT design-system reference.
    Tokens are the light-mode values from the system's tokens.json (ink-4 uses the shipped #76706D).
-   Fonts: Newsreader (OFL) is now self-hosted in assets/fonts and loaded here for display type. Geist and Geist Mono are still not self-hosted, so the interface and mono specimens use the portfolio's CaseInter and CaseMono as stand-ins. */
+   Fonts: the page chrome is the portfolio's Brygada 1918 and Schibsted Grotesk. HaloPT's real Newsreader (OFL, self-hosted in assets/fonts) is kept only for the specimens and product demos (--spec-serif). Geist and Geist Mono are not self-hosted, so the interface and mono specimens use Schibsted Grotesk and CaseMono as stand-ins. */
 @font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
 @font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-italic-var.woff2') format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
 
@@ -16,8 +16,9 @@
   --sh-2:0 1px 0 #DAD7D0,0 6px 18px -8px rgba(40,30,20,.10);
   --sh-3:0 1px 0 #D6D3CC,0 16px 40px -16px rgba(40,30,20,.18);
   --focus-ring:0 0 0 2px var(--paper),0 0 0 4px var(--sage-deep);
-  --serif:'Newsreader','Charter','Iowan Old Style',Georgia,'Times New Roman',serif;
-  --sans:CaseInter,Inter,system-ui,sans-serif;
+  --serif:'Brygada 1918',Georgia,'Times New Roman',serif;
+  --spec-serif:'Newsreader','Charter','Iowan Old Style',Georgia,'Times New Roman',serif;
+  --sans:'Schibsted Grotesk',system-ui,sans-serif;
   --mono:CaseMono,ui-monospace,monospace;
   background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5;
 }
@@ -74,7 +75,7 @@
 .ds-card{border:1px solid var(--rule);border-radius:var(--r-3);background:var(--paper);box-shadow:var(--sh-1)}
 .ds-surfaces{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .ds-surface{padding:1.4rem}
-.ds-surface h4{margin-bottom:.5rem;font-family:var(--serif);font-weight:400;font-size:1.35rem;letter-spacing:-.015em}
+.ds-surface h4{margin-bottom:.5rem;font-family:var(--spec-serif);font-weight:400;font-size:1.35rem;letter-spacing:-.015em}
 .ds-surface p:last-child{color:var(--ink-2);font-size:.93rem;line-height:1.6}
 
 /* Swatches */
@@ -89,7 +90,7 @@
 .sw__use{margin-top:.3rem;color:var(--ink-2);font-size:.84rem;line-height:1.45}
 
 /* Type */
-.ds-serif{font-family:var(--serif)}.ds-sans{font-family:var(--sans)}.ds-mono{font-family:var(--mono)}
+.ds-serif{font-family:var(--spec-serif)}.ds-sans{font-family:var(--sans)}.ds-mono{font-family:var(--mono)}
 .ds-families{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
 .ds-family{padding:1.4rem}
 .ds-family__sample{margin:.4rem 0 .6rem;font-size:5rem;line-height:1;letter-spacing:-.03em}
@@ -178,7 +179,7 @@
 
 /* Cards (brand.css .card) */
 .card{padding:1.25rem 1.3rem;border:1px solid var(--rule);border-radius:var(--r-3);background:var(--paper);box-shadow:var(--sh-1);color:var(--ink-2);font-size:.92rem}
-.card__title{margin:.1rem 0 .4rem;font-family:var(--serif);font-weight:400;font-size:1.35rem;letter-spacing:-.015em;color:var(--ink)}
+.card__title{margin:.1rem 0 .4rem;font-family:var(--spec-serif);font-weight:400;font-size:1.35rem;letter-spacing:-.015em;color:var(--ink)}
 .card--hover{box-shadow:var(--sh-2);border-color:var(--sage-edge);transform:translateY(-1px)}
 .card--flat{background:var(--paper-2);box-shadow:none}
 
@@ -212,7 +213,7 @@
 .desk__title{color:var(--ink-3);font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
 .desk__count{min-width:24px;height:22px;padding:0 8px;display:inline-grid;place-items:center;border-radius:var(--r-pill);background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:11px;font-weight:600}
 .visit{display:grid;gap:.25rem;padding:1rem 1.1rem;margin-bottom:.75rem;border:1px solid var(--rule);border-radius:var(--r-3);background:var(--paper);box-shadow:var(--sh-1)}
-.visit__name{font-family:var(--serif);font-size:20px;line-height:1.3;letter-spacing:-.012em;color:var(--ink)}
+.visit__name{font-family:var(--spec-serif);font-size:20px;line-height:1.3;letter-spacing:-.012em;color:var(--ink)}
 .visit__line{font-size:14px;line-height:1.45;color:var(--ink-2)}
 .visit__line b{font-weight:500}
 .visit--done .visit__line{color:var(--sage-deep)}

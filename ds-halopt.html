@@ -26,14 +26,15 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
 
-  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/brygada-1918-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
 
   <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
-  <link rel="stylesheet" href="css/styles.css?v=20260730c">
-  <link rel="stylesheet" href="css/case-v2.css?v=12">
-  <link rel="stylesheet" href="css/ds-halopt.css?v=2">
+  <link rel="stylesheet" href="css/styles.css?v=20261214a">
+  <link rel="stylesheet" href="css/case-v2.css?v=13">
+  <link rel="stylesheet" href="css/ds-halopt.css?v=3">
   <script src="js/main.js?v=20260705c" defer></script>
 </head>
 <body class="loading case-v2 ds-page case--halopt">
@@ -195,7 +196,7 @@
         <p class="ds-kicker">03 &middot; Typography</p>
         <h2 class="ds-h2" id="type-h">An editorial serif, a quiet sans.</h2>
         <p class="ds-text">Three families do all the work: Newsreader for display and headlines, Geist for interface and body, Geist Mono for eyebrows and numbers. The contract names a fallback chain for each.</p>
-        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader (SIL Open Font License) is self-hosted in this portfolio, so the display and headline specimens below are set in the real face. Geist and Geist Mono are not self-hosted and its policy allows only same-origin fonts, so they are not loaded here: Geist is shown in the portfolio&rsquo;s Inter and Geist Mono in its JetBrains Mono. Their letterforms differ slightly from the shipped app.</p>
+        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader (SIL Open Font License) is self-hosted in this portfolio, so the display and headline specimens below are set in the real face. The page&rsquo;s own headings and text use the portfolio&rsquo;s Brygada 1918 and Schibsted Grotesk. Geist and Geist Mono are not self-hosted and its policy allows only same-origin fonts, so they are not loaded here: Geist is shown in Schibsted Grotesk and Geist Mono in its JetBrains Mono. Their letterforms differ slightly from the shipped app.</p>
         <div class="ds-families">
           <div class="ds-card ds-family">
             <p class="ds-mono-label">Serif &middot; display</p>
@@ -209,7 +210,7 @@
             <p class="ds-family__sample ds-sans" aria-hidden="true">Aa</p>
             <h4>Geist</h4>
             <p class="ds-family__stack">Stack: &lsquo;Geist&rsquo;, &lsquo;S&ouml;hne&rsquo;, ui-sans-serif, system-ui, sans-serif</p>
-            <p class="ds-family__fb">Shown here with: Inter (loaded locally)</p>
+            <p class="ds-family__fb">Shown here with: Schibsted Grotesk (stand-in)</p>
           </div>
           <div class="ds-card ds-family">
             <p class="ds-mono-label">Mono &middot; eyebrow, numbers</p>
@@ -221,10 +222,10 @@
         </div>
         <h3 class="ds-h3">Type scale</h3>
         <div class="ds-scale">
-<div class="ty"><div class="ty__spec"><b>display</b><span>Newsreader · 88/0.98 · 400</span><span>tracking -0.025em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.025em;line-height:0.98;font-size:min(88px,9.78vw);">Morning rounds</p></div>
-<div class="ty"><div class="ty__spec"><b>display-italic</b><span>Newsreader · 56/1.0 · 400 · italic</span><span>tracking -0.025em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.025em;line-height:1.0;font-size:min(56px,6.22vw);font-style:italic;">The visit continues at home.</p></div>
-<div class="ty"><div class="ty__spec"><b>headline</b><span>Newsreader · 32/1.1 · 400</span><span>tracking -0.02em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.02em;line-height:1.1;font-size:32px;">Today, in one calm view</p></div>
-<div class="ty"><div class="ty__spec"><b>subhead</b><span>Newsreader · 20/1.3 · 400</span><span>tracking -0.012em</span></div><p class="ty__sample" style="font-family:var(--serif);font-weight:400;letter-spacing:-0.012em;line-height:1.3;font-size:20px;">Follow-up with your therapist</p></div>
+<div class="ty"><div class="ty__spec"><b>display</b><span>Newsreader · 88/0.98 · 400</span><span>tracking -0.025em</span></div><p class="ty__sample" style="font-family:var(--spec-serif);font-weight:400;letter-spacing:-0.025em;line-height:0.98;font-size:min(88px,9.78vw);">Morning rounds</p></div>
+<div class="ty"><div class="ty__spec"><b>display-italic</b><span>Newsreader · 56/1.0 · 400 · italic</span><span>tracking -0.025em</span></div><p class="ty__sample" style="font-family:var(--spec-serif);font-weight:400;letter-spacing:-0.025em;line-height:1.0;font-size:min(56px,6.22vw);font-style:italic;">The visit continues at home.</p></div>
+<div class="ty"><div class="ty__spec"><b>headline</b><span>Newsreader · 32/1.1 · 400</span><span>tracking -0.02em</span></div><p class="ty__sample" style="font-family:var(--spec-serif);font-weight:400;letter-spacing:-0.02em;line-height:1.1;font-size:32px;">Today, in one calm view</p></div>
+<div class="ty"><div class="ty__spec"><b>subhead</b><span>Newsreader · 20/1.3 · 400</span><span>tracking -0.012em</span></div><p class="ty__sample" style="font-family:var(--spec-serif);font-weight:400;letter-spacing:-0.012em;line-height:1.3;font-size:20px;">Follow-up with your therapist</p></div>
 <div class="ty"><div class="ty__spec"><b>body</b><span>Geist · 16/1.5 · 400</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:400;letter-spacing:0em;line-height:1.5;font-size:16px;">Do the three exercises below, then tell us how each one went. Stop if a movement hurts or feels unsafe.</p></div>
 <div class="ty"><div class="ty__spec"><b>row-title</b><span>Geist · 16/1.5 · 500</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:500;letter-spacing:0em;line-height:1.5;font-size:16px;">Heel slides</p></div>
 <div class="ty"><div class="ty__spec"><b>body-sm</b><span>Geist · 14/1.45 · 400</span><span>tracking 0em</span></div><p class="ty__sample" style="font-family:var(--sans);font-weight:400;letter-spacing:0em;line-height:1.45;font-size:14px;">3 sets of 10 · Left knee</p></div>

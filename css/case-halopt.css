@@ -9,7 +9,7 @@
 .case-v2 .hp-section.section--alt{background:#e4ebe5}
 .case-v2 .hp-section__inner,.case-v2 .hp-section--wide .hp-section__inner{max-width:var(--case-max);margin:0 auto}
 .case-v2 .hp-kicker{margin-bottom:1rem;color:var(--case-blue-text);font-family:CaseMono,monospace;font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
-.case-v2 .hp-h2{max-width:20ch;margin-bottom:1.5rem;color:var(--case-ink);font-family:CaseInter,system-ui,sans-serif;font-size:clamp(2.25rem,4vw,3.75rem);font-weight:600;line-height:1.04;letter-spacing:-.04em}
+.case-v2 .hp-h2{max-width:20ch;margin-bottom:1.5rem;color:var(--case-ink);font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:clamp(2.25rem,4vw,3.75rem);font-weight:600;line-height:1.04;letter-spacing:-.04em}
 .case-v2 .hp-h3{margin:3rem 0 1rem;color:var(--case-ink);font-size:clamp(1.35rem,2vw,1.8rem);font-weight:620;line-height:1.15;letter-spacing:-.03em}
 .case-v2 .hp-text{max-width:68ch;margin-bottom:1.2rem;color:#4f5752;font-size:1.04rem;line-height:1.75}
 .case-v2 .hp-text strong{color:var(--case-ink);font-weight:650}
@@ -93,13 +93,13 @@
 .case-v2 .hp-cta-note{max-width:52ch;color:#4f5752;font-size:.9rem;line-height:1.55}
 @media(prefers-reduced-motion:reduce){.case-v2 .hp-cta{transition:none}.case-v2 .hp-cta:hover{transform:none}}
 
-/* Editorial Clinical skin (2026-12-14): serif headings, Inter labels, TOC on paper */
+/* Editorial Clinical skin (2026-12-14): serif headings, Schibsted Grotesk labels, TOC on paper */
 .case-v2 .hp-toc{padding:0 max(16px,calc((100vw - var(--case-max))/2)) 3rem;background:transparent}
-.case-v2 .hp-toc__label{color:var(--case-muted);font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
-.case-v2 .hp-toc a{border-color:var(--case-line);background:var(--case-white);color:var(--case-ink);font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-toc__label{color:var(--case-muted);font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-toc a{border-color:var(--case-line);background:var(--case-white);color:var(--case-ink);font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
 .case-v2 .hp-toc a:hover{border-color:var(--case-blue);background:var(--case-blue);color:var(--case-on-accent)}
-.case-v2 .hp-kicker,.case-v2 .hp-grid .case-image .hp-tag{font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
-.case-v2 .hp-h2,.case-v2 .hp-h3{font-family:'Newsreader',Georgia,serif;font-weight:400;letter-spacing:-.015em;color:var(--case-ink)}
+.case-v2 .hp-kicker,.case-v2 .hp-grid .case-image .hp-tag{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-h2,.case-v2 .hp-h3{font-family:'Brygada 1918',Georgia,serif;font-weight:400;letter-spacing:-.015em;color:var(--case-ink)}
 .case-v2 .hp-h2{max-width:22ch;font-size:clamp(2.5rem,4.4vw,4.25rem);line-height:1.04}
 .case-v2 .hp-h3{font-size:clamp(1.6rem,2.4vw,2.2rem);line-height:1.12}
-.case-v2 .hp-spec dt{font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-spec dt{font-family:'Schibsted Grotesk',system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
