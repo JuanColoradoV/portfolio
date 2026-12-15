@@ -360,3 +360,66 @@ h2,.project h3,.more-card strong{text-wrap:balance}
 .project h3{line-height:1.12}
 .more-card strong{line-height:1.18}
 @media(max-width:1040px){.hero h1{font-size:clamp(2.6rem,11vw,3.5rem)}}
+
+/* ── 2026-12-14 wow pass ─────────────────────────────────────── */
+/* Hero reel: real halopt.com scroll, same frame as the still. Poster = still. */
+.hero-reel{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:var(--radius-md);background:#f6eee7}
+.hero__stage .stage-card--composed .hero-reel__still{display:none}
+@media(prefers-reduced-motion:reduce){.hero__stage .stage-card--composed .hero-reel{display:none}.hero__stage .stage-card--composed .hero-reel__still{display:block}}
+
+/* Hire-me clarity: third CTA as a text link, one restrained fit line */
+.hero__actions{align-items:center;column-gap:1.5rem}
+.text-link.hero__email{grid-column:auto;margin-top:0;min-height:48px;padding:.55rem 0;gap:.6rem;color:var(--paper)}
+.text-link.hero__email:hover{color:var(--acid-on-dark);border-color:var(--acid-on-dark)}
+.hero__fit{max-width:56ch;margin-top:1.5rem;font-size:.9375rem;line-height:1.55;color:var(--paper)}
+.hero__fit+.hero__avail{margin-top:.35rem;font-size:.875rem;color:var(--text-dark-2)}
+@media(max-width:680px){.text-link.hero__email{justify-self:start}.hero__fit{margin-top:1.25rem}}
+
+/* Case cards: one proof line, and the whole card opens the case */
+.project{position:relative;transition:box-shadow .25s var(--ease)}
+.project__copy>p.project__claim{grid-column:1;max-width:40ch;margin-top:1.25rem;padding-left:1rem;border-left:3px solid var(--acid);font-family:'Brygada 1918',Georgia,serif;font-size:clamp(1.3rem,1.9vw,1.65rem);font-style:italic;line-height:1.3;color:var(--fg)}
+.project--green .project__copy>p.project__claim,.project--light .project__copy>p.project__claim{border-left-color:var(--acid-on-light)}
+.project__copy>p.project__claim+p{margin-top:1.25rem}
+.text-link.project__open{margin-top:1.75rem;padding:.7rem 1.1rem;gap:1.25rem;border:1px solid var(--acid);border-radius:var(--radius-sm);background:var(--acid);color:var(--ink);font-weight:600;transition:background .2s,color .2s,border-color .2s}
+.project__open span{display:inline-block;transition:transform .25s var(--ease)}
+.project__open::after{content:'';position:absolute;inset:0;z-index:1;border-radius:var(--radius-lg)}
+.project:hover .project__open,.project .text-link.project__open:hover{background:var(--acid-hover);border-color:var(--acid-hover);color:var(--white)}
+.project:hover .project__open span{transform:translate(3px,-3px)}
+.project:hover{box-shadow:0 0 0 2px var(--acid)}
+.project .text-link.project__open:focus-visible{outline:none}
+.project__open:focus-visible::after{outline:3px solid var(--acid-on-dark);outline-offset:-3px}
+.project--green .project__open:focus-visible::after,.project--light .project__open:focus-visible::after{outline-color:var(--ink)}
+.project__links a:not(.project__open){position:relative;z-index:2}
+.project__links{align-items:center}
+.project__links .project__open{margin-right:2.25rem}
+
+/* Also shipped: one compact row of live sites so the B2B cases keep the stage */
+.live.live--compact{padding:clamp(2.75rem,4vw,4rem) var(--edge)}
+.live--compact .live__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 1.75rem;margin-bottom:1.5rem}
+.live--compact .live__head .eyebrow{flex:none}
+.live--compact .live__line{max-width:none;font-size:.9375rem;color:var(--text-dark)}
+.live--compact .live__line b{font-weight:600;color:var(--paper)}
+.sites{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem}
+.site-chip{min-width:0;display:grid;align-content:start;gap:.7rem;padding:.5rem .5rem .8rem;border:1px solid var(--line-d);border-radius:var(--radius-sm);background:rgba(255,255,255,.04);transition:border-color .2s,background .2s}
+.site-chip img{height:auto;aspect-ratio:16/9;border-radius:8px;object-fit:cover;object-position:left top}
+.site-chip span{display:grid;gap:.1rem;padding:0 .3rem;font-size:.9375rem;line-height:1.35}
+.site-chip b{font-weight:600;color:var(--paper);transition:color .2s}
+.site-chip i{font-style:normal;font-size:.8125rem;color:var(--text-dark-2)}
+.site-chip:hover{background:rgba(255,255,255,.08);border-color:var(--acid-on-dark)}
+.site-chip:hover b{color:var(--acid-on-dark)}
+@media(max-width:1040px){.sites{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 2rem)/3);overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:.5rem;scrollbar-width:thin}.site-chip{scroll-snap-align:start}}
+@media(max-width:600px){.sites{grid-auto-columns:62%}.live.live--compact{border-radius:var(--radius-lg) var(--radius-lg) 0 0}}
+
+@media(min-width:1041px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,4vw,4.5rem)}.hero h1{font-size:clamp(2.9rem,4.8vw,5rem)}}
+
+/* 2026-12-14 portrait + recommendations */
+.portrait{margin:3rem 0 0;max-width:22rem}
+.portrait img{display:block;width:100%;height:auto;border-radius:18px;filter:saturate(.92) contrast(1.02)}
+.portrait figcaption{margin-top:1.1rem;font-family:'Brygada 1918',Georgia,serif;font-size:1.2rem;line-height:1.45;color:var(--paper)}
+.voices{margin-top:2.5rem;display:grid;gap:1.75rem;max-width:36rem}
+.voice{margin:0;padding-top:1.25rem;border-top:1px solid rgba(244,240,232,.16)}
+.voice p{margin:0;font-size:1.02rem;line-height:1.6;color:#e9ece9}
+.voice--lead p{font-family:'Brygada 1918',Georgia,serif;font-size:1.35rem;line-height:1.45;color:var(--paper)}
+.voice cite{display:block;margin-top:.7rem;font-style:normal;font-size:.8125rem;color:#c9cfcb}
+.voices__src{justify-self:start;font-size:.8125rem;color:var(--acid-on-dark);text-decoration:underline;text-underline-offset:3px}
+.voices__src:hover,.voices__src:focus-visible{color:var(--paper)}
