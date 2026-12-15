@@ -29,6 +29,23 @@ CAVEAT     The tenth never realised they could prompt at all
 
 Receipts are built on `<details>`/`<summary>`, so they work with JavaScript off.
 
+## Quality receipt
+
+The site holds itself to the same rule as the cases: a number comes with its method and its caveat.
+
+```
+CLAIM      100 · 100 · 100 · 100
+           performance · accessibility · best practices · SEO
+EVIDENCE   Mobile: 100 on all four in 3 of 3 runs · desktop: 100 on all four
+           LCP 0.9 s mobile / 0.3 s desktop · CLS 0 · TBT 0–30 ms
+           37 requests · 1.7 MB transferred · 0 runtime dependencies
+METHOD     Lighthouse 13.8, live home page, default mobile and desktop presets
+SAMPLE     Home page only · 15 Dec 2026 · lab data, not field data
+CAVEAT     Simulated throttling flatters real phones on slow networks, and
+           most of the weight is the hero video. Desktop flagged one
+           accessible-name mismatch on the logo link; fixed the same day.
+```
+
 ## Selected work
 
 | Case | What it shows |
