@@ -9,20 +9,20 @@
   <rect x="0" y="0" width="1200" height="4" rx="2" fill="#0F766E"/>
 
   <!-- Header -->
-  <text x="48" y="44" class="metric-label">ACCESSIBILITY COMPLIANCE</text>
-  <text x="48" y="78" style="font-size: 22px; font-weight: 700; fill: #1A1A1A;">WCAG AA Audit Results — Before &amp; After</text>
-  <text x="48" y="102" style="font-size: 14px; fill: #6B6B6B;">Compliance assessment across all critical AI interaction flows</text>
+  <text x="48" y="44" class="metric-label">ACCESSIBILITY AUDIT</text>
+  <text x="48" y="78" style="font-size: 22px; font-weight: 700; fill: #1A1A1A;">Axe DevTools Audit Results — Before &amp; After</text>
+  <text x="48" y="102" style="font-size: 14px; fill: #6B6B6B;">Audit across the critical AI interaction flows (targeting WCAG 2.1 AA)</text>
 
   <!-- Score summary cards (Before on left, After on right) -->
   <rect x="880" y="28" width="140" height="84" rx="12" fill="white" stroke="#FECACA" stroke-width="2"/>
   <text x="950" y="52" text-anchor="middle" class="metric-label">BEFORE</text>
   <text x="950" y="82" text-anchor="middle" style="font-size: 28px; font-weight: 700; fill: #DC2626;">12 Fails</text>
-  <text x="950" y="102" text-anchor="middle" style="font-size: 10px; fill: #DC2626;">Non-compliant</text>
+  <text x="950" y="102" text-anchor="middle" style="font-size: 10px; fill: #DC2626;">Violations</text>
 
   <rect x="1040" y="28" width="112" height="84" rx="12" fill="#F0FDF4" stroke="#0F766E" stroke-width="2"/>
   <text x="1096" y="52" text-anchor="middle" class="metric-label" style="fill: #0F766E;">AFTER</text>
   <text x="1096" y="84" text-anchor="middle" style="font-size: 28px; font-weight: 700; fill: #0F766E;">AA</text>
-  <text x="1096" y="102" text-anchor="middle" style="font-size: 10px; font-weight: 600; fill: #0F766E;">Compliant</text>
+  <text x="1096" y="102" text-anchor="middle" style="font-size: 10px; font-weight: 600; fill: #0F766E;">Fixed</text>
 
   <!-- Column Headers -->
   <rect x="48" y="128" width="1104" height="36" rx="6" fill="#F2F1EF"/>
@@ -104,6 +104,6 @@
   <!-- Footer -->
   <rect x="48" y="464" width="1104" height="40" rx="10" fill="white" stroke="#CCFBF1" stroke-width="1.5"/>
   <rect x="48" y="464" width="4" height="40" rx="2" fill="#0F766E"/>
-  <text x="72" y="489" style="font-size: 12px; font-weight: 600; fill: #166534;">Result: All critical AI interaction flows now meet WCAG 2.1 Level AA compliance</text>
+  <text x="72" y="489" style="font-size: 12px; font-weight: 600; fill: #166534;">Result: 12 violations fixed on the critical flows (targeting WCAG 2.1 AA; not a formal conformance audit)</text>
   <text x="1148" y="489" text-anchor="end" style="font-size: 11px; fill: #166534;">12 violations resolved across 7 success criteria</text>
 </svg>

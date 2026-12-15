@@ -16,9 +16,13 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Juan David Colorado">
   <meta property="og:url" content="https://juancoloradov.github.io/portfolio/case-symplast.html">
+  <meta property="og:image" content="https://juancoloradov.github.io/portfolio/assets/og/og-case-symplast.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/og/og-case-symplast.jpg">
   <meta name="twitter:title" content="Symplast Design System, AI and Workflow Design · Case Study | Juan David Colorado">
   <meta name="twitter:description" content="Senior Lead UX/UI Designer with PM/PO functions at Symplast: a design system from Figma variables to published React components, and the AI and workflow surfaces built on it.">
 
@@ -37,7 +41,7 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css?v=20260730b">
-  <link rel="stylesheet" href="css/case-v2.css?v=3">
+  <link rel="stylesheet" href="css/case-v2.css?v=8">
   <script src="js/main.js?v=20260705b" defer></script>
 </head>
 <body class="loading case-v2">
@@ -61,10 +65,9 @@
       </button>
       <ul class="nav__links" id="nav-menu">
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
-        <li><a href="index.html#live" class="nav__link">Live Sites</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=10" class="nav__link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=11" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -89,8 +92,8 @@
         </div>
         <div class="case-hero__cover">
           <picture>
-            <source srcset="assets/symplast/cover.webp" type="image/webp">
-            <img src="assets/symplast/cover.webp" alt="The same sign-in form, buttons and alerts rendered in two brand modes: New 2026 in coral and teal on the left, Legacy in orange on the right" width="1600" height="1000" loading="eager" decoding="async">
+            <source srcset="assets/mocks/symplast-hero.webp" type="image/webp">
+            <img src="assets/mocks/symplast-hero.webp" alt="The same sign-in form, buttons and alerts rendered in two brand modes: New 2026 in coral and teal on the left, Legacy in orange on the right" width="1600" height="1000" loading="eager" decoding="async">
           </picture>
         </div>
       </div>
@@ -146,7 +149,7 @@
     <div class="case-section section--alt">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Components with contracts, not just styles.</h2>
-        <p class="case-section__text">Behavior and prop contracts live in a framework-agnostic core package. The React package renders them with Tailwind and class-variance variants, and a native flavor is deliberately a private stub until the web side is solid. By Sep 25 the web package had 25 components, from buttons and inputs to a data table and a live region for screen-reader announcements, plus the whole Figma icon library as individually importable exports.</p>
+        <p class="case-section__text">Behavior and prop contracts live in a framework-agnostic core package. The React package renders them with Tailwind and class-variance variants, and a native flavor is deliberately a private stub until the web side is solid. By Sep 25 the web package had 25 components (a different count from the Figma library, explained in the reflection), from buttons and inputs to a data table and a live region for screen-reader announcements, plus the whole Figma icon library as individually importable exports.</p>
         <p class="case-section__text">The sign-in screen was the first full assembly: a split layout, form card, fields, a password field, alerts and a support link, built only from system parts.</p>
       </div>
     </div>
@@ -232,7 +235,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Reflection.</h2>
-        <p class="case-section__text">The gap I am most aware of is the one the repository measures itself: on Sep 23, 30 of 36 components published in Figma had no code counterpart, and a Figma change to a component had no detector at all. I built the weekly check for that, but a system is only as useful as its coverage, and I would have put coverage and the Legacy accessibility sweep ahead of polish earlier.</p>
+        <p class="case-section__text">The gap I am most aware of is the one the repository measures itself: on Sep 23, 30 of the 36 named components published in the Figma Components library had no code counterpart mapped to them (the review that counted them is in the repository). That is a different inventory from the 25 React components above: those are what the web package exports, and only six map to a node in that Figma library, because the logo, icons and sign-in assemblies live in other Figma files. So the system was well built where it existed, but Figma offered more components than developers could use. Separately, a Figma change to a component had no detector at all. I built the weekly check for that, but a system is only as useful as its coverage, and I would have put coverage and the Legacy accessibility sweep ahead of polish earlier.</p>
         <p class="case-section__text">I also would have asked for usage data sooner. Most of the evidence here shows the system is sound, not that it changed how fast teams ship, and I will not claim the second. My role ended in November 2026 when the company was acquired and restructured, so several threads, the AI explorations and the appointment redesign among them, ended unbuilt.</p>
       </div>
     </div>
@@ -240,7 +243,7 @@
     <a href="case-solving-ai.html" class="next-project">
       <div>
         <p class="next-project__label">Next case study</p>
-        <p class="next-project__title">Solving AI: First, Prove It &rarr;</p>
+        <p class="next-project__title">Solving AI: first, prove it &rarr;</p>
       </div>
     </a>
     </article>

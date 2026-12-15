@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Solving AI — First, Prove It: A Validation Culture for AI Products · Case Study | Juan David Colorado</title>
+  <title>Solving AI — First, prove it: a validation culture for AI products · Case Study | Juan David Colorado</title>
   <meta name="description" content="Hired to redesign an AI product, I built the measurement system first. How a refused quick redesign became a validation culture, a design system, and a faster team.">
   <meta name="author" content="Juan David Colorado Vargas">
   <link rel="canonical" href="https://juancoloradov.github.io/portfolio/case-solving-ai.html">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Solving AI — First, Prove It: A Validation Culture for AI Products · Case Study | Juan David Colorado">
+  <meta property="og:title" content="Solving AI — First, prove it: a validation culture for AI products · Case Study | Juan David Colorado">
   <meta property="og:description" content="Hired to redesign an AI product, I built the measurement system first. How a refused quick redesign became a validation culture, a design system, and a faster team.">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
@@ -20,7 +20,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Solving AI — First, Prove It: A Validation Culture for AI Products · Case Study | Juan David Colorado">
+  <meta name="twitter:title" content="Solving AI — First, prove it: a validation culture for AI products · Case Study | Juan David Colorado">
   <meta name="twitter:description" content="Hired to redesign an AI product, I built the measurement system first. How a refused quick redesign became a validation culture, a design system, and a faster team.">
   <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/og/og-case-solving-ai.png">
 
@@ -39,7 +39,7 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css?v=20260730b">
-  <link rel="stylesheet" href="css/case-v2.css?v=3">
+  <link rel="stylesheet" href="css/case-v2.css?v=8">
   <script src="js/main.js?v=20260705b" defer></script>
 </head>
 <body class="loading case-v2">
@@ -63,10 +63,9 @@
       </button>
       <ul class="nav__links" id="nav-menu">
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
-        <li><a href="index.html#live" class="nav__link">Live Sites</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=10" class="nav__link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=11" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -81,7 +80,7 @@
         <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
         <img src="assets/solving-ai/Logo.svg" alt="Solving AI" class="case-hero__logo" width="147" height="38" decoding="async">
         <p class="case-hero__company">Solving AI &middot; Jun 2024 &ndash; Jun 2025</p>
-        <h1 class="case-hero__title">First, Prove It: A Validation Culture for AI Products</h1>
+        <h1 class="case-hero__title">First, prove it: a validation culture for AI products</h1>
         <p class="case-hero__subtitle">Solving AI hired me to redesign their AI workflows. I spent the first weeks building the system that could prove whether any redesign worked. That decision shaped everything that shipped after it.</p>
 
         <div class="case-meta">
@@ -115,13 +114,13 @@
       <div class="case-tldr__inner" data-spec="Problem / Did / Outcome inside the first viewport">
         <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>Users abandoned multi-step AI workflows, and design decisions were driven by opinion, not data.</p></div>
         <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Refused to redesign blind: measured a baseline in Maze first, then redesigned against the evidence with onboarding, tool-selection changes and tooltips, and systematized it.</p></div>
-        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>Users who understood the canvas on first arrival went from 2 of 10 to 8 of 10 (Maze prototype testing), handoff a third faster (9 &rarr; 6 days), and WCAG AA compliance.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>Users who understood the canvas on first arrival went from 2 of 10 to 8 of 10 (Maze prototype testing), handoff a third faster (9 &rarr; 6 days, as estimated by the team), and 12 accessibility violations fixed in an Axe DevTools audit.</p></div>
       </div>
     </div>
 
     <!-- Product Interface: Autopilot Dashboard + Workflow Builder -->
     <div class="case-image-grid fade-in-stagger">
-      <div class="case-image spec-figure">
+      <div class="case-image spec-figure case-image--frame">
         <div class="spec-stage">
           <div class="case-image__container case-image__container--contained" role="button" tabindex="0">
           <picture>
@@ -142,7 +141,7 @@
         <p class="case-image__caption">Solving AI Autopilot dashboard: the production interface I designed for AI-driven task automation</p>
         <p class="spec-hint">Try the Design / Spec toggle</p>
       </div>
-      <div class="case-image" role="button" tabindex="0">
+      <div class="case-image case-image--frame" role="button" tabindex="0">
         <div class="case-image__container case-image__container--contained">
           <picture>
             <source srcset="assets/solving-ai/workflow-builder.webp" type="image/webp">
@@ -176,16 +175,6 @@
       </div>
     </div>
 
-    <!-- User flow drop-off analysis -->
-    <div class="case-image-grid fade-in-stagger">
-      <div class="case-image" role="button" tabindex="0">
-        <div class="case-image__container case-image__container--transparent">
-          <img src="assets/solving-ai/user-flow-dropoff.svg?v=2" alt="User flow analysis showing drop-off points in the original AI workflow — highest friction at configuration (30%) and results interpretation (20%)" class="case-image__diagram" width="1200" height="530" loading="lazy" decoding="async">
-        </div>
-        <p class="case-image__caption">User flow analysis: drop-off points identified through session recordings and Maze task data</p>
-      </div>
-    </div>
-
     <!-- Discovery -->
     <div class="case-section">
       <div class="case-section__inner">
@@ -213,7 +202,7 @@
         <p class="case-section__text">Task analysis and session data located the real failure points: <strong>configuration</strong> and <strong>results interpretation</strong>. Together with the first arrival on the canvas, where only 2 of 10 participants knew what to do, that gave the redesign a target: onboarding and tool selection first, then configuration and results.</p>
         <p class="case-section__text"><strong>Progressive disclosure for AI configuration.</strong> I restructured the configuration flow so that basic settings were front and center, while advanced parameters were accessible but not overwhelming. This reduced cognitive load for new users while preserving flexibility for power users.</p>
         <p class="case-section__text"><strong>Transparent AI feedback.</strong> Instead of treating AI processing as a black box, I designed inline progress indicators, confidence scores, and natural-language explanations of what the AI was doing at each step. Users could see <em>why</em> the AI made a recommendation, not just <em>what</em> it recommended.</p>
-        <p class="case-section__text"><strong>Accessible data visualization.</strong> I redesigned charts and outputs to meet WCAG AA standards: adding text alternatives, keyboard navigation for interactive elements, sufficient color contrast, and screen-reader-compatible data tables alongside visual representations.</p>
+        <p class="case-section__text"><strong>Accessible data visualization.</strong> I redesigned charts and outputs toward WCAG AA: adding text alternatives, keyboard navigation for interactive elements, sufficient color contrast, and screen-reader-compatible data tables alongside visual representations.</p>
       </div>
     </div>
 
@@ -221,9 +210,9 @@
     <div class="case-image-grid fade-in-stagger">
       <div class="case-image" role="button" tabindex="0">
         <div class="case-image__container case-image__container--transparent">
-          <img src="assets/solving-ai/wcag-audit.svg" alt="WCAG AA accessibility audit results showing 12 violations resolved across 7 success criteria" class="case-image__diagram" width="1200" height="520" loading="lazy" decoding="async">
+          <img src="assets/solving-ai/wcag-audit.svg" alt="Accessibility audit results (Axe DevTools) showing 12 violations resolved across 7 success criteria, targeting WCAG 2.1 AA" class="case-image__diagram" width="1200" height="520" loading="lazy" decoding="async">
         </div>
-        <p class="case-image__caption">WCAG AA compliance achieved: 12 accessibility violations resolved across all critical AI interaction flows</p>
+        <p class="case-image__caption">Accessibility audit with Axe DevTools: 12 violations fixed across the critical AI flows (targeting WCAG 2.1 AA; not a formal conformance audit)</p>
       </div>
     </div>
 
@@ -235,7 +224,7 @@
         <p class="case-section__text"><strong>Figma Variables:</strong> design tokens for color, spacing, typography, and elevation, enabling theme switching and systematic updates across the entire product.</p>
         <p class="case-section__text"><strong>Auto Layout architecture:</strong> every component built with responsive Auto Layout, ensuring consistent behavior across breakpoints without manual adjustment.</p>
         <p class="case-section__text"><strong>Atomic Design methodology:</strong> atoms, molecules, organisms, templates, and pages, each level documented with usage guidelines, interaction states, and engineering specifications.</p>
-        <p class="case-section__text">The result: handoff went from 9 days to 6 per cycle. Engineers could pull specifications from components without a designer decoding every screen.</p>
+        <p class="case-section__text">The result: handoff went from 9 days to 6 per design-to-development handoff, as estimated by the team. Engineers could pull specifications from components without a designer decoding every screen.</p>
       </div>
     </div>
 
@@ -256,8 +245,8 @@
         <div class="metric-card__label">Days per design-to-dev handoff cycle after the design system</div>
       </div>
       <div class="metric-card">
-        <div class="metric-card__value">AA</div>
-        <div class="metric-card__label">WCAG compliance reached: 12 violations resolved on critical flows</div>
+        <div class="metric-card__value">12</div>
+        <div class="metric-card__label">Axe DevTools audit: 12 violations fixed on critical flows (targeting WCAG 2.1 AA, not a formal conformance audit)</div>
       </div>
     </div>
 
@@ -296,10 +285,10 @@
       </div>
     </div>
 
-    <a href="case-yma.html" class="next-project">
+    <a href="case-nvidia.html" class="next-project">
       <div>
         <p class="next-project__label">Next case study</p>
-        <p class="next-project__title">YMA / Smartel AI Ecosystem &rarr;</p>
+        <p class="next-project__title">Nvidia: Redesigning decision-making for a global supply chain &rarr;</p>
       </div>
     </a>
     </article>

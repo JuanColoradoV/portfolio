@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruiting Concierges: Identity and Landing Redesign · Case Study | Juan David Colorado</title>
+  <meta name="description" content="A new identity system and an Ember-toned landing page to replace a generic AI-made one-pager for a nearshore recruiting firm. Design delivered; launch not claimed.">
+  <meta name="author" content="Juan David Colorado Vargas">
+  <link rel="canonical" href="https://juancoloradov.github.io/portfolio/case-recruiting-concierges.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Recruiting Concierges: Identity and Landing Redesign · Case Study | Juan David Colorado">
+  <meta property="og:description" content="A new identity system and an Ember-toned landing page to replace a generic AI-made one-pager for a nearshore recruiting firm. Design delivered; launch not claimed.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Juan David Colorado">
+  <meta property="og:url" content="https://juancoloradov.github.io/portfolio/case-recruiting-concierges.html">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://juancoloradov.github.io/portfolio/assets/og/og-case-rc.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recruiting Concierges: Identity and Landing Redesign · Case Study | Juan David Colorado">
+  <meta name="twitter:description" content="A new identity system and an Ember-toned landing page to replace a generic AI-made one-pager for a nearshore recruiting firm. Design delivered; launch not claimed.">
+  <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/og/og-case-rc.jpg">
+
+  <meta name="theme-color" content="#FAFAF8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
+  <link rel="preload" href="assets/fonts/bricolage-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Theme: set data-theme before CSS to avoid a flash -->
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css?v=20260730b">
+  <link rel="stylesheet" href="css/case-v2.css?v=8">
+  <script src="js/main.js?v=20260705b" defer></script>
+</head>
+<body class="loading case-v2">
+  <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
+  <!-- Unhide immediately: first paint must not wait for main.js -->
+  <script>document.body.classList.remove('loading');document.body.classList.add('loaded');</script>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/juan-colorado-mark.svg" alt="" width="64" height="64"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Senior Product Designer</small></span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="theme-toggle__moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
+        <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=11" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+        <li class="nav__indicator" aria-hidden="true"></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <article>
+    <section id="case-recruiting-concierges" class="case-hero">
+      <div class="case-hero__inner">
+        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <p class="case-hero__company">Recruiting Concierges &middot; Oct 2026 &ndash; present</p>
+        <h1 class="case-hero__title">Hiring, handled: identity and landing page for Recruiting Concierges</h1>
+        <p class="case-hero__subtitle">Recruiting Concierges places senior Latin American engineers with US startups. Their one-pager looked like every AI-generated SaaS page, so I designed an identity and a landing page that sound like a concierge, not a template.</p>
+
+        <div class="case-meta">
+          <div class="case-meta__item"><span class="case-meta__label">Role</span><span class="case-meta__value">Brand &amp; Web Designer</span></div>
+          <div class="case-meta__item"><span class="case-meta__label">Status</span><span class="case-meta__value">Design delivered, build in progress</span></div>
+          <div class="case-meta__item"><span class="case-meta__label">Scope</span><span class="case-meta__value">Identity v2.0, landing page, build plan</span></div>
+          <div class="case-meta__item"><span class="case-meta__label">Tools</span><span class="case-meta__value">Pencil, headless Chrome</span></div>
+        </div>
+        <div class="case-hero__cover">
+          <picture>
+            <img src="assets/mocks/rc-hero.webp" alt="Recruiting Concierges identity v2.0 beside the Ember dark landing page and its light variant on two laptops" width="2400" height="1350" loading="eager" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <div class="case-tldr fade-in">
+      <div class="case-tldr__inner">
+        <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>A generic AI-made page: default blue, a stock bell icon, a dead &ldquo;Book a call&rdquo;, no analytics and nothing that felt like a premium, human service.</p></div>
+        <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Designed identity v2.0 (an &ldquo;rc&rdquo; tile, a live-dot wordmark, a colour and type system) and an Ember landing page in a dark and a light variant, plus a plan to rebuild it with working booking, forms and measurement.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>A full identity guideline and two landing comps ready to build, with the conversion gaps of the old page written down and answered. No traffic or conversion results are claimed here.</p></div>
+      </div>
+    </div>
+
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/landing-hero.webp" alt="Ember dark landing hero: Elite LATAM engineers, Half the cost, Zero compromise, with a candidate card, a shared-workday chart and a shortlist timer" class="case-image__screenshot" width="1600" height="1524" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">The Ember dark hero: one big promise, with the product proof floating beside it</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">A page that could belong to anyone.</h2>
+        <p class="case-section__text">Recruiting Concierges is a service business. It finds, vets and places senior software engineers from Latin America for US startups, in the same time zone, with a first candidate in about 72 hours. The pitch is personal: a concierge who handles the search for you.</p>
+        <p class="case-section__text">The existing site said the opposite. It was a one-page Next.js build that read as AI-generated: default Tailwind blue, emoji icons, anonymous testimonials, a placeholder email in the form, and a logo with a stock hotel-bell icon next to a run-together &ldquo;RecruitingConcierges&rdquo;. For a buyer comparing it with other staffing sites, nothing signalled care.</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">I audited the page before I drew anything.</h2>
+        <p class="case-section__text">A page that looks generic is a taste problem. A page that loses leads is a business problem, so I read the site&rsquo;s headers, DNS, HTML and scripts first. These were the gaps:</p>
+        <p class="case-section__text"><strong>The main call to action went nowhere.</strong> &ldquo;Book a call&rdquo; was plain text with no link and no calendar behind it.</p>
+        <p class="case-section__text"><strong>Leads depended on a free third-party form service,</strong> with no spam protection and a hidden copy of every submission sent to an inbox nobody could explain.</p>
+        <p class="case-section__text"><strong>Nothing was measured.</strong> No analytics, no sitemap, no robots file, no share image, and no Privacy or Terms pages, which a US B2B buyer expects to find.</p>
+        <p class="case-section__text"><strong>Trust signals were thin.</strong> Testimonials had no names, and the headline numbers had no source. Email also had no DMARC record, which weakens deliverability.</p>
+        <p class="case-section__text">Those findings shaped the brief: the redesign had to look like a premium service and also fix the path from first visit to a booked conversation.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image">
+        <div class="case-image__container case-image__container--transparent">
+          <img src="assets/recruiting-concierges/logo-before.webp" alt="The previous logo: a bell icon on an orange tile beside the run-together wordmark RecruitingConcierges" class="case-image__diagram" style="max-width:520px;height:auto;margin:0 auto" width="1020" height="120" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Before: a stock bell and a run-together wordmark, as they appear in my first layout comps</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Two letters, one promise.</h2>
+        <p class="case-section__text">A bell says &ldquo;hotel&rdquo;, not &ldquo;engineering talent&rdquo;, and it vanishes at favicon size. I replaced it with a monogram: the <strong>r</strong> of recruiting reaches its arm over the <strong>c</strong> of concierge, so the recruiter and the concierge read as one hand-off.</p>
+        <p class="case-section__text">The wordmark got the same care. Instead of one long word, a small &ldquo;recruiting&rdquo; sits above a large &ldquo;concierges&rdquo;, and the dot of the i becomes a small ember dot, a live signal that echoes the &ldquo;search live&rdquo; indicators in the product UI. The monogram is drawn from the letters&rsquo; own proportions rather than typed, so it holds at 16 px.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/id-idea.webp" alt="Identity guideline sheet titled Two letters. One promise. showing the r, the c and the live dot" class="case-image__screenshot" width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Identity v2.0: the r, the c and the live dot, each with a reason to exist</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/id-lockups.webp" alt="Identity guideline sheet with the stacked signature on dark, on white and on ember" class="case-image__screenshot" width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Lockups for dark, light and ember grounds: the stacked signature leads, the tile travels alone</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/id-construction.webp" alt="Identity guideline sheet showing the rc monogram construction grid on a superellipse tile" class="case-image__screenshot" width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Construction: proportions come from the letters, and the tile is a true superellipse</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Ember, always.</h2>
+        <p class="case-section__text">The old blue is the default blue of thousands of SaaS sites. Orange sits opposite it on the colour wheel, so it stands out in a sea of blue competitors without being loud. I built the palette around a warm espresso black, a linen and cream pair for light sections, and ember with an amber partner for accents. A deeper ember carries text on light backgrounds.</p>
+        <p class="case-section__text">The rule on the sheet is short: the tile never turns blue, grey or gradient. Four approved pairings (ember tile, ink on ember, light and mono) cover every place the mark will appear.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/id-color.webp" alt="Identity guideline sheet with four logo pairings and a palette strip of ember, espresso, cream, linen, amber and deep ember" class="case-image__screenshot" width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Four approved pairings and the palette: Ember #FF6B3D, Espresso #0F0A08, Linen #F5ECE1, Amber #FFB547, Deep Ember #D2400F</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Three voices, one tone.</h2>
+        <p class="case-section__text">Type does the brand&rsquo;s talking. Headlines are Inter Tight at very large sizes with tight tracking, so they feel confident and editorial. Each headline gets one accent word in Bricolage Grotesque, in ember. It is the same typeface that draws the logo, which ties page and mark together. JetBrains Mono handles small labels and live data, such as a countdown on the shortlist card.</p>
+        <p class="case-section__text">The copy follows the same rule: short, direct sentences. The tagline is &ldquo;Hiring, handled.&rdquo; It says what the service does in two words and keeps the concierge idea without saying &ldquo;concierge&rdquo; twice. All three fonts are open-source, so the client pays no licence cost.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/id-type.webp" alt="Identity guideline sheet showing Bricolage Grotesque, Inter Tight and JetBrains Mono with their roles" class="case-image__screenshot" width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Bricolage Grotesque for the accent word, Inter Tight for headlines and body, JetBrains Mono for labels and data</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">How I got there.</h2>
+        <p class="case-section__text">The identity and the landing page did not arrive in one pass. They came out of a working file where I tried alternatives side by side and kept what survived. These figures are crops of that file, shown as the boards were laid out on the canvas. Some boards carry Spanish annotations.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/process-overview.webp" alt="Zoomed-out view of the whole design canvas: early landing versions, a palette explorer, a type explorer, four landing proposals, logo boards, a long identity guideline board and later identity rounds" class="case-image__screenshot" style="max-width:620px;margin:0 auto" width="1092" height="1100" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">The process at a glance: the whole canvas, from early landing versions on the left to the identity guideline board and later identity rounds on the right</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Colour first, then type.</h2>
+        <p class="case-section__text">I started by testing accents on the same landing page. Four palettes (Volt, Andes Sunset, Ultraviolet and Jade) changed only the accent. A separate colour study, built around the old blue logo, then compared five directions for harmony and contrast. Ember is the card the study highlights.</p>
+        <p class="case-section__text">Type got its own round. The hero line was set in an italic serif, so I tried six alternatives for that accent line before settling on Bricolage Grotesque.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/process-palette-explorer.webp" alt="Palette explorer showing the same landing page in four accent palettes: Volt, Andes Sunset, Ultraviolet and Jade" class="case-image__screenshot" width="1400" height="765" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Palette explorer: one landing page, four accent palettes (Volt, Andes Sunset, Ultraviolet, Jade)</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Four proposals, one headline.</h2>
+        <p class="case-section__text">The same hero, written once, became four landing proposals: A in Ember, B in Navy, C in Volt and D in Ember with a Bricolage Grotesque accent line. The copy stays the same, so the palette and type are what changes.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/process-proposals.webp" alt="Four landing hero proposals side by side: A Ember blue and orange, B Navy monochrome blue, C Volt blue and lime, D Ember with Bricolage Grotesque" class="case-image__screenshot" width="1568" height="452" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Proposals A to D, cropped to the hero: Ember (blue × orange), Navy, Volt (blue × lime) and Ember with Bricolage Grotesque</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Logo explorations, then identity v2.</h2>
+        <p class="case-section__text">The logo work ran in several rounds. The first boards laid out five directions and five concepts for the mark. Another board recommended an open &ldquo;RC&rdquo; monogram, and a separate round tried a &ldquo;c.&rdquo; monogram with an ember dot and six full-name lockups. After feedback on the &ldquo;c.&rdquo; mark, a monogram evaluation compared four RC options and recommended the lowercase <strong>rc</strong>. That is the tile in identity v2.0, the guideline board you saw earlier.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/process-logo-explorations.webp" alt="Two logo boards: five identity directions on the left, and Five ways to say concierge on the right with a key, a sunrise arc, an RC cursor, a bell and a live dot" class="case-image__screenshot" width="1204" height="962" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">First logo round: five identity directions (left) and five concepts for the mark (right). The board recommends Live Dot, with the Key as runner-up</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/process-logo-direction.webp" alt="Recommended identity system board with an open RC monogram, lockups on linen and espresso, avatars and a pixel-size test" class="case-image__screenshot" style="max-width:620px;margin:0 auto" width="884" height="1254" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Second identity board: an open RC monogram with lockups, avatars and a pixel-size test</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">The direction I kept: Ember.</h2>
+        <p class="case-section__text">The path ends in the Ember direction: the lowercase rc tile, the stacked &ldquo;recruiting concierges&rdquo; signature, and the dark Ember landing page with a light variant, shown next. The boards above are my working record of the options I tried along the way.</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">The landing page: proof first, one action.</h2>
+        <p class="case-section__text">The hero leads with the promise in three lines, each a different tone: cream, muted sand, ember. Beside it, floating cards show proof instead of describing it. A candidate card, a chart of the hours a US and a Bogot&aacute; team share, and a shortlist timer turn &ldquo;same time zone&rdquo; and &ldquo;72 hours&rdquo; into things you can see.</p>
+        <p class="case-section__text">The page then alternates dark and light sections, so the long scroll has a rhythm. The email field and the &ldquo;Get candidates&rdquo; button sit in the first screen, and the navigation has a single primary action.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/landing-how.webp" alt="Landing section titled From brief to first hire in under two weeks, with four step cards" class="case-image__screenshot" width="1600" height="867" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">How it works: four steps, with the last one in dark ember so the outcome stands out</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Show the service working.</h2>
+        <p class="case-section__text">A recruiting firm sells something people cannot touch, so I designed the hiring desk as a product view: a live shortlist with match scores, candidate stages and a message from a dedicated talent partner. It tells a buyer that the work is visible, and that a person, not a ticket queue, is on the other end.</p>
+        <p class="case-section__text">Content in the comps is illustrative. Candidate names, photographs and the headline figures are placeholders until the client supplies real, verified ones.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/landing-dashboard.webp" alt="Landing section titled Watch your team assemble in real time, with a hiring desk dashboard over a mountain landscape" class="case-image__screenshot" width="1600" height="1730" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">The hiring desk section: shortlist, stages and a talent-partner message in one view</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/landing-cta-footer.webp" alt="Final call to action on an ember gradient with a request form, followed by the footer with the rc signature and a large Concierges wordmark" class="case-image__screenshot" width="1600" height="1620" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">The closing call to action on an ember gradient, with the form on a dark card, then the footer</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Two variants, one system.</h2>
+        <p class="case-section__text">The dark direction is the lead, and the light variant carries the same layout in linen and cream. Keeping both on the same content lets the client compare mood against readability without redesigning anything.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/recruiting-concierges/landing-light-hero.webp" alt="The light variant of the landing hero in linen and cream with the same layout" class="case-image__screenshot" width="1600" height="1524" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">The light variant: the same hero, the same ember accent, on linen</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Designing the fix, not just the look.</h2>
+        <p class="case-section__text">Each problem from the audit has an answer in the build plan, so the new design does not repeat the old page&rsquo;s gaps:</p>
+        <p class="case-section__text"><strong>Booking:</strong> the call to action opens a real booking link instead of plain text.</p>
+        <p class="case-section__text"><strong>Leads:</strong> a form of its own with bot protection, with submissions going to the client&rsquo;s inbox and no hidden copies.</p>
+        <p class="case-section__text"><strong>Measurement:</strong> privacy-friendly analytics with events for form submits and booking clicks, so the team can learn what works.</p>
+        <p class="case-section__text"><strong>Trust and discovery:</strong> Privacy and Terms pages, a sitemap, a share image in the new brand, and real, named testimonials once the client has permission to use them.</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Where it stands.</h2>
+        <p class="case-section__text">The identity guideline (v2.0) and the landing designs (Ember dark and light) are delivered and near approval. The static build and the measurement setup are the next phase. I am not reporting traffic or conversion numbers, because none exist to report yet.</p>
+      </div>
+    </div>
+
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Reflection.</h2>
+        <p class="case-section__text">The strongest part of this project was starting from the audit. The brand work had a reason because the old page had specific, fixable problems, and the identity could be judged against them. If I did it again, I would show the client the old page and the new one side by side in a short test with a few real buyers before settling the headline, since the three-line promise is the part I most want to check.</p>
+        <p class="case-section__text">I would also lock the logo before the layout comps. My first dark comps still carried the old bell, so fixing the mark first would have saved a round of re-exports.</p>
+      </div>
+    </div>
+
+    <a href="index.html#work" class="next-project">
+      <div>
+        <p class="next-project__label">Back to the portfolio</p>
+        <p class="next-project__title">Back to all selected work &rarr;</p>
+      </div>
+    </a>
+    </article>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a> &middot; <button class="spec-mode-btn" type="button" aria-pressed="false" title="Toggle spec mode (Shift+S)">spec mode</button></p>
+      <ul class="footer__links">
+        <li><a href="index.html#work" class="footer__link">Work</a></li>
+        <li><a href="index.html#live" class="footer__link">Live Sites</a></li>
+        <li><a href="index.html#experience" class="footer__link">Experience</a></li>
+        <li><a href="index.html#contact" class="footer__link">Contact</a></li>
+      </ul>
+      <div class="footer__connect">
+        <a class="footer__email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
+        <a class="footer__social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="assets/brand/linkedin-mark.svg" alt="" width="24" height="24"></a>
+        <a class="footer__social" href="https://behance.net/juancolorado" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on Behance"><img src="assets/brand/behance-mark.svg" alt="" width="28" height="24"></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox__overlay"></div>
+    <div class="lightbox__content">
+      <div class="lightbox__image-wrapper"></div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+    <button class="lightbox__close" aria-label="Close">&times;</button>
+  </div>
+
+</body>
+</html>

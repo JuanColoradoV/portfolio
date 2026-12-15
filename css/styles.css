@@ -2681,7 +2681,7 @@ button:focus-visible,
 .case-bullets li {
   position: relative;
   padding-left: 26px;
-  color: var(--color-text-secondary);
+  color: #4a524d;
   font-size: 1.0625rem;
   line-height: 1.6;
 }
@@ -3353,7 +3353,7 @@ button:focus-visible,
    ============================================ */
 .spec-mode-btn {
   font-family: var(--font-mono);
-  font-size: inherit;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   color: var(--color-text-light);
   background: none;

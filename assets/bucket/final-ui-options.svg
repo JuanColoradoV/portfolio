@@ -11,7 +11,7 @@
   <!-- Header -->
   <text x="48" y="44" class="metric-label">DESIGN EXPLORATION — BUCKET.IO</text>
   <text x="48" y="76" style="font-size: 22px; font-weight: 700; fill: #1A1A1A;">Two Design Directions for Stakeholder Evaluation</text>
-  <text x="48" y="100" style="font-size: 14px; fill: #6B6B6B;">Divergent concepts tested with 8 users before converging on final direction</text>
+  <text x="48" y="100" style="font-size: 14px; fill: #6B6B6B;">Two divergent concepts evaluated by stakeholders before converging on a final direction</text>
 
   <!-- ==================== OPTION A: Guided Simplicity ==================== -->
   <!-- Label -->

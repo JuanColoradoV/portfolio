@@ -3,7 +3,7 @@
   <rect x="0" y="0" width="1200" height="4" rx="2" fill="#1A1A1A"/>
 
   <!-- Header -->
-  <text x="48" y="40" font-size="10" font-weight="600" fill="#999" letter-spacing="1">INFORMATION ARCHITECTURE RESTRUCTURE</text>
+  <text x="48" y="40" font-size="10" font-weight="600" fill="#999" letter-spacing="1">NAVIGATION RESTRUCTURE</text>
   <text x="48" y="74" font-size="22" font-weight="700" fill="#1A1A1A">From Flat Navigation to Task-Oriented Hierarchy</text>
 
   <!-- ===== BEFORE PANEL ===== -->
@@ -129,5 +129,5 @@
   <rect x="48" y="490" width="1104" height="40" rx="8" fill="white" stroke="#E5E5E3" stroke-width="1"/>
   <rect x="48" y="490" width="4" height="40" rx="2" fill="#1A1A1A"/>
   <text x="72" y="515" font-size="11" font-weight="600" fill="#1A1A1A">Result:</text>
-  <text x="124" y="515" font-size="11" fill="#6B6B6B">Users navigate by decision type instead of feature name &#x2014; reducing cognitive load and improving task completion by ~90%</text>
+  <text x="124" y="515" font-size="11" fill="#6B6B6B">Users navigate by decision type instead of feature name </text>
 </svg>

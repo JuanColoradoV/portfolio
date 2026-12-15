@@ -39,7 +39,7 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css?v=20260730b">
-  <link rel="stylesheet" href="css/case-v2.css?v=3">
+  <link rel="stylesheet" href="css/case-v2.css?v=8">
   <link rel="stylesheet" href="css/case-halopt.css?v=1">
   <script src="js/main.js?v=20260705b" defer></script>
 </head>
@@ -64,10 +64,9 @@
       </button>
       <ul class="nav__links" id="nav-menu">
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
-        <li><a href="index.html#live" class="nav__link">Live Sites</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=10" class="nav__link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=11" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -239,15 +238,15 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <h3 class="hp-h3">The same system on web and mobile</h3>
         <p class="hp-text">The point of a contract is that surfaces built months apart still read as one product. Below, the clinic desk on a 1440 px web screen, the same desk on an Android phone, and the patient app. Only layout changes: paper, ink, the sage and clay accents, the serif headlines and the mono eyebrows stay the same.</p>
         <div class="hp-grid hp-grid--mix">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <img src="assets/halopt/desk-web-desk-board.webp" alt="Clinic desk Today board on the web with columns for Today, Forms, Coverage and Referrals" width="1600" height="720" loading="lazy" decoding="async">
             <p class="case-image__caption">Web desk: Today board with Today, Forms, Coverage and Referrals columns. Sample data.</p>
           </figure>
-          <figure class="case-image case-image--sm" role="button" tabindex="0">
+          <figure class="case-image case-image--sm case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/desk-mobile-01-biller-desk-home.webp" alt="The same desk Today screen on an Android phone, with the Forms list in clay-soft cards" width="540" height="1085" loading="lazy" decoding="async">
             <p class="case-image__caption">Android desk: same tokens, bottom navigation instead of a sidebar. Sample data.</p>
           </figure>
-          <figure class="case-image case-image--sm" role="button" tabindex="0">
+          <figure class="case-image case-image--sm case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/patient-program.webp" alt="Patient app program screen titled From your therapist, with the weekly limits and a list of today's exercises" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">Patient app: the same serif headline and ink buttons, a different audience and density.</p>
           </figure>
@@ -275,7 +274,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <p class="hp-text">Halo Motion lets a patient do today&rsquo;s exercises in front of the phone camera. Live pose detection (Flutter camera and Google ML Kit pose detection, running on the device) counts repetitions and checks form, then sends a structured summary to the therapist. No video is stored. I worked on the interaction design, the copy and the counting engine, which is pure Dart and unit-tested.</p>
         <h3 class="hp-h3">Design decisions</h3>
         <ul class="hp-cards hp-cards--num">
-          <li><b>Explain before the browser asks for the camera.</b>The permission prompt arrives after a plain screen that says what the camera does and does not do. In the movement check-in below: &ldquo;The camera runs on this phone. No video is saved. Stop if the movement hurts or feels unsafe.&rdquo;</li>
+          <li><b>Explain before the camera asks for permission, on mobile and on web.</b>The permission prompt arrives after a plain screen that says what the camera does and does not do. In the movement check-in below: &ldquo;The camera runs on this phone. No video is saved. Stop if the movement hurts or feels unsafe.&rdquo;</li>
           <li><b>Show only the working limb.</b>The overlay draws the limb that is exercising, not a full skeleton, so the patient watches one thing.</li>
           <li><b>Pulse on every counted rep.</b>The count is confirmed with a small pulse, so the patient knows a rep registered without reading numbers.</li>
           <li><b>Seated arm exercises.</b>Not every patient can stand. Arm exercises such as the pendulum are designed for a seated position, and the engine counts full swings on the moving arm.</li>
@@ -293,11 +292,11 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
           <li><b>Honest words.</b>Every message says only what the camera did. Summaries say &ldquo;tracked&rdquo;, not &ldquo;recorded&rdquo; or &ldquo;filmed&rdquo;, because no video is kept.</li>
         </ul>
         <div class="hp-grid hp-grid--2 hp-grid--phones">
-          <figure class="case-image case-image--sm" role="button" tabindex="0">
+          <figure class="case-image case-image--sm case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/motion-checkin-explainer.webp" alt="Movement check-in screen: choose a movement, an optional camera check with the explanation that the camera runs on this phone and no video is saved, pick the left or right side, then Open camera or use a self-report instead" width="370" height="800" loading="lazy" decoding="async">
-            <p class="case-image__caption">Movement check-in (Growth app, after discharge): the camera is explained, optional, and has a self-report alternative. Sample clinic.</p>
+            <p class="case-image__caption">Movement check-in in Growth, the HaloPT patient experience for the time after discharge (and before a first visit), kept separate from an open clinical case: the camera is explained, optional, and has a self-report alternative. Sample clinic.</p>
           </figure>
-          <figure class="case-image case-image--sm" role="button" tabindex="0">
+          <figure class="case-image case-image--sm case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/motion-progress.webp" alt="Your progress screen comparing the same movement over time, with a baseline note and check-in history; camera readings and self-reports are kept separate" width="370" height="800" loading="lazy" decoding="async">
             <p class="case-image__caption">Progress: the same movement compared over time. Self-reports and camera readings are kept separate.</p>
           </figure>
@@ -313,19 +312,19 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <figure class="case-image" style="margin:1.5rem 0 2rem"><img src="assets/mocks/halopt-mobile-trio.webp" alt="Three phones showing the HaloPT patient app" width="2400" height="1350" loading="lazy" decoding="async"></figure>
         <p class="hp-text">The patient app opens on what to do today, not on a menu. Each exercise gets its own page with an image and a short instruction, so a patient on a kitchen floor with one hand free can follow it. Weekly limits (&ldquo;No running. Sleep on your back.&rdquo;) sit at the top of the program, and avoid / do rules are shown as pictures. The day is marked by the camera or by hand, and the therapist can see which.</p>
         <div class="hp-grid hp-grid--4 hp-grid--phones">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/patient-program.webp" alt="Program screen listing today's exercises with Done and Couldn't buttons" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">Program: today&rsquo;s set, the week&rsquo;s limits and each exercise with Done / Couldn&rsquo;t.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/patient-exercise.webp" alt="Exercise page for quad sets showing a photo of the starting position and a short instruction" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">One page per exercise: image, dose, a plain instruction, and a way out (&ldquo;Couldn&rsquo;t&rdquo;, &ldquo;Exit set&rdquo;).</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/patient-exercise-2.webp" alt="Exercise page for the stationary bike, step 2 of 5" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">Step 2 of 5: the same layout for every exercise, so the routine is learned once.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/patient-checkin.webp" alt="Check-in screen asking about swelling, sleep and walking, with a tap-to-talk microphone and a pain slider" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">Check-in after the visit: yes / not really questions, voice or typing, optional pain level.</p>
           </figure>
@@ -333,17 +332,17 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <h3 class="hp-h3">Explorations before the build</h3>
         <p class="hp-text">The patient home went through three rounds. The first was a generic card dashboard. The second and third moved to the editorial system with the set as the object on the screen. I then compared two structures for the same Home: <strong>A &middot; Floor set</strong> (the set is the object, last visit in three lines, the mic in hand) and <strong>B &middot; Visit echo</strong> (the last visit comes first, the set is a filmstrip, she talks back).</p>
         <div class="hp-grid hp-grid--3 hp-grid--phones">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <p class="hp-tag">v1 &middot; Exploration</p>
             <img src="assets/halopt/explore-home-v1.webp" alt="First patient home exploration: generic white cards with next appointment, home program and symptom log" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">v1: a generic card layout. It worked, and looked like any health app.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <p class="hp-tag">v2 &middot; Exploration</p>
             <img src="assets/halopt/explore-home-v2.webp" alt="Second patient home exploration in the editorial style with a dark Today's set card, last visit and this week's limits" width="440" height="894" loading="lazy" decoding="async">
             <p class="case-image__caption">v2: editorial system. A dark card makes today&rsquo;s set the one thing to do.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <p class="hp-tag">v3 &middot; Exploration</p>
             <img src="assets/halopt/explore-home-v3.webp" alt="Third patient home exploration with the set, last visit and weekly limits and a bottom navigation bar" width="438" height="780" loading="lazy" decoding="async">
             <p class="case-image__caption">v3: quieter, with the limits and last visit as plain text under the set.</p>
@@ -368,17 +367,17 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <h3 class="hp-h3">Board: from a dashboard to a morning list</h3>
         <p class="hp-text">Version 1 was a conventional operations dashboard with analytics beside the cards. Versions 2 and 3 dropped the analytics panel and made the board a list of what is left today, with columns for forms, coverage and referrals and a one-line insights footer. The desk as built follows the editorial direction.</p>
         <div class="hp-grid hp-grid--3">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">v1 &middot; Exploration</p>
             <img src="assets/halopt/explore-board-v1.webp" alt="First desk board exploration: a Kanban of referrals, forms, checked in, in room and blocked, with an analytics panel" width="1440" height="1024" loading="lazy" decoding="async">
             <p class="case-image__caption">v1: Kanban plus analytics panel. Generic sample names.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">v2 &middot; Exploration</p>
             <img src="assets/halopt/explore-board-v2.webp" alt="Second desk board exploration: Today as a serif headline with columns Today, Forms, Coverage and Referrals" width="1440" height="900" loading="lazy" decoding="async">
             <p class="case-image__caption">v2: editorial. &ldquo;6 visits, 3 need you.&rdquo;</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">v3 &middot; Exploration</p>
             <img src="assets/halopt/explore-board-v3.webp" alt="Third desk board exploration with larger type and more white space" width="1440" height="900" loading="lazy" decoding="async">
             <p class="case-image__caption">v3: more air, larger headline, same structure.</p>
@@ -387,29 +386,29 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
 
         <h3 class="hp-h3">Shipped desk, web and phone</h3>
         <div class="hp-grid hp-grid--2">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <img src="assets/halopt/desk-web-desk-claims-waiting.webp" alt="Desk Claims screen on the web, tab Waiting on us, listing visits whose notes are not signed" width="1600" height="761" loading="lazy" decoding="async">
             <p class="case-image__caption">Desk &middot; Claims, &ldquo;Waiting on us&rdquo;: visits blocked by an unsigned note. Sample data.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <img src="assets/halopt/desk-web-therapist-today.webp" alt="Therapist Today screen: the next visit card with a fever flag from the patient's check-in, and a timeline since the last visit" width="1600" height="761" loading="lazy" decoding="async">
             <p class="case-image__caption">Therapist &middot; Today: the next visit, with a flag from the patient&rsquo;s check-in before the visit starts. Sample patient.</p>
           </figure>
         </div>
         <div class="hp-grid hp-grid--4 hp-grid--phones">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/desk-mobile-02-desk-claims-waiting-on-us.webp" alt="Android Claims screen listing visits waiting on the clinic" width="540" height="1085" loading="lazy" decoding="async">
             <p class="case-image__caption">Claims on a phone: waiting, ready, aging.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/desk-mobile-03-desk-claims-ask-therapist-modal.webp" alt="A follow-up visit sheet saying the note is not signed, with an Ask the therapist action" width="540" height="1085" loading="lazy" decoding="async">
             <p class="case-image__caption">&ldquo;Ask the therapist&rdquo;: one tap, and it says if you already asked today.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/desk-mobile-04-desk-claims-aging-bands.webp" alt="Claims Aging tab grouping unsent visits by 0 to 30, 31 to 60, 61 to 90 and over 90 days" width="540" height="1085" loading="lazy" decoding="async">
             <p class="case-image__caption">Aging bands: 0&ndash;30, 31&ndash;60, 61&ndash;90, over 90 days.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/desk-mobile-05-biller-patient-record.webp" alt="Patient record for a sample patient showing diagnosis, plan status, last and next visit, and a calendar" width="540" height="1085" loading="lazy" decoding="async">
             <p class="case-image__caption">Patient record for the biller: plan status, last and next visit.</p>
           </figure>
@@ -418,17 +417,17 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <h3 class="hp-h3">Billing and claims: concepts</h3>
         <p class="hp-text">Billing was explored as a Kanban of claim stages with a performance panel, a benefits-verification screen, and a worklist for claims posted wrong. These are proposals: claim filing to payers is <strong>not live</strong> yet, and the product says so instead of selling it. What is built is the desk worklist, visit-to-charge readiness, and remittance (ERA) handling with rules such as holding an ERA that does not balance rather than posting it.</p>
         <div class="hp-grid hp-grid--3">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">Proposed</p>
             <img src="assets/halopt/explore-billing-kanban.webp" alt="Billing concept: claims Kanban by stage with a performance panel and projection" width="1440" height="900" loading="lazy" decoding="async">
             <p class="case-image__caption">Claims by stage with a performance panel. Sample data, prototype.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">Proposed</p>
             <img src="assets/halopt/explore-billing-benefits.webp" alt="Billing concept: benefits verification with the key-the-card form, a call step checklist and an eligibility result" width="1440" height="900" loading="lazy" decoding="async">
             <p class="case-image__caption">Benefits verification before an evaluation: card details, call steps, eligibility result.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">Proposed</p>
             <img src="assets/halopt/explore-billing-worklist.webp" alt="Billing concept: worklist of claims left clean, closed, denied and posted wrong" width="1440" height="900" loading="lazy" decoding="async">
             <p class="case-image__caption">Worklist tabs: left clean, closed, denied, posted wrong.</p>
@@ -438,12 +437,12 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <h3 class="hp-h3">Scheduling and booking</h3>
         <p class="hp-text">The scheduling assistant suggests times that match the patient&rsquo;s availability and the therapists&rsquo; open slots. It exists as a prototype in three versions and is marked <strong>needs feedback</strong>. Desk Book, a weekly view by therapist with series booking, is proposed and linked to the desk week that is built.</p>
         <div class="hp-grid hp-grid--2">
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">Prototype &middot; needs feedback</p>
             <img src="assets/halopt/explore-schedule-assistant.webp" alt="Scheduling assistant prototype: a patient's availability, three suggested mutual times and a week calendar with matches highlighted" width="1440" height="900" loading="lazy" decoding="async">
             <p class="case-image__caption">Scheduling assistant: mutual suggested times beside the calendar. Sample data.</p>
           </figure>
-          <figure class="case-image" role="button" tabindex="0">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
             <p class="hp-tag">Proposed</p>
             <img src="assets/halopt/explore-desk-book.webp" alt="Desk Book proposal: week view by therapist with evaluations and follow-ups, and a Book Plan of Care button" width="1200" height="853" loading="lazy" decoding="async">
             <p class="case-image__caption">Desk Book: week by therapist, with a conflict highlighted in clay.</p>
@@ -468,7 +467,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
           <li><b>SOAP notes.</b>The therapist dictates and the draft appears as Subjective, Objective, Assessment and Plan. Signing locks the note; later changes are dated addenda. The draft never adds clinical judgment the therapist did not state, and a failed first step still leaves a way to write by hand.</li>
           <li><b>Insurance.</b>Coverage lives on the patient: payer, member ID, how many visits the plan pays and when proof is due. The desk shows plan status next to the visit, and eligibility checks are gated until the vendor agreement is confirmed.</li>
           <li><b>Clinic payments.</b>Stripe Connect handles payments for clinics. Billing is shown only to the owner role and states plainly when something is not for sale yet.</li>
-          <li><b>Hardware.</b>An integration with Kinvent dynamometry brings strength (dynamometry) measures in, with rules that stop a re-sync from unlinking participants.</li>
+          <li><b>Hardware.</b>An integration with Kinvent dynamometers brings strength measures into the record, with rules that stop a re-sync from unlinking participants.</li>
         </ul>
 
         <h3 class="hp-h3">Mapping every flow</h3>
@@ -551,10 +550,10 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
       </div>
     </section>
 
-    <a href="case-solving-ai.html" class="next-project">
+    <a href="case-symplast.html" class="next-project">
       <div>
         <p class="next-project__label">Next case study</p>
-        <p class="next-project__title">Solving AI: First, Prove It &rarr;</p>
+        <p class="next-project__title">Symplast: One source of truth for a healthcare product &rarr;</p>
       </div>
     </a>
     </article>
