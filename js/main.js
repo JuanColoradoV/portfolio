@@ -161,7 +161,7 @@
       themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
       // Keep the browser chrome in the same world as the page
       const meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', isDark ? '#0E1413' : '#FAFAF8');
+      if (meta) meta.setAttribute('content', '#17140F');
     };
     syncThemeLabel();
     themeToggle.addEventListener('click', () => {
@@ -265,6 +265,27 @@
       // Fallback if transitionend doesn't fire
       pendingCloseTimer = setTimeout(onEnd, 500);
     }
+
+    // A figure with a visible caption can't be a button (ARIA in HTML) and its
+    // caption would leak into the name: move the control onto the image itself.
+    document.querySelectorAll('figure.case-image[role="button"]').forEach(f => {
+      if (!f.querySelector('figcaption, .case-image__caption')) return;
+      let t = f.querySelector('.case-image__container');
+      if (!t) {
+        const media = f.querySelector('picture') || f.querySelector('img') || f.querySelector('video');
+        if (!media) return;
+        t = document.createElement('span');
+        t.className = 'case-image__container';
+        t.style.display = 'block';
+        media.parentNode.insertBefore(t, media);
+        t.appendChild(media);
+      }
+      const lab = f.getAttribute('aria-label');
+      ['role', 'tabindex', 'aria-label'].forEach(a => f.removeAttribute(a));
+      t.setAttribute('role', 'button');
+      t.setAttribute('tabindex', '0');
+      if (lab) t.setAttribute('aria-label', lab);
+    });
 
     document.querySelectorAll('.case-image[role="button"], .case-image .case-image__container[role="button"]').forEach(el => {
       // Give every image control an accessible name from its caption (WCAG 4.1.2)

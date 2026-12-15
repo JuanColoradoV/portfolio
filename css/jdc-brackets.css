@@ -1,0 +1,17 @@
+/* [ ] — the system component. Wrap anything that matters:
+   <span class="jdc-br">Work</span>   <span class="jdc-br jdc-br--evidence">9 de 10</span>
+   Brackets are drawn with borders so they scale with the font and need no images. */
+.jdc-br{position:relative;display:inline-block;padding:0 calc(var(--jdc-bracket-arm) + .18em);line-height:1.1}
+.jdc-br::before,.jdc-br::after{content:"";position:absolute;top:-.08em;bottom:-.08em;width:var(--jdc-bracket-arm);
+  border:max(2px,var(--jdc-bracket-w)) solid var(--jdc-colorado)}
+.jdc-br::before{left:0;border-right:0}
+.jdc-br::after{right:0;border-left:0}
+/* motion: brackets open once */
+@media (prefers-reduced-motion:no-preference){
+  .jdc-br--animate::before,.jdc-br--animate::after{animation:jdc-open .5s var(--jdc-ease) both}
+  @keyframes jdc-open{from{transform:scaleY(.2);opacity:0}to{transform:none;opacity:1}}
+}
+/* cursor _ (hero only) */
+.jdc-cursor::after{content:"_";color:var(--jdc-colorado);margin-left:.05em}
+@media (prefers-reduced-motion:no-preference){.jdc-cursor::after{animation:jdc-blink 1s steps(1) 2}}
+@keyframes jdc-blink{50%{opacity:0}}

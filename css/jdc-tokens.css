@@ -1,0 +1,25 @@
+/* [jc_] Juan David Colorado — brand tokens v1.0 (2027)
+   Rule: red = code syntax (brackets, cursor, CTA) · ink = letters · amber = evidence only. */
+@font-face{font-family:'Geist';src:url('../assets/fonts/Geist-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Geist Mono';src:url('../assets/fonts/GeistMono-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  /* core */
+  --jdc-ink:#17140F;          /* oklch(0.19 0.011 81) */
+  --jdc-ink-raised:#221E18;
+  --jdc-paper:#F4EFE6;        /* oklch(0.95 0.013 82) */
+  --jdc-sand:#EBE4D8;
+  --jdc-colorado:#C23E22;     /* oklch(0.55 0.170 34) · 4.58:1 with paper (AA) · 3.5:1 on ink (graphics/large only) */
+  --jdc-colorado-hover:#A8341C;
+  --jdc-colorado-on-ink:#E0674A; /* Colorado text on ink: 5.4:1 */
+  --jdc-amber:#E9A23B;        /* evidence marker on ink · 8.5:1 */
+  --jdc-amber-on-paper:#8A5A12; /* evidence label on paper · AA */
+  --jdc-text-soft:#6B6358;    /* secondary on paper */
+  --jdc-on-ink-soft:#B8AFA2;  /* secondary on ink */
+  /* type */
+  --jdc-sans:'Geist',system-ui,sans-serif;
+  --jdc-mono:'Geist Mono',ui-monospace,monospace;
+  /* bracket geometry: weight ≈ 10.5% of height, arm ≈ 12% */
+  --jdc-bracket-w:.105em;
+  --jdc-bracket-arm:.22em;
+  --jdc-ease:cubic-bezier(.22,1,.36,1);
+}

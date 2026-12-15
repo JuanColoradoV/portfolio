@@ -21,21 +21,20 @@
   <meta name="twitter:description" content="Tokens, components and accessibility decisions of the Editorial Clinical design system I created for HaloPT.">
   <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/mocks/halopt-og.jpg">
 
-  <meta name="theme-color" content="#FAFAF8">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#17140F">
+  <link rel="icon" href="assets/brand/jdc-favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brand/favicon-180-apple-touch.png">
   <link rel="manifest" href="site.webmanifest">
-
-  <link rel="preload" href="assets/fonts/schibsted-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/brygada-1918-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
 
   <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
-  <link rel="stylesheet" href="css/styles.css?v=20261214a">
-  <link rel="stylesheet" href="css/case-v2.css?v=13">
-  <link rel="stylesheet" href="css/ds-halopt.css?v=3">
-  <script src="js/main.js?v=20260705c" defer></script>
+  <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
+  <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
+  <link rel="stylesheet" href="css/styles.css?v=20261214b">
+  <link rel="stylesheet" href="css/case-v2.css?v=15">
+  <link rel="stylesheet" href="css/ds-halopt.css?v=5">
+  <script src="js/main.js?v=20261214" defer></script>
 </head>
 <body class="loading case-v2 ds-page case--halopt">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -47,7 +46,7 @@
   <!-- Navigation -->
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
-      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/juan-colorado-mark.svg" alt="" width="64" height="64"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Senior Product Designer</small></span></a>
+      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/jdc-logo-negativo.svg" alt="" width="40" height="30"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Senior Product Designer</small></span></a>
       <button class="theme-toggle" type="button" aria-label="Switch color theme">
         <svg class="theme-toggle__moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
@@ -59,7 +58,7 @@
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=11" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=12" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -196,7 +195,8 @@
         <p class="ds-kicker">03 &middot; Typography</p>
         <h2 class="ds-h2" id="type-h">An editorial serif, a quiet sans.</h2>
         <p class="ds-text">Three families do all the work: Newsreader for display and headlines, Geist for interface and body, Geist Mono for eyebrows and numbers. The contract names a fallback chain for each.</p>
-        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader (SIL Open Font License) is self-hosted in this portfolio, so the display and headline specimens below are set in the real face. The page&rsquo;s own headings and text use the portfolio&rsquo;s Brygada 1918 and Schibsted Grotesk. Geist and Geist Mono are not self-hosted and its policy allows only same-origin fonts, so they are not loaded here: Geist is shown in Schibsted Grotesk and Geist Mono in its JetBrains Mono. Their letterforms differ slightly from the shipped app.</p>
+        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader (SIL Open Font License) is self-hosted in this portfolio, so the display and headline specimens below are set in the real face. The page&rsquo;s own headings and text use Geist and Geist Mono, which are HaloPT&rsquo;s real sans and mono, so those specimens are set in the shipped faces too.</p>
+        <h3 class="visually-hidden">Type families</h3>
         <div class="ds-families">
           <div class="ds-card ds-family">
             <p class="ds-mono-label">Serif &middot; display</p>
@@ -210,14 +210,14 @@
             <p class="ds-family__sample ds-sans" aria-hidden="true">Aa</p>
             <h4>Geist</h4>
             <p class="ds-family__stack">Stack: &lsquo;Geist&rsquo;, &lsquo;S&ouml;hne&rsquo;, ui-sans-serif, system-ui, sans-serif</p>
-            <p class="ds-family__fb">Shown here with: Schibsted Grotesk (stand-in)</p>
+            <p class="ds-family__fb">Shown here with: Geist (self-hosted)</p>
           </div>
           <div class="ds-card ds-family">
             <p class="ds-mono-label">Mono &middot; eyebrow, numbers</p>
             <p class="ds-family__sample ds-mono" aria-hidden="true">Aa</p>
             <h4>Geist Mono</h4>
             <p class="ds-family__stack">Stack: &lsquo;Geist Mono&rsquo;, &lsquo;JetBrains Mono&rsquo;, ui-monospace, monospace</p>
-            <p class="ds-family__fb">Shown here with: JetBrains Mono (loaded locally)</p>
+            <p class="ds-family__fb">Shown here with: Geist Mono (self-hosted)</p>
           </div>
         </div>
         <h3 class="ds-h3">Type scale</h3>
@@ -495,19 +495,19 @@
             <caption class="visually-hidden">Contrast ratios of Editorial Clinical color pairs</caption>
             <thead><tr><th scope="col">Pair</th><th scope="col">Ratio</th><th scope="col">Result</th><th scope="col">Values</th><th scope="col">Used for</th></tr></thead>
             <tbody>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#16100D" aria-hidden="true">Aa</span>ink on paper</th><td class="num">18.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#16100D on #FBFAF7</td><td>Primary text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#37312E" aria-hidden="true">Aa</span>ink-2 on paper</th><td class="num">12.26:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#37312E on #FBFAF7</td><td>Body text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#67625F" aria-hidden="true">Aa</span>ink-3 on paper</th><td class="num">5.77:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#67625F on #FBFAF7</td><td>Captions, helper text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#95918F" aria-hidden="true">Aa</span>ink-4 contract value on paper</th><td class="num">2.99:1</td><td><span class="ct__tag ct__tag--no">Fails 3:1</span></td><td>#95918F on #FBFAF7</td><td>Hint ink as authored in the contract</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#76706D" aria-hidden="true">Aa</span>ink-4 shipped value on paper</th><td class="num">4.67:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#76706D on #FBFAF7</td><td>Hint ink in the web and Flutter apps</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#16100D;color:#FBFAF7" aria-hidden="true">Aa</span>paper on ink</th><td class="num">18.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#FBFAF7 on #16100D</td><td>Primary button label</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#3D765C;color:#FBFAF7" aria-hidden="true">Aa</span>paper on sage</th><td class="num">5.10:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#FBFAF7 on #3D765C</td><td>Sage button label</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#074F35" aria-hidden="true">Aa</span>sage-deep on paper</th><td class="num">9.23:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#074F35 on #FBFAF7</td><td>Focus ring, links, signed</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#CEEDDC;color:#074F35" aria-hidden="true">Aa</span>sage-deep on sage-soft</th><td class="num">7.70:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#074F35 on #CEEDDC</td><td>Sage pill and banner text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FFE6D1;color:#97400D" aria-hidden="true">Aa</span>clay-deep on clay-soft</th><td class="num">5.73:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#97400D on #FFE6D1</td><td>Clay pill text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FFEFD5;color:#753E00" aria-hidden="true">Aa</span>warn-deep on warn-soft</th><td class="num">7.59:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#753E00 on #FFEFD5</td><td>Warning text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FFE2DC;color:#861210" aria-hidden="true">Aa</span>crit-deep on crit-soft</th><td class="num">8.14:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#861210 on #FFE2DC</td><td>Critical pill text</td></tr>
-<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#BF3F36" aria-hidden="true">Aa</span>crit on paper</th><td class="num">5.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#BF3F36 on #FBFAF7</td><td>Error title, error border</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#16100D" aria-hidden="true" data-aa></span>ink on paper</th><td class="num">18.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#16100D on #FBFAF7</td><td>Primary text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#37312E" aria-hidden="true" data-aa></span>ink-2 on paper</th><td class="num">12.26:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#37312E on #FBFAF7</td><td>Body text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#67625F" aria-hidden="true" data-aa></span>ink-3 on paper</th><td class="num">5.77:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#67625F on #FBFAF7</td><td>Captions, helper text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#95918F" aria-hidden="true" data-aa></span>ink-4 contract value on paper</th><td class="num">2.99:1</td><td><span class="ct__tag ct__tag--no">Fails 3:1</span></td><td>#95918F on #FBFAF7</td><td>Hint ink as authored in the contract</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#76706D" aria-hidden="true" data-aa></span>ink-4 shipped value on paper</th><td class="num">4.67:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#76706D on #FBFAF7</td><td>Hint ink in the web and Flutter apps</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#16100D;color:#FBFAF7" aria-hidden="true" data-aa></span>paper on ink</th><td class="num">18.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#FBFAF7 on #16100D</td><td>Primary button label</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#3D765C;color:#FBFAF7" aria-hidden="true" data-aa></span>paper on sage</th><td class="num">5.10:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#FBFAF7 on #3D765C</td><td>Sage button label</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#074F35" aria-hidden="true" data-aa></span>sage-deep on paper</th><td class="num">9.23:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#074F35 on #FBFAF7</td><td>Focus ring, links, signed</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#CEEDDC;color:#074F35" aria-hidden="true" data-aa></span>sage-deep on sage-soft</th><td class="num">7.70:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#074F35 on #CEEDDC</td><td>Sage pill and banner text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FFE6D1;color:#97400D" aria-hidden="true" data-aa></span>clay-deep on clay-soft</th><td class="num">5.73:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#97400D on #FFE6D1</td><td>Clay pill text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FFEFD5;color:#753E00" aria-hidden="true" data-aa></span>warn-deep on warn-soft</th><td class="num">7.59:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#753E00 on #FFEFD5</td><td>Warning text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FFE2DC;color:#861210" aria-hidden="true" data-aa></span>crit-deep on crit-soft</th><td class="num">8.14:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#861210 on #FFE2DC</td><td>Critical pill text</td></tr>
+<tr><th scope="row"><span class="ct__chip" style="background:#FBFAF7;color:#BF3F36" aria-hidden="true" data-aa></span>crit on paper</th><td class="num">5.06:1</td><td><span class="ct__tag ct__tag--ok">AA text</span></td><td>#BF3F36 on #FBFAF7</td><td>Error title, error border</td></tr>
 
             </tbody>
           </table>

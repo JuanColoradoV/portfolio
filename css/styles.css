@@ -1,48 +1,4 @@
-/* ============================================
-   SELF-HOSTED VARIABLE FONTS (latin subsets)
-   Brygada 1918 (display serif) and Schibsted Grotesk (text/UI), both OFL.
-   ============================================ */
-@font-face {
-  font-family: 'Brygada 1918';
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url('../assets/fonts/brygada-1918-var.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Brygada 1918';
-  font-style: italic;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url('../assets/fonts/brygada-1918-italic-var.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Schibsted Grotesk';
-  font-style: normal;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('../assets/fonts/schibsted-grotesk-var.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Schibsted Grotesk';
-  font-style: italic;
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('../assets/fonts/schibsted-grotesk-italic-var.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'JetBrains Mono';
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url('../assets/fonts/jetbrains-mono-var.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
+/* Fonts: Geist and Geist Mono ([jc_] brand), declared in jdc-tokens.css. */
 /* ============================================
    JUAN DAVID COLORADO — PORTFOLIO
    Design System & Styles
@@ -57,30 +13,30 @@
 
 :root {
   /* Colors — CV-aligned neutral palette */
-  --color-bg: #FAFAF8;
-  --color-bg-alt: #F2F1EF;
-  --color-surface: #FFFFFF;
-  --color-bg-dark: #111111;
-  --color-text: #1A1A1A;
-  --color-text-secondary: #6B6B6B;
-  --color-text-light: #595959;
-  --color-text-on-dark: #A3A3A3;
-  --color-text-inverse: #FAFAF8;
-  --color-accent: #0F766E;
-  --color-accent-hover: #0B5A54;
-  --color-border: #E5E5E3;
-  --color-border-light: #F0F0EE;
+  --color-bg: var(--jdc-paper);
+  --color-bg-alt: var(--jdc-sand);
+  --color-surface: #FFFDF8;
+  --color-bg-dark: var(--jdc-ink);
+  --color-text: var(--jdc-ink);
+  --color-text-secondary: var(--jdc-text-soft);
+  --color-text-light: var(--jdc-text-soft);
+  --color-text-on-dark: var(--jdc-on-ink-soft);
+  --color-text-inverse: var(--jdc-paper);
+  --color-accent: var(--jdc-colorado);
+  --color-accent-hover: var(--jdc-colorado-hover);
+  --color-border: #E0D8CB;
+  --color-border-light: #EBE4D8;
   --color-nda: #57534E;
   --color-nda-bg: #F5F4F1;
   --color-nda-text: #57534E;
   --color-nda-border: #E2DFD9;
-  --color-nav-bg: rgba(250, 250, 248, 0.92);
-  --color-bg-dark-hover: #333333;
+  --color-nav-bg: rgba(244, 239, 230, 0.92);
+  --color-bg-dark-hover: var(--jdc-ink-raised);
 
   /* Typography */
-  --font-primary: 'Schibsted Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-display: 'Brygada 1918', Georgia, 'Times New Roman', serif;
-  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+  --font-primary: var(--jdc-sans);
+  --font-display: var(--jdc-sans);
+  --font-mono: var(--jdc-mono);
 
   /* Spacing */
   --space-xs: 4px;
@@ -132,7 +88,7 @@ body.loaded {
   color: white;
 }
 
-/* Display typeface — headings carry the owned voice; body/labels stay Schibsted Grotesk */
+/* Display typeface — headings carry the owned voice; display = Geist 600 */
 .hero__title,
 .section__title,
 .case-hero__title,
@@ -342,8 +298,8 @@ a:focus-visible {
   z-index: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 50% 45%, rgba(45, 212, 191, 0.07) 0%, transparent 58%),
-    radial-gradient(circle at 82% 18%, rgba(15, 118, 110, 0.05) 0%, transparent 50%);
+    radial-gradient(circle at 50% 45%, rgba(224, 103, 74, 0.07) 0%, transparent 58%),
+    radial-gradient(circle at 82% 18%, rgba(194, 62, 34, 0.05) 0%, transparent 50%);
   animation: heroAuraDrift 22s ease-in-out infinite alternate;
 }
 
@@ -488,7 +444,7 @@ a:focus-visible {
 /* Scoped under .hero--loaded so it beats the entrance rule's transform: translateY(0). */
 .hero--loaded .hero__cta:hover { transform: translateY(-3px); }
 .hero--loaded .hero__cta:not(.hero__cta--secondary):hover {
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15), 0 4px 12px rgba(15, 118, 110, 0.22);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15), 0 4px 12px rgba(194, 62, 34, 0.22);
 }
 
 .hero__cta svg {
@@ -686,7 +642,7 @@ a:focus-visible {
   border-color: var(--color-accent);
   color: var(--color-text);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(15, 118, 110, 0.12);
+  box-shadow: 0 6px 20px rgba(194, 62, 34, 0.12);
 }
 
 .work-cta__link svg {
@@ -1512,15 +1468,15 @@ a:focus-visible {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #2DD4BF;
-  box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.55);
+  background: #E0674A;
+  box-shadow: 0 0 0 0 rgba(224, 103, 74, 0.55);
   animation: livedotPulse 2.2s ease-out infinite;
 }
 
 @keyframes livedotPulse {
-  0%   { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.55); }
-  70%  { box-shadow: 0 0 0 7px rgba(45, 212, 191, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+  0%   { box-shadow: 0 0 0 0 rgba(224, 103, 74, 0.55); }
+  70%  { box-shadow: 0 0 0 7px rgba(224, 103, 74, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(224, 103, 74, 0); }
 }
 
 .template-card--live .template-card__type {
@@ -1681,7 +1637,7 @@ a:focus-visible {
 }
 
 .about__highlight em {
-  color: #2DD4BF; /* bright teal: AA on the dark panel, brand-accent stays for light surfaces */
+  color: #E0674A; /* bright teal: AA on the dark panel, brand-accent stays for light surfaces */
   font-style: normal;
   font-weight: 500;
 }
@@ -1838,7 +1794,7 @@ a:focus-visible {
 
 .timeline__item--current::before {
   background: var(--color-accent);
-  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.2);
+  box-shadow: 0 0 0 4px rgba(194, 62, 34, 0.2);
 }
 
 .timeline__date {
@@ -1955,7 +1911,7 @@ a:focus-visible {
   left: -100%;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(15, 118, 110, 0.04), transparent);
+  background: linear-gradient(90deg, transparent, rgba(194, 62, 34, 0.04), transparent);
   transition: left 0.5s ease;
 }
 
@@ -1967,7 +1923,7 @@ a:focus-visible {
   border-color: var(--color-accent);
   color: var(--color-text);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(15, 118, 110, 0.12);
+  box-shadow: 0 6px 20px rgba(194, 62, 34, 0.12);
 }
 
 .contact__link svg {
@@ -2555,7 +2511,7 @@ button:focus-visible,
   height: 45%;
   background: linear-gradient(180deg,
     transparent 0%,
-    rgba(15, 118, 110, 0.30) 50%,
+    rgba(194, 62, 34, 0.30) 50%,
     transparent 100%);
   transform: translateY(-130%);
   opacity: 0;
@@ -2603,8 +2559,8 @@ button:focus-visible,
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #0A5D55; /* darker than the accent: 11px text needs 4.5:1 on the tinted pill */
-  background: rgba(15, 118, 110, 0.10);
-  border: 1px solid rgba(15, 118, 110, 0.28);
+  background: rgba(194, 62, 34, 0.10);
+  border: 1px solid rgba(194, 62, 34, 0.28);
   padding: 6px 12px;
   border-radius: 999px;
   margin-bottom: var(--space-lg);
@@ -2749,7 +2705,7 @@ button:focus-visible,
   text-transform: uppercase;
   color: var(--color-accent);
   background: var(--color-bg);
-  border: 1px solid rgba(15, 118, 110, 0.32);
+  border: 1px solid rgba(194, 62, 34, 0.32);
   padding: 5px 11px;
   border-radius: 999px;
 }
@@ -2806,30 +2762,30 @@ button:focus-visible,
    DARK MODE — system preference + manual toggle (data-theme on <html>)
    ============================================ */
 [data-theme="dark"] {
-  --color-bg: #0E1413;
-  --color-bg-alt: #161E1C;
-  --color-surface: #141B1A;
-  --color-bg-dark: #1A2422;
+  --color-bg: var(--jdc-ink);
+  --color-bg-alt: var(--jdc-ink-raised);
+  --color-surface: var(--jdc-ink-raised);
+  --color-bg-dark: var(--jdc-ink-raised);
   --color-bg-dark-hover: #243230;
-  --color-text: #ECEFEE;
-  --color-text-secondary: #9FAAA8;
-  --color-text-light: #889390;
-  --color-text-on-dark: #B8C2C0;
-  --color-text-inverse: #ECEFEE;
-  --color-accent: #2DD4BF;
-  --color-accent-hover: #5EEAD4;
-  --color-border: #2A3432;
-  --color-border-light: #202927;
-  --color-metric: #ECEFEE;
+  --color-text: var(--jdc-paper);
+  --color-text-secondary: var(--jdc-on-ink-soft);
+  --color-text-light: var(--jdc-on-ink-soft);
+  --color-text-on-dark: var(--jdc-on-ink-soft);
+  --color-text-inverse: var(--jdc-paper);
+  --color-accent: var(--jdc-colorado-on-ink);
+  --color-accent-hover: #F08A70;
+  --color-border: #3A332A;
+  --color-border-light: #2C261E;
+  --color-metric: var(--jdc-paper);
   --color-nda-bg: rgba(255, 255, 255, 0.06);
   --color-nda-text: #A8A29E;
   --color-nda-border: rgba(255, 255, 255, 0.13);
-  --color-nav-bg: rgba(14, 20, 19, 0.82);
+  --color-nav-bg: rgba(23, 20, 15, 0.82);
 }
 
 /* Primary CTA stays a clear light button on dark */
-[data-theme="dark"] .hero__cta { background: var(--color-text); color: #0E1413; }
-[data-theme="dark"] .hero__cta:hover { background: #ffffff; color: #0E1413; }
+[data-theme="dark"] .hero__cta { background: var(--color-text); color: #17140F; }
+[data-theme="dark"] .hero__cta:hover { background: #ffffff; color: #17140F; }
 /* Contact section: subtle elevated dark instead of the light-mode gradient */
 [data-theme="dark"] .section--dark.section--contact {
   background: linear-gradient(180deg, var(--color-bg-alt) 0%, var(--color-bg) 100%);
@@ -2839,7 +2795,7 @@ button:focus-visible,
 [data-theme="dark"] .case-card__image { background: #0A0F0E; }
 [data-theme="dark"] .case-image__screenshot,
 [data-theme="dark"] .case-card__image img { filter: brightness(0.94); }
-[data-theme="dark"] ::selection { color: #0E1413; }
+[data-theme="dark"] ::selection { color: #17140F; }
 
 /* Client logos in dark mode: keep EXACT brand colors (Nvidia green, Bucket orange,
    Solving's palette) on a subtle light "brand plate". An invert/hue-rotate filter
@@ -3060,7 +3016,7 @@ button:focus-visible,
   margin-top: 5px;
   border-radius: 50%;
   background: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.35);
+  box-shadow: 0 0 0 3px rgba(194, 62, 34, 0.35);
 }
 
 .spec-pin__label {
@@ -3069,8 +3025,8 @@ button:focus-visible,
   line-height: 1.5;
   letter-spacing: 0.01em;
   color: #FAFAF8;
-  background: rgba(14, 20, 19, 0.92);
-  border: 1px solid rgba(15, 118, 110, 0.55);
+  background: rgba(23, 20, 15, 0.92);
+  border: 1px solid rgba(194, 62, 34, 0.55);
   border-radius: 8px;
   padding: 8px 10px;
   text-align: left;
@@ -3078,12 +3034,12 @@ button:focus-visible,
 
 [data-theme="dark"] .spec-pin__label {
   background: rgba(10, 15, 14, 0.94);
-  border-color: rgba(45, 212, 191, 0.45);
+  border-color: rgba(224, 103, 74, 0.45);
 }
 
 [data-theme="dark"] .spec-pin__dot {
   background: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.3);
+  box-shadow: 0 0 0 3px rgba(224, 103, 74, 0.3);
 }
 
 /* Small screens: the overlay would collide — render pins as a list under the image */
@@ -3171,8 +3127,8 @@ button:focus-visible,
 
 /* One-time attention pulse when the toggle first scrolls into view */
 @keyframes spec-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(15, 118, 110, 0.45); }
-  100% { box-shadow: 0 0 0 14px rgba(15, 118, 110, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(194, 62, 34, 0.45); }
+  100% { box-shadow: 0 0 0 14px rgba(194, 62, 34, 0); }
 }
 
 .spec-toggle--pulse { animation: spec-pulse 1.1s ease-out 2; }
@@ -3318,7 +3274,7 @@ button:focus-visible,
 
 
 /* ============================================
-   TYPE VOICE — the display register: Brygada 1918, close-set.
+   TYPE VOICE — the display register: Geist 600, tight tracking.
    Case pages override weights and tracking in case-v2.css.
    ============================================ */
 .hero__title,
@@ -3392,8 +3348,8 @@ body.site-spec::before {
   background:
     repeating-linear-gradient(
       to right,
-      rgba(15, 118, 110, 0.05) 0,
-      rgba(15, 118, 110, 0.05) calc((100% - 11 * 24px) / 12),
+      rgba(194, 62, 34, 0.05) 0,
+      rgba(194, 62, 34, 0.05) calc((100% - 11 * 24px) / 12),
       transparent calc((100% - 11 * 24px) / 12),
       transparent calc((100% - 11 * 24px) / 12 + 24px)
     );
@@ -3413,8 +3369,8 @@ body.site-spec::after {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #FAFAF8;
-  background: rgba(14, 20, 19, 0.92);
-  border: 1px solid rgba(15, 118, 110, 0.55);
+  background: rgba(23, 20, 15, 0.92);
+  border: 1px solid rgba(194, 62, 34, 0.55);
   border-radius: 100px;
   padding: 8px 14px;
 }
@@ -3422,7 +3378,7 @@ body.site-spec::after {
 /* Annotated elements */
 body.site-spec [data-spec] {
   position: relative;
-  outline: 1px dashed rgba(15, 118, 110, 0.45);
+  outline: 1px dashed rgba(194, 62, 34, 0.45);
   outline-offset: 6px;
 }
 
@@ -3438,8 +3394,8 @@ body.site-spec [data-spec] {
   letter-spacing: 0.01em;
   text-transform: none;
   color: #FAFAF8;
-  background: rgba(14, 20, 19, 0.92);
-  border: 1px solid rgba(15, 118, 110, 0.55);
+  background: rgba(23, 20, 15, 0.92);
+  border: 1px solid rgba(194, 62, 34, 0.55);
   border-radius: 8px;
   padding: 6px 10px;
   pointer-events: none;
@@ -3448,7 +3404,7 @@ body.site-spec [data-spec] {
 [data-theme="dark"] .spec-chip,
 [data-theme="dark"] body.site-spec::after {
   background: rgba(10, 15, 14, 0.94);
-  border-color: rgba(45, 212, 191, 0.45);
+  border-color: rgba(224, 103, 74, 0.45);
 }
 
 /* Spec mode is a desktop instrument */
