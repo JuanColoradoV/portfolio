@@ -119,6 +119,21 @@
         <p class="case-section__text">Adoption was measured on the engineering side. Once the components existed in the system, engineers stopped rebuilding them screen by screen; in our CTO&rsquo;s assessment, implementation went from weeks to days. This is an attributed signal, not a tracked metric.</p>
       </div>
     </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">The scale of it.</h2>
+        <p class="case-section__text">Before the detail, the size of the thing. The Figma Components library holds 35 components in three atomic levels (14 atoms, 16 molecules and 5 organisms) plus three product patterns, which adds up to 1,472 variants. Button alone has 120 and Input has 336. Tokens sit in a separate Figma library, and the icon set alone is 1,172 icons.</p>
+        <p class="case-section__text">Every number below is one I can point at in the Figma files or in the repository, as of the dates given elsewhere on this page.</p>
+      </div>
+    </div>
+    <div class="metrics-row fade-in">
+      <div class="metric-card"><div class="metric-card__value">35</div><div class="metric-card__label">components in the Figma library, plus 3 patterns</div></div>
+      <div class="metric-card"><div class="metric-card__value">25</div><div class="metric-card__label">of them built in React, as of Sep 25, 2026</div></div>
+      <div class="metric-card"><div class="metric-card__value">1,172</div><div class="metric-card__label">icons in the Figma icon library</div></div>
+      <div class="metric-card"><div class="metric-card__value">2</div><div class="metric-card__label">brand modes in the tokens: New 2026 and Old (Legacy)</div></div>
+      <div class="metric-card"><div class="metric-card__value">120</div><div class="metric-card__label">variants in Button</div></div>
+      <div class="metric-card"><div class="metric-card__value">336</div><div class="metric-card__label">variants in Input</div></div>
+    </div>
     <div class="case-section section--alt">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Tokens first, and one pipeline from Figma to code.</h2>
@@ -132,6 +147,51 @@
           <img src="assets/symplast/token-pipeline.svg" alt="Diagram of the design system pipeline: Figma variables are exported to six committed token files, built into theme CSS, typed tokens and a native theme, and consumed by tokens, core and ui-web packages, with Code Connect publishing back into Figma" class="case-image__diagram" width="1200" height="520" loading="lazy" decoding="async">
         </div>
         <p class="case-image__caption">Pipeline from Figma variables to published packages. Code Connect runs the other direction, from code into Figma Dev Mode.</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Primitives, semantic tokens, modes.</h2>
+        <p class="case-section__text">The pipeline above starts from three layers in Figma. Primitives are raw values: 11 palettes of 10 shades each, which is 110 color tokens, along with spacing, radius, border, icon, avatar, z-index, duration and opacity scales. Semantic tokens give those values a job. There are 90 color tokens, such as a canvas background, a control that is switched off, or a primary action, and each one resolves to a different primitive depending on the mode.</p>
+        <p class="case-section__text">Modes are the third layer. The same semantic token reads one value in New 2026 and another in Old (Legacy), and the table keeps a notes column for the cases where the two modes do not line up, for example the legacy palette having no teal, so that token collapses to the legacy orange. Components bind only to semantic tokens, so switching a mode re-themes everything bound to them.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-ramps.webp" type="image/webp"><img src="assets/symplast/ds-ramps.webp" alt="Figma Colors page showing the primitive layer: reserved white, black and transparent tokens and four of the ten-shade ramps, coral, teal, sage, charcoal and mauve, each with its hex values" class="case-image__screenshot" width="1800" height="1646" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Primitives: 11 palettes of 10 shades. Coral, teal, sage, charcoal and mauve are shown; gray and the four status ramps sit below.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-semantic.webp" type="image/webp"><img src="assets/symplast/ds-semantic.webp" alt="Figma semantic tokens page: a header explaining 90 color tokens across two brand modes, then the Background group with each token resolving to a primitive in New 2026 and to a hex value in Old (Legacy), plus notes with contrast ratios" class="case-image__screenshot" width="1800" height="1216" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Semantic tokens: one name, two values. The Background group is shown, with the contrast notes that travel with the tokens.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-spacing.webp" type="image/webp"><img src="assets/symplast/ds-spacing.webp" alt="Figma Spacing and Layout page: a 17-step spacing scale drawn as bars from 0 to 160 pixels, then icon sizes and avatar sizes" class="case-image__screenshot" width="1400" height="1289" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Spacing: a 4pt baseline with 17 steps, plus icon and avatar sizes.</p>
+      </div>
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-radius.webp" type="image/webp"><img src="assets/symplast/ds-radius.webp" alt="Figma Radius and Borders page: ten corner radius samples from none to full, eight border widths and written usage guidance" class="case-image__screenshot" width="1400" height="1085" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Radius and border widths, with usage guidance for buttons, cards and pills.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-type.webp" type="image/webp"><img src="assets/symplast/ds-type.webp" alt="Figma Typography page: a table of display and heading styles with font, size, weight, line height, letter spacing, rem value and usage notes" class="case-image__screenshot" width="1700" height="1458" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Typography: named styles with size, line height and usage, from display down to heading 6.</p>
       </div>
     </div>
     <div class="case-section">
@@ -169,6 +229,112 @@
           <picture><source srcset="assets/symplast/login-assembly.webp" type="image/webp"><img src="assets/symplast/login-assembly.webp" alt="A sign-in screen assembled from system components: a coral brand panel on the left, a form with email and password fields, and a help alert" class="case-image__screenshot" width="1400" height="952" loading="lazy" decoding="async"></picture>
         </div>
         <p class="case-image__caption">Sign-in assembled entirely from system components, with placeholder fields.</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">A catalogue you can browse.</h2>
+        <p class="case-section__text">With dozens of components, finding the right one became its own job. So I built a Component Browser page into the Figma library: every component grouped by atomic level, with its variant count, the axes those variants multiply across, and a live preview. The page footer states the totals, so the scale is visible without counting.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-browser-atoms.webp" type="image/webp"><img src="assets/symplast/ds-browser-atoms.webp" alt="Figma Component Browser page showing the first atoms as cards: Button with 120 variants, Link with 30, Checkbox with 72, Radio, Toggle, Slider, Tag, Badge with 441 variants and Avatar, each with a description and a preview" class="case-image__screenshot" width="1800" height="1288" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">The browser, atoms level: 14 components and 993 variants.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-browser-molecules.webp" type="image/webp"><img src="assets/symplast/ds-browser-molecules.webp" alt="Figma Component Browser page showing molecule cards: Input with 336 variants, Search, Textarea, Select, SegmentedControl and Tabs" class="case-image__screenshot" width="1800" height="750" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Molecules: 16 components and 448 variants, with Input the largest at 336.</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">One component, both modes.</h2>
+        <p class="case-section__text">Button shows what a variant count means in practice. It multiplies three kinds (primary, secondary, tertiary) by four sizes, five states and two brand colors, with optional icons on either side. The documentation shows every state in both modes on a single board, so a designer can see that hover, pressed, focused and disabled all exist before reaching for a custom one.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-buttons.webp" type="image/webp"><img src="assets/symplast/ds-buttons.webp" alt="Button usage boards for the New 2026 mode in coral and teal and for the Old (Legacy) mode in orange, each showing primary, secondary and tertiary buttons across default, hover, pressed, focused and disabled states, then four sizes and icon options" class="case-image__screenshot" width="2400" height="757" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Button in New 2026 (left) and Old (Legacy) (right): three kinds across five states, four sizes and icon slots.</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Choosing a focus ring by contrast.</h2>
+        <p class="case-section__text">The Button work included one decision I wanted on the record. The old focus rings had never cleared the 3:1 minimum for non-text contrast against white: the coral ring measured 2.88:1, the teal 2.28:1 and the gray 2.54:1. In the legacy mode all three had resolved to the same orange as the primary fill, which left the ring invisible on the button it was marking.</p>
+        <p class="case-section__text">I modeled the options and measured each one against four things: a white page, a mid-gray surface, a dark surface and the button&rsquo;s own fill. The cheap option kept a single ring and changed three token values without touching the component. Coral 500 passed on white at 3.83:1 and on dark at 3.93:1, but fell to 1.67:1 on mid-gray, and the ring blended into the fill at 1.36:1. The two-tone option, a white inner ring plus a Coral 700 outer ring, measured 7.94:1 on white, 3.46:1 on mid-gray, 15.04:1 on dark and 5.22:1 against the fill. The white half separates the ring from the button, and the brand half carries it on light surfaces.</p>
+        <p class="case-section__text">I chose the two-tone ring on Aug 31, 2026 and applied it that day: four focus tokens were published and the 16 focused Button variants were rebuilt with both rings bound to tokens. The legacy mode got the same structure. The board below is the rebuilt component itself, not a mockup, on the four surfaces that decided the question.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-focus.webp" type="image/webp"><img src="assets/symplast/ds-focus.webp" alt="Grid of rebuilt buttons in a two-tone focus ring on white, light gray, mid-gray and dark backgrounds, for primary and secondary coral and teal in New 2026 and for the orange palette in Old (Legacy)" class="case-image__screenshot" width="1400" height="1461" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">The shipped focus ring on four surfaces, in New 2026 (top) and Old (Legacy) (bottom).</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Documentation as a product.</h2>
+        <p class="case-section__text">A library nobody can learn in a sitting does not get used, so the Figma library opens with a page called &ldquo;Get started in five minutes.&rdquo; It has four steps: subscribe to the library, bind everything to tokens, follow the naming conventions, and meet the accessibility baseline. Names are PascalCase for components and property=value for variants, so what a designer sees in Figma matches what an engineer imports. The baseline fits on four cards: 4.5:1 contrast for body text and calls to action on light surfaces, 44pt touch targets on mobile, a 2+2px focus ring, and color never used alone to carry meaning.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-start-a.webp" type="image/webp"><img src="assets/symplast/ds-start-a.webp" alt="Figma Getting Started page: a five-minute headline, three setup steps for subscribing to the library, and a token step showing coral and teal swatches with spacing, radius and effect scales" class="case-image__screenshot" width="1500" height="1806" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Getting Started, steps 1 and 2: subscribing to the library and binding to tokens.</p>
+      </div>
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-start-b.webp" type="image/webp"><img src="assets/symplast/ds-start-b.webp" alt="Figma Getting Started page: naming conventions shown as a code block, and four accessibility baseline cards for 4.5 to 1 contrast, 44 point touch targets, a 2 plus 2 pixel focus ring and color plus icon" class="case-image__screenshot" width="1500" height="1121" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Getting Started, steps 3 and 4: naming conventions and the accessibility baseline.</p>
+      </div>
+    </div>
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Decisions written down once.</h2>
+        <p class="case-section__text">The Designer Guidelines page holds decision matrices for the choices that kept coming up: Button or Link, Tag or Badge, Modal, Popover, Toast or Alert, and ListItem or MenuItem. Each row gives the situation, what to use, what not to use, and why. The page says what they are for: so the team doesn&rsquo;t re-litigate decisions. It also lists do&rsquo;s and don&rsquo;ts and an accessibility checklist to run before handoff.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-matrix.webp" type="image/webp"><img src="assets/symplast/ds-matrix.webp" alt="Figma Designer Guidelines page: four decision matrices with columns for context, use, not and why, covering Button versus Link, Tag versus Badge, Modal Popover Toast and Alert, and ListItem versus MenuItem" class="case-image__screenshot" width="2000" height="1632" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">Decision matrices from the Designer Guidelines page.</p>
+      </div>
+    </div>
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Patterns built from the system.</h2>
+        <p class="case-section__text">The top of the catalogue is three product patterns assembled only from library parts: a setup checklist, a settings category card and a settings link. The checklist is an onboarding card with expanded, collapsed, complete and loading states, and its progress counts are derived from data. The settings pair turns a long list of administration options into a grid of categories that stay open on desktop and collapse on mobile. Both came out of the Practice Settings onboarding work, a story I can walk through in an interview under NDA.</p>
+      </div>
+    </div>
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-checklist.webp" type="image/webp"><img src="assets/symplast/ds-checklist.webp" alt="The setup checklist pattern in its expanded state: a Set up my practice card showing six of 14 steps done, a 43 percent progress bar and steps grouped under four headings" class="case-image__screenshot" width="1800" height="617" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">SetupChecklist, expanded: progress and steps grouped by area.</p>
+      </div>
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <picture><source srcset="assets/symplast/ds-settings.webp" type="image/webp"><img src="assets/symplast/ds-settings.webp" alt="Four settings category cards in a two by two grid, each with a number, a title, a one-line description and collapsed groups with chevrons" class="case-image__screenshot" width="1500" height="1015" loading="lazy" decoding="async"></picture>
+        </div>
+        <p class="case-image__caption">SettingsCategoryCard on the desktop landing, four of six categories.</p>
       </div>
     </div>
     <div class="case-section">
