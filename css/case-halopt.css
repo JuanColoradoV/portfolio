@@ -92,3 +92,14 @@
 .case-v2 .hp-cta:hover{background:#2a352f;transform:translateY(-1px)}
 .case-v2 .hp-cta-note{max-width:52ch;color:#4f5752;font-size:.9rem;line-height:1.55}
 @media(prefers-reduced-motion:reduce){.case-v2 .hp-cta{transition:none}.case-v2 .hp-cta:hover{transform:none}}
+
+/* Editorial Clinical skin (2026-12-14): serif headings, Inter labels, TOC on paper */
+.case-v2 .hp-toc{padding:0 max(16px,calc((100vw - var(--case-max))/2)) 3rem;background:transparent}
+.case-v2 .hp-toc__label{color:var(--case-muted);font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-toc a{border-color:var(--case-line);background:var(--case-white);color:var(--case-ink);font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-toc a:hover{border-color:var(--case-blue);background:var(--case-blue);color:var(--case-on-accent)}
+.case-v2 .hp-kicker,.case-v2 .hp-grid .case-image .hp-tag{font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-h2,.case-v2 .hp-h3{font-family:'Newsreader',Georgia,serif;font-weight:400;letter-spacing:-.015em;color:var(--case-ink)}
+.case-v2 .hp-h2{max-width:22ch;font-size:clamp(2.5rem,4.4vw,4.25rem);line-height:1.04}
+.case-v2 .hp-h3{font-size:clamp(1.6rem,2.4vw,2.2rem);line-height:1.12}
+.case-v2 .hp-spec dt{font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}

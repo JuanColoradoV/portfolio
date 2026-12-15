@@ -39,11 +39,11 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css?v=20260730c">
-  <link rel="stylesheet" href="css/case-v2.css?v=10">
-  <link rel="stylesheet" href="css/case-halopt.css?v=3">
+  <link rel="stylesheet" href="css/case-v2.css?v=12">
+  <link rel="stylesheet" href="css/case-halopt.css?v=4">
   <script src="js/main.js?v=20260705c" defer></script>
 </head>
-<body class="loading case-v2">
+<body class="loading case-v2 case--halopt">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
   <!-- Unhide immediately: first paint must not wait for main.js -->
   <script>document.body.classList.remove('loading');document.body.classList.add('loaded');</script>
@@ -131,7 +131,8 @@
         <a href="#trust">Trust</a>
         <a href="#ai">Building with AI</a>
         <a href="#figma">Clinic onboarding</a>
-        <a href="#reflection">Reflection</a>
+        <a href="#public-site">Public site</a>
+          <a href="#reflection">Reflection</a>
       </div>
     </nav>
 
@@ -539,10 +540,36 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
       </div>
     </section>
 
+    <!-- Public site -->
+    <section class="hp-section section--alt hp-section--wide" id="public-site">
+      <div class="hp-section__inner">
+        <p class="hp-kicker">09 &middot; Public site</p>
+        <h2 class="hp-h2">The public site, in the same system.</h2>
+        <p class="hp-text">I also designed HaloPT&rsquo;s public marketing site. It uses the Editorial Clinical system: the same serif headlines, sage and clay palette and calm layout as the product, so a clinic owner meets one consistent brand from the first page to the first login.</p>
+        <p class="hp-text">The site is live at halopt.com. The pages below are from the live site, with sample data from the HaloPT demo.</p>
+        <figure class="case-image" role="button" tabindex="0" style="margin:1.5rem 0 2rem"><img src="assets/mocks/halopt-site-hero.webp" alt="The HaloPT public site hero on a laptop and on a phone: a serif headline on a deep green field with a Book a 20-minute demo button" width="2400" height="1350" loading="lazy" decoding="async"><figcaption class="case-image__caption">The halopt.com hero on desktop and mobile.</figcaption></figure>
+        <div class="hp-grid hp-grid--2">
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
+            <img src="assets/halopt/site-section-1.webp" alt="Section of the HaloPT site, Maya&rsquo;s week after knee surgery, with the daily events of a fictional patient arranged around her photo" width="1600" height="864" loading="lazy" decoding="async">
+            <p class="case-image__caption">A week in the life of a demo patient.</p>
+          </figure>
+          <figure class="case-image case-image--frame" role="button" tabindex="0">
+            <img src="assets/halopt/site-section-2.webp" alt="Section of the HaloPT site, What changes after the patient leaves, with note signing, exercise report and surgeon update cards" width="1600" height="1142" loading="lazy" decoding="async">
+            <p class="case-image__caption">What changes after the patient leaves.</p>
+          </figure>
+        </div>
+        <figure class="case-image case-image--frame" role="button" tabindex="0" style="margin-top:1.5rem">
+          <img src="assets/halopt/site-section-3.webp" alt="Section of the HaloPT site showing two patient app screens, the daily program and the check-in, beside a list of what the app does" width="1600" height="911" loading="lazy" decoding="async">
+          <p class="case-image__caption">The patient app, as shown on the site.</p>
+        </figure>
+        <p class="hp-text"><a href="https://halopt.com/" target="_blank" rel="noopener noreferrer">Visit halopt.com &#8599;</a></p>
+      </div>
+    </section>
+
     <!-- 9. Reflection -->
     <section class="hp-section" id="reflection">
       <div class="hp-section__inner">
-        <p class="hp-kicker">09 &middot; Reflection</p>
+        <p class="hp-kicker">10 &middot; Reflection</p>
         <h2 class="hp-h2">What this proves, and what it does not.</h2>
         <p class="hp-text"><strong>Honest limits.</strong> HaloPT is in testing with real users, but the user base is small. I do not have retention, adherence or revenue numbers, and I will not invent them. Rep counting is a camera estimate, not a goniometer, and the product says so. Claim filing is not live. Dark mode and the white-label palette exist in the tokens but are not switched on. The mirroring of tokens between web and Flutter is still manual, with a checker and a list of recorded exceptions to keep it honest.</p>
         <p class="hp-text"><strong>What I would do differently.</strong> I would set up the adherence and four-week-trend measurements before the first pilot clinic, so the first real data is not a reconstruction. I would also generate the code tokens from the contract instead of mirroring them by hand.</p>

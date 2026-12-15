@@ -1,4 +1,6 @@
 @font-face{font-family:CaseInter;src:url('../assets/fonts/inter-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-italic-var.woff2') format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
 @font-face{font-family:CaseMono;src:url('../assets/fonts/jetbrains-mono-var.woff2') format('woff2');font-weight:100 800;font-display:swap}
 
 .case-v2{
@@ -6,8 +8,10 @@
   --case-ink-2:#19201c;
   --case-paper:#f3f1e9;
   --case-white:#fffefa;
-  --case-blue:#4c7dff;
-  --case-blue-text:#315fd8;
+  --case-blue:#C56A3E;
+  --case-blue-text:#97400D;
+  --case-on-accent:#101412;
+  --case-accent-hover:#D9805A;
   --case-mint:#b6d7c3;
   --case-muted:#68706b;
   --case-line:rgba(16,20,18,.16);
@@ -38,7 +42,7 @@
 .case-v2 .nav__link{min-height:44px;padding:.7rem 0;display:inline-flex;align-items:center;color:#bac1bd;font-family:CaseMono,monospace;font-size:.64rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 .case-v2 .nav__link::after{display:none}
 .case-v2 .nav__link:hover,.case-v2 .nav__link--active{color:var(--case-white)}
-.case-v2 .nav__links li:nth-last-child(2) .nav__link{padding:.72rem 1rem;border-radius:var(--case-radius-sm);background:var(--case-blue);color:var(--case-ink)}
+.case-v2 .nav__links li:nth-last-child(2) .nav__link{padding:.72rem 1rem;border-radius:var(--case-radius-sm);background:var(--case-blue);color:var(--case-on-accent)}
 
 /* Hero */
 .case-v2 .case-hero{padding:122px max(24px,calc((100vw - var(--case-max))/2)) 56px;background:var(--case-ink);color:var(--case-paper)}
@@ -90,7 +94,7 @@
 
 /* Ending */
 .case-v2 .next-project{margin:0 max(16px,calc((100vw - var(--case-max))/2)) 16px;padding:clamp(3rem,7vw,6rem);border-radius:var(--case-radius-lg);background:var(--case-blue);color:var(--case-ink)}
-.case-v2 .next-project:hover{background:#6790ff}
+.case-v2 .next-project:hover{background:var(--case-accent-hover)}
 .case-v2 .next-project__label{color:rgba(16,20,18,.62);font-family:CaseMono,monospace}
 .case-v2 .next-project__title{max-width:15ch;color:var(--case-ink);font-family:CaseInter,system-ui,sans-serif;font-size:clamp(2.7rem,6vw,6rem);font-weight:610;line-height:.9;letter-spacing:-.06em}
 .case-v2 .footer{border:0;background:var(--case-ink)}
@@ -98,7 +102,7 @@
 .case-v2 .footer__text,.case-v2 .footer__link{color:#89928d;font-family:CaseMono,monospace;font-size:.6rem}.case-v2 .footer__link{min-height:44px;display:inline-flex;align-items:center}
 .case-v2 .footer__link:hover{color:var(--case-blue)}
 .case-v2 .spec-mode-btn{min-height:44px}
-.case-v2 .footer__connect{display:flex;align-items:center;gap:.55rem}.case-v2 .footer__email,.case-v2 .footer__social{min-height:44px;display:inline-flex;align-items:center;border:1px solid var(--case-blue);border-radius:var(--case-radius-sm);font-family:CaseMono,monospace;font-size:.58rem;text-decoration:none}.case-v2 .footer__email{padding:.65rem .8rem;color:#5d88ff}.case-v2 .footer__social{min-width:44px;padding:.55rem .65rem;justify-content:center;background:var(--case-blue);color:var(--case-ink)}.case-v2 .footer__social img{width:auto;height:18px}.case-v2 .footer__social:hover{background:#6790ff;border-color:#6790ff}.case-v2 .footer__email:hover{background:rgba(76,125,255,.1);color:var(--case-paper)}
+.case-v2 .footer__connect{display:flex;align-items:center;gap:.55rem}.case-v2 .footer__email,.case-v2 .footer__social{min-height:44px;display:inline-flex;align-items:center;border:1px solid var(--case-blue);border-radius:var(--case-radius-sm);font-family:CaseMono,monospace;font-size:.58rem;text-decoration:none}.case-v2 .footer__email{padding:.65rem .8rem;color:var(--case-blue-on-dark)}.case-v2 .footer__social{min-width:44px;padding:.55rem .65rem;justify-content:center;background:var(--case-blue);color:var(--case-on-accent)}.case-v2 .footer__social img{width:auto;height:18px}.case-v2 .footer__social:hover{background:var(--case-accent-hover);border-color:var(--case-accent-hover)}.case-v2 .footer__email:hover{background:rgba(197,106,62,.14);color:var(--case-paper)}
 .case-v2 .lightbox__content{border-radius:var(--case-radius-md);overflow:hidden}
 .case-v2 .lightbox__close{border-radius:999px}
 
@@ -128,7 +132,7 @@
    Mirrors preview.css: one type scale, 11-12px mono label floor,
    same heading tracking, ≥4.5:1 text on every surface, large
    uncropped covers, 68ch measure. */
-.case-v2{--case-blue-on-dark:#7fa2ff;--case-text-dark:#bac1bd;--case-label-dark:#9aa5a0;--case-muted:#59605b}
+.case-v2{--case-blue-on-dark:#E08A5C;--case-text-dark:#bac1bd;--case-label-dark:#9aa5a0;--case-muted:#59605b}
 .case-v2 a:focus-visible,.case-v2 button:focus-visible{outline:3px solid var(--case-blue-text);outline-offset:4px}
 .case-v2 .case-hero a:focus-visible,.case-v2 .nav a:focus-visible,.case-v2 .footer a:focus-visible,.case-v2 .footer button:focus-visible,.case-v2 .case-hero button:focus-visible{outline-color:var(--case-blue-on-dark)}
 .case-v2 .next-project a:focus-visible,.case-v2 a.next-project:focus-visible{outline-color:var(--case-ink)}
@@ -226,3 +230,54 @@ html{scroll-padding-top:96px}
 /* Details used to fold process material */
 .case-v2 .case-process>summary{max-width:920px;margin:2rem auto;padding:1rem;font:inherit;font-weight:600;cursor:pointer;color:var(--case-ink)}
 .case-v2 .case-hero__note{max-width:68ch;margin-top:1rem;color:#bac1bd;font-size:.9rem;line-height:1.6}
+
+
+/* ═══ Editorial Clinical skin (2026-12-14) ═══════════════════════
+   Mirrors preview.css: clay accent, Newsreader display serif, Inter labels. */
+.case-v2 .case-hero__title,.case-v2 .case-section__heading,.case-v2 .next-project__title,.case-v2 .hp-h2,.case-v2 .hp-h3{font-family:'Newsreader',Georgia,serif;font-weight:400;letter-spacing:-.015em}
+.case-v2 .case-hero__title{max-width:20ch;font-size:clamp(3.25rem,6vw,6rem);line-height:.98}
+.case-v2 .case-section__heading,.case-v2 .hp-h2{max-width:22ch;font-size:clamp(2.5rem,4.4vw,4.25rem);line-height:1.04}
+.case-v2 .hp-h3{font-size:clamp(1.6rem,2.4vw,2.2rem);line-height:1.12}
+.case-v2 .next-project__title{max-width:22ch;font-size:clamp(2.75rem,5.4vw,5.25rem);line-height:1}
+.case-v2 .case-hero__title em,.case-v2 .case-section__heading em{font-style:italic;color:var(--case-blue-on-dark)}
+.case-v2 .case-section__heading em{color:var(--case-blue-text)}
+.case-v2 .metric-card__value{font-family:'Newsreader',Georgia,serif;font-weight:400;letter-spacing:-.02em}
+
+/* Mono diet: labels are Inter, sentence case */
+.case-v2 .nav__brand-copy small,.case-v2 .nav__link,.case-v2 .case-hero__back,.case-v2 .case-hero__company,.case-v2 .case-meta__label,.case-v2 .metric-card__label,.case-v2 .next-project__label,.case-v2 .footer__text,.case-v2 .footer__link,.case-v2 .footer__email,.case-v2 .spec-mode-btn,.case-v2 .hp-toc a,.case-v2 .hp-toc__label,.case-v2 .hp-kicker,.case-v2 .hp-tag,.case-v2 .case-image__caption,.case-v2 .spec-hint{font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .nav__brand-copy small{font-size:.72rem}
+.case-v2 .nav__link{font-size:.875rem}
+.case-v2 .case-hero__company{font-size:.9375rem}
+.case-v2 .case-image__caption{font-weight:400;font-size:.8125rem}
+.case-v2 .hp-grid .case-image .hp-tag{font-family:CaseInter,Inter,system-ui,sans-serif;font-size:.8125rem;font-weight:500;letter-spacing:0;text-transform:none}
+.case-v2 .hp-toc__label{color:var(--case-text-dark)}
+.case-v2 .hp-toc a:hover{border-color:var(--case-blue-on-dark)}
+.case-v2 .case-hero__back:hover{border-color:var(--case-blue-on-dark)}
+.case-v2 .footer__email{font-size:.8125rem}
+
+/* Case summary: transparent, ruled, italic serif labels */
+.case-v2 .case-tldr{padding:clamp(2.5rem,4vw,4rem) max(16px,calc((100vw - var(--case-max))/2));background:transparent;color:var(--case-ink)}
+.case-v2 .case-tldr__inner{padding:2.25rem 0;border:0;border-block:1px solid var(--case-ink);border-radius:0;background:transparent}
+.case-v2 .case-tldr__col{padding:0 1.75rem;border-right:1px solid var(--case-line)}
+.case-v2 .case-tldr__col:first-child{padding-left:0}
+.case-v2 .case-tldr__col:last-child{padding-right:0}
+.case-v2 .case-tldr__label,.case-v2 .case-tldr__col--out .case-tldr__label{margin-bottom:.6rem;color:var(--case-blue-text);font-family:'Newsreader',Georgia,serif;font-size:1.1rem;font-style:italic;font-weight:400;letter-spacing:0;text-transform:none}
+.case-v2 .case-tldr__col p,.case-v2 .case-tldr__col--out p{color:var(--case-ink);font-weight:450}
+@media(max-width:700px){
+  .case-v2 .case-tldr{padding-inline:16px}.case-v2 .case-tldr__inner{padding:1rem 0}
+  .case-v2 .case-tldr__col,.case-v2 .case-tldr__col:first-child,.case-v2 .case-tldr__col:last-child{padding:1.1rem 0;border-right:0;border-bottom:1px solid var(--case-line)}
+  .case-v2 .case-tldr__col:last-child{border-bottom:0}
+  .case-v2 .nav__link{font-size:.8125rem}
+}
+
+/* Next-case block follows the accent */
+.case-v2 .next-project__label{color:var(--case-on-accent);text-transform:none;letter-spacing:0;font-size:.9375rem}
+.case-v2 .next-project,.case-v2 .next-project__title{color:var(--case-on-accent)}
+.case-v2 .next-project a:focus-visible,.case-v2 a.next-project:focus-visible{outline-color:var(--case-on-accent)}
+
+/* Per-case accent. HaloPT sage and Bruja violet; everything else keeps clay.
+   --case-blue fills and large type; --case-blue-text small text on paper; on-dark text on ink. */
+.case-v2.case--halopt{--case-blue:#3D765C;--case-blue-text:#074F35;--case-blue-on-dark:#A2D1B8;--case-on-accent:#FFFEFA;--case-accent-hover:#346650}
+.case-v2.case--bruja{--case-blue:#3A2C63;--case-blue-text:#3A2C63;--case-blue-on-dark:#C2B8E0;--case-on-accent:#FFFEFA;--case-accent-hover:#4a3a7a}
+.case-v2 .nav__links li:nth-last-child(2) .nav__link:hover{background:var(--case-accent-hover);color:var(--case-on-accent)}
+.case-v2 .next-project__label{margin-bottom:1rem}

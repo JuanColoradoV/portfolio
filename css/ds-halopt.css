@@ -1,6 +1,8 @@
 /* Editorial Clinical: HaloPT design-system reference.
    Tokens are the light-mode values from the system's tokens.json (ink-4 uses the shipped #76706D).
-   Fonts: only faces the portfolio self-hosts (CaseInter, CaseMono, from case-v2.css) plus the contract's own serif fallback chain. */
+   Fonts: Newsreader (OFL) is now self-hosted in assets/fonts and loaded here for display type. Geist and Geist Mono are still not self-hosted, so the interface and mono specimens use the portfolio's CaseInter and CaseMono as stand-ins. */
+@font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-var.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:Newsreader;src:url('../assets/fonts/newsreader-italic-var.woff2') format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
 
 .ds-page main.ds{
   --paper:#FBFAF7;--paper-2:#F5F3EF;--paper-3:#ECE9E4;--rule:#DAD7D0;--rule-strong:#BBB7AF;
@@ -14,7 +16,7 @@
   --sh-2:0 1px 0 #DAD7D0,0 6px 18px -8px rgba(40,30,20,.10);
   --sh-3:0 1px 0 #D6D3CC,0 16px 40px -16px rgba(40,30,20,.18);
   --focus-ring:0 0 0 2px var(--paper),0 0 0 4px var(--sage-deep);
-  --serif:'Charter','Iowan Old Style',Georgia,'Times New Roman',serif;
+  --serif:'Newsreader','Charter','Iowan Old Style',Georgia,'Times New Roman',serif;
   --sans:CaseInter,Inter,system-ui,sans-serif;
   --mono:CaseMono,ui-monospace,monospace;
   background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5;

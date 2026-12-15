@@ -32,11 +32,11 @@
   <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <link rel="stylesheet" href="css/styles.css?v=20260730c">
-  <link rel="stylesheet" href="css/case-v2.css?v=10">
-  <link rel="stylesheet" href="css/ds-halopt.css?v=1">
+  <link rel="stylesheet" href="css/case-v2.css?v=12">
+  <link rel="stylesheet" href="css/ds-halopt.css?v=2">
   <script src="js/main.js?v=20260705c" defer></script>
 </head>
-<body class="loading case-v2 ds-page">
+<body class="loading case-v2 ds-page case--halopt">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
   <script>document.body.classList.remove('loading');document.body.classList.add('loaded');</script>
 
@@ -195,14 +195,14 @@
         <p class="ds-kicker">03 &middot; Typography</p>
         <h2 class="ds-h2" id="type-h">An editorial serif, a quiet sans.</h2>
         <p class="ds-text">Three families do all the work: Newsreader for display and headlines, Geist for interface and body, Geist Mono for eyebrows and numbers. The contract names a fallback chain for each.</p>
-        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader, Geist and Geist Mono are not self-hosted in this portfolio, and its policy allows only same-origin fonts, so they are not loaded here. The specimens below use the closest available face and show real sizes, weights, line heights and tracking from the contract: Newsreader falls back to the contract&rsquo;s own serif chain (Charter, Iowan Old Style, Georgia), Geist to the portfolio&rsquo;s Inter, and Geist Mono to its JetBrains Mono. Letterforms differ slightly from the shipped app.</p>
+        <p class="ds-note ds-note--font"><strong>Fonts on this page.</strong> Newsreader (SIL Open Font License) is self-hosted in this portfolio, so the display and headline specimens below are set in the real face. Geist and Geist Mono are not self-hosted and its policy allows only same-origin fonts, so they are not loaded here: Geist is shown in the portfolio&rsquo;s Inter and Geist Mono in its JetBrains Mono. Their letterforms differ slightly from the shipped app.</p>
         <div class="ds-families">
           <div class="ds-card ds-family">
             <p class="ds-mono-label">Serif &middot; display</p>
             <p class="ds-family__sample ds-serif" aria-hidden="true">Aa</p>
             <h4>Newsreader</h4>
             <p class="ds-family__stack">Stack: &lsquo;Newsreader&rsquo;, &lsquo;Charter&rsquo;, &lsquo;Iowan Old Style&rsquo;, Georgia, serif</p>
-            <p class="ds-family__fb">Shown here with: Charter / Georgia fallback</p>
+            <p class="ds-family__fb">Shown here with: Newsreader (self-hosted)</p>
           </div>
           <div class="ds-card ds-family">
             <p class="ds-mono-label">Sans &middot; UI and body</p>

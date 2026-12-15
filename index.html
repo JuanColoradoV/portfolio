@@ -27,8 +27,10 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-italic-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/preview.css?v=21">
+  <link rel="stylesheet" href="css/preview.css?v=22">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -67,14 +69,14 @@
   <main id="content">
     <section class="hero" id="top">
       <div class="hero__copy">
-        <p class="eyebrow"><span></span> Senior Product Designer · AI workflows + design systems</p>
-        <h1>I design and ship product systems <em>for AI and healthcare products.</em></h1>
+        <p class="eyebrow">Senior Product Designer · AI workflows + design systems</p>
+        <h1>I design healthcare and AI products, <em>and I build them too.</em></h1>
         <p class="hero__lede">12 years in design, the last 4 as a senior product designer, and 7 years building for the web along the way. I connect research, design systems and implementation. AI is how I work faster: I make the decisions, and Claude Code and Codex help me build and review production interfaces.</p>
         <div class="hero__actions">
           <a class="button button--light" href="#work">View selected work <span>↓</span></a>
           <a class="button" href="assets/Juan_David_Colorado_CV.pdf?v=11" target="_blank" rel="noopener noreferrer">View resume <span>↗</span></a>
         </div>
-        <p class="hero__avail"><i aria-hidden="true"></i> Available now · Remote from Medellín, Colombia (UTC-5) · Full overlap with US hours · Contract or full-time</p>
+        <p class="hero__avail">Based in Medellín, Colombia (UTC-5). I work US hours, on contract or full-time.</p>
         <dl class="hero__facts">
           <div><dt>Experience</dt><dd><b>12 years</b><span>7 of them also building for the web</span></dd></div>
           <div><dt>Design systems</dt><dd><b>Symplast · HaloPT</b><span>tokens to components to code</span></dd></div>
@@ -89,26 +91,21 @@
       </div>
     </section>
 
-    <aside class="trust-strip" aria-label="Products I have designed for">
-      <span>Products I have designed for</span>
-      <strong>NVIDIA</strong><strong>SYMPLAST</strong><strong>HALOPT</strong><strong>SOLVING AI</strong><strong>BUCKET.IO</strong><strong>SPROUTLOUD</strong>
-    </aside>
-
     <section class="work" id="work">
       <header class="section-head">
-        <p class="eyebrow eyebrow--dark"><span></span> Selected work</p>
-        <h2>Four products.<br>Four kinds of proof.</h2>
+        <p class="eyebrow eyebrow--dark">Case studies</p>
+        <h2>Selected work</h2>
         <p>Each case opens with a one-minute summary: the problem, my role, the key decision, what shipped and what the evidence shows. Open any of them for the full decision trail.</p>
       </header>
 
       <article class="project project--dark">
+        <span class="project__index" aria-hidden="true">01</span>
         <a class="project__visual" href="case-halopt.html">
           <img src="assets/mocks/halopt-hero.webp" alt="HaloPT clinic desk on a laptop and the patient app on two phones" width="2400" height="1350" loading="lazy" decoding="async">
           </a>
         <div class="project__copy">
           <p class="project__meta">HaloPT · Equity partner · Physical-therapy platform</p>
-          <span class="project__index">01</span>
-          <h3>Designed it. Then built it.</h3>
+          <h3>I designed the system and built most of the product.</h3>
           <p>A physical-therapy platform for clinics and their patients: clinic desk, patient app, camera rep counting and billing. I created the Editorial Clinical design system and shipped most of the product in code with Claude Code and Codex.</p>
           <dl class="proof">
             <div><dt>Scope</dt><dd>Design system, patient app, camera rep counting, clinic desk</dd></div>
@@ -120,13 +117,13 @@
       </article>
 
       <article class="project project--green">
+        <span class="project__index" aria-hidden="true">02</span>
         <a class="project__visual" href="case-symplast.html">
           <img src="assets/mocks/symplast-hero.webp" alt="Symplast design system: component board, assembled sign-in and the same components in the new and legacy brands" width="2400" height="1350" loading="lazy" decoding="async">
           </a>
         <div class="project__copy">
           <p class="project__meta">Symplast · Healthcare SaaS · Design system</p>
-          <span class="project__index">02</span>
-          <h3>One source of truth for a healthcare product.</h3>
+          <h3>The Symplast design system</h3>
           <p>Practice-management and health-record software for plastic surgery and med-spa practices. I led UX/UI with product-owner duties and built the design system: Figma variables to tokens to React components, with two brands from one switch.</p>
           <dl class="proof">
             <div><dt>System</dt><dd>25 components · 1,172 icons · Storybook</dd></div>
@@ -138,12 +135,12 @@
       </article>
 
       <article class="project project--light">
+        <span class="project__index" aria-hidden="true">03</span>
         <a class="project__visual" href="case-solving-ai.html">
           <img src="assets/mocks/solvingai-hero.webp" alt="Solving AI workflow builder on a laptop" width="2400" height="1350" loading="lazy" decoding="async">
           </a>
         <div class="project__copy">
           <p class="project__meta">Solving AI · Product leadership · Design system</p>
-          <span class="project__index">03</span>
           <h3>First, prove the redesign works.</h3>
           <p>I measured first-use comprehension before redesigning anything. After the redesign, 8 of 10 test participants understood the product on first use, up from 2, and handoff to engineering got about a third faster.</p>
           <dl class="proof">
@@ -155,12 +152,12 @@
       </article>
 
       <article class="project project--dark">
+        <span class="project__index" aria-hidden="true">04</span>
         <a class="project__visual" href="case-nvidia.html">
           <img src="assets/mocks/nvidia-redacted.webp" alt="Redacted recreation of the NVIDIA supply-chain assistant" width="2400" height="1350" loading="lazy" decoding="async">
           </a>
         <div class="project__copy">
           <p class="project__meta">CodeBranch · Client: NVIDIA · Enterprise AI</p>
-          <span class="project__index">04</span>
           <h3>Ten filters became one prompt.</h3>
           <p>Replaced a ten-filter query builder with a conversational flow for supply-chain questions. In internal usability testing, 9 of 10 participants found it easier.</p>
           <dl class="proof">
@@ -175,8 +172,8 @@
 
     <section class="more" id="more">
       <header class="section-head section-head--compact">
-        <p class="eyebrow"><span></span> More proof</p>
-        <h2>Systems for AI agents,<br>and earlier work.</h2>
+        <p class="eyebrow">AI agents and earlier projects</p>
+        <h2>More work</h2>
       </header>
       <div class="more-grid">
         <a class="more-card more-card--wide" href="case-pd-design-team.html">
@@ -202,11 +199,11 @@
 
     <section class="more more--follow" id="brand-web">
       <header class="section-head section-head--compact">
-        <p class="eyebrow"><span></span> Brand and web</p>
+        <p class="eyebrow">Brand and web</p>
         <h2>Identity systems,<br>taken into code.</h2>
       </header>
       <div class="more-grid more-grid--three">
-        <a class="more-card" href="case-bruja.html">
+        <a class="more-card more-card--bruja" href="case-bruja.html">
           <span class="more-card__image"><img src="assets/mocks/bruja-hero.webp" alt="Bruja Mística knot logo, manual spreads and label proposals" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Brand identity · Bruja Mística</span>
           <strong>A knot drawn to hold together, from logo to label</strong>
@@ -221,7 +218,7 @@
         <a class="more-card" href="case-recruiting-concierges.html">
           <span class="more-card__image"><img src="assets/mocks/rc-hero.webp" alt="Recruiting Concierges identity v2 and Ember landing page proposals" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Brand identity v2 · Landing proposals</span>
-          <strong>Hiring, handled: identity and landing for Recruiting Concierges</strong>
+          <strong>Identity and landing pages for Recruiting Concierges</strong>
           <span class="more-card__copy">A new identity and two landing comps replacing a generic AI-made page. Design stage, pre-launch.</span>
         </a>
       </div>
@@ -230,7 +227,7 @@
     <section class="live" id="live">
       <header class="live__head">
         <div>
-          <p class="eyebrow"><span></span> Also shipped</p>
+          <p class="eyebrow">Also shipped</p>
           <h2>Client websites,<br>designed and coded.</h2>
         </div>
         <p>Small-business sites I designed and built end to end: brand, content, responsive build and deployment. Open any of them live.</p>
@@ -281,7 +278,7 @@
 
     <section class="experience" id="experience">
       <div class="experience__intro">
-        <p class="eyebrow"><span></span> Experience</p>
+        <p class="eyebrow">Experience</p>
         <h2>12 years of design, 4 in senior product design, 7 also in code.</h2>
         <blockquote>&ldquo;Juan wasn&rsquo;t just sending over designs. He was actively involved in shaping the product.&rdquo;</blockquote>
         <cite>Francisco Pautt Guzmán · Software Engineer</cite>
@@ -320,15 +317,15 @@
 
     <section class="contact" id="contact">
       <span class="contact__brand" aria-label="Juan Colorado">JUAN COLORADO</span>
-      <p class="eyebrow"><span></span> Hiring?</p>
+      <p class="eyebrow">Available now</p>
       <h2>Looking for a senior<br>product designer?</h2>
-      <p>AI workflows, healthcare and enterprise products, design systems, and the front-end code to make them real. Available now, remote from Colombia with full US-hours overlap, as a contractor or full-time.</p>
+      <p>AI workflows, healthcare and enterprise products, design systems, and the front-end code to make them real. Remote from Colombia with full US-hours overlap, as a contractor or full-time.</p>
       <a href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com <span>↗</span></a>
     </section>
   </main>
 
   <footer>
-    <span class="footer-brand"><b>JUAN COLORADO</b> Senior Product Designer</span>
+    <span class="footer-brand"><span>Designed by me in Figma, built with Claude Code and Codex, in Medellín.</span><span>Off the clock: Mistborn, Tolkien, Star Wars and anime.</span></span>
     <div class="footer-actions">
       <a class="footer-email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
       <a class="footer-social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="assets/brand/linkedin-mark.svg" alt="" width="24" height="24"><span>LinkedIn</span></a>
