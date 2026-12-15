@@ -2,15 +2,15 @@
 .case-v2 .arq-evidence{width:100%;max-width:calc(var(--case-max) + 48px);padding:clamp(2rem,4vw,4rem) 24px;background:var(--case-paper)}
 .case-v2 .arq-evidence__box{max-width:1100px;margin:0 auto;padding:1.25rem 1.5rem 1.5rem;border:1px solid var(--case-line);border-radius:var(--case-radius-md);background:var(--case-white)}
 .case-v2 .arq-evidence__title{margin-bottom:.35rem;color:var(--case-ink);font-size:1.15rem;font-weight:640;letter-spacing:-.02em}
-.case-v2 .arq-evidence__meta{margin-bottom:1rem;color:#606863;font-family:CaseMono,monospace;font-size:.62rem;line-height:1.6}
+.case-v2 .arq-evidence__meta{margin-bottom:1rem;color:#606863;font-family:CaseMono,monospace;font-size:.72rem;line-height:1.6}
 .case-v2 .arq-table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.55}
 .case-v2 .arq-table caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .case-v2 .arq-table th,.case-v2 .arq-table td{padding:.8rem .75rem .8rem 0;border-top:1px solid var(--case-line);text-align:left;vertical-align:top}
-.case-v2 .arq-table thead th{border-top:0;color:#606863;font-family:CaseMono,monospace;font-size:.6rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.case-v2 .arq-table thead th{border-top:0;color:#606863;font-family:CaseMono,monospace;font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 .case-v2 .arq-table tbody th{width:26%;color:var(--case-ink);font-weight:640}
 .case-v2 .arq-table td{color:#4f5752}
 .case-v2 .arq-table td b{color:var(--case-ink);font-weight:650}
-.case-v2 .arq-kicker{margin-bottom:1rem;color:var(--case-blue-text);font-family:CaseMono,monospace;font-size:.66rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.case-v2 .arq-kicker{margin-bottom:1rem;color:var(--case-blue-text);font-family:CaseMono,monospace;font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
 .case-v2 .arq-h3{margin:2.25rem 0 .85rem;color:var(--case-ink);font-size:clamp(1.3rem,2vw,1.75rem);font-weight:620;line-height:1.15;letter-spacing:-.03em}
 .case-v2 .arq-list{max-width:68ch;margin:0 0 1.3rem;padding-left:1.2rem;color:#4f5752;font-size:1.04rem;line-height:1.7}
 .case-v2 .arq-list li{margin-bottom:.45rem}

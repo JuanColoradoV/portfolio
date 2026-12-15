@@ -56,7 +56,7 @@
   function updateNav() {
     const currentScrollY = window.scrollY;
     if (currentScrollY > lastScrollY && currentScrollY > 100) {
-      nav.style.transform = 'translateY(-100%)';
+      nav.style.transform = 'translateY(calc(-100% - 24px))';
     } else {
       nav.style.transform = 'translateY(0)';
     }

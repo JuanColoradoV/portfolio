@@ -1205,7 +1205,7 @@ a:focus-visible {
 }
 
 .case-image__container:hover .case-image__screenshot {
-  transform: scale(1.02);
+  transform: none;
 }
 
 /* SVG diagram images inside containers */

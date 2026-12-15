@@ -40,9 +40,9 @@
   <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/styles.css?v=20260730b">
-  <link rel="stylesheet" href="css/case-v2.css?v=8">
-  <script src="js/main.js?v=20260705b" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20260730c">
+  <link rel="stylesheet" href="css/case-v2.css?v=9">
+  <script src="js/main.js?v=20260705c" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -81,11 +81,11 @@
       <div class="case-hero__inner">
         <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
         <p class="case-hero__company">Symplast &middot; Apr 2026 &ndash; Nov 2026</p>
-        <h1 class="case-hero__title">One source of truth for a healthcare product, and the AI and workflow surfaces built on it</h1>
+        <h1 class="case-hero__title">One design system for a healthcare product</h1>
         <p class="case-hero__subtitle">Symplast makes practice-management software for plastic surgery and med-spa practices. I led UX/UI there, with product-owner duties, and spent much of my time on the design system that new screens now assemble from.</p>
 
         <div class="case-meta">
-          <div class="case-meta__item"><span class="case-meta__label">Role</span><span class="case-meta__value">Senior Lead UX/UI Designer, with PM/PO functions</span></div>
+          <div class="case-meta__item"><span class="case-meta__label">Role</span><span class="case-meta__value">Senior Lead UX/UI Designer, with product-owner duties</span></div>
           <div class="case-meta__item"><span class="case-meta__label">Duration</span><span class="case-meta__value">Apr &ndash; Nov 2026</span></div>
           <div class="case-meta__item"><span class="case-meta__label">Team</span><span class="case-meta__value">UX, Product &amp; Engineering</span></div>
           <div class="case-meta__item"><span class="case-meta__label">Tools</span><span class="case-meta__value">Figma, Code Connect, React, Storybook, axe-core</span></div>
@@ -93,7 +93,7 @@
         <div class="case-hero__cover">
           <picture>
             <source srcset="assets/mocks/symplast-hero.webp" type="image/webp">
-            <img src="assets/mocks/symplast-hero.webp" alt="The same sign-in form, buttons and alerts rendered in two brand modes: New 2026 in coral and teal on the left, Legacy in orange on the right" width="1600" height="1000" loading="eager" decoding="async">
+            <img src="assets/mocks/symplast-hero.webp" alt="Symplast design system board: buttons, alerts, icons and steppers beside an assembled sign-in screen and the same form in the New 2026 and Legacy brand modes" width="2400" height="1350" loading="eager" decoding="async">
           </picture>
         </div>
       </div>
@@ -149,7 +149,7 @@
     <div class="case-section section--alt">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Components with contracts, not just styles.</h2>
-        <p class="case-section__text">Behavior and prop contracts live in a framework-agnostic core package. The React package renders them with Tailwind and class-variance variants, and a native flavor is deliberately a private stub until the web side is solid. By Sep 25 the web package had 25 components (a different count from the Figma library, explained in the reflection), from buttons and inputs to a data table and a live region for screen-reader announcements, plus the whole Figma icon library as individually importable exports.</p>
+        <p class="case-section__text">Behavior and prop contracts live in a framework-agnostic core package. The React package renders them with Tailwind and typed variant rules, while a native package stays a private stub until the web side is solid. By Sep 25 the web package exported 25 components, from buttons and inputs to a data table and a live region for screen-reader announcements, plus the whole Figma icon library as individually importable exports.</p>
         <p class="case-section__text">The sign-in screen was the first full assembly: a split layout, form card, fields, a password field, alerts and a support link, built only from system parts.</p>
       </div>
     </div>
@@ -211,7 +211,7 @@
         <h2 class="case-section__heading">AI surfaces: evidence first, then fixes small enough to ship.</h2>
         <p class="case-section__text">The team framed Symplast&rsquo;s AI by who it serves: a surface for the patient and a surface for the clinic. My work sat on the clinic side, where an ambient note-taker lives inside the EHR note.</p>
         <p class="case-section__text">I started from evidence. A charting-workflow survey for clinicians drew 41 responses in August 2026, covering how they chart, when, and how they use the AI assistant. Then I walked one real session end to end: 16 screens from calendar to generated note, mapped as-is, with 11 friction points tied to the screen where each one happens. Typical ones were a template that was easy to miss, no clear sign that recording was still running, and session times shown in UTC.</p>
-        <p class="case-section__text">Engineering had days, not months, so I scoped five quick wins, labelled A to E, and drew three options for each of B to E on top of the existing layout. A sixth, larger idea was parked on purpose. A QA pass found one high-severity item, link text at 2.66:1 contrast, and I fixed it on the board. Rules held for every option: the layout stays put, touch targets are at least 44 pt, recording is never shown by color alone, and the timer is not read out every second.</p>
+        <p class="case-section__text">Engineering had days, not months, so I scoped five quick wins, labeled A to E, and drew three options for each of B to E on top of the existing layout. A sixth, larger idea was parked on purpose. A QA pass found one high-severity item, link text at 2.66:1 contrast, and I fixed it on the board. Rules held for every option: the layout stays put, touch targets are at least 44 pt, recording is never shown by color alone, and the timer is not read out every second.</p>
         <p class="case-section__text">In the review with product, QA and engineering, the order was agreed: the recording page first, the results page second, in pieces engineers could estimate, and shown to Client Success and a few clients before anyone builds. None of it has shipped, so this page makes no claim about impact.</p>
       </div>
     </div>
@@ -235,7 +235,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Reflection.</h2>
-        <p class="case-section__text">The gap I am most aware of is the one the repository measures itself: on Sep 23, 30 of the 36 named components published in the Figma Components library had no code counterpart mapped to them (the review that counted them is in the repository). That is a different inventory from the 25 React components above: those are what the web package exports, and only six map to a node in that Figma library, because the logo, icons and sign-in assemblies live in other Figma files. So the system was well built where it existed, but Figma offered more components than developers could use. Separately, a Figma change to a component had no detector at all. I built the weekly check for that, but a system is only as useful as its coverage, and I would have put coverage and the Legacy accessibility sweep ahead of polish earlier.</p>
+        <p class="case-section__text">Coverage was the main gap. On Sep 23, only 6 of the 36 components in the Figma Components library had mapped code counterparts. The web package exported 25 React components, but that was a different inventory. I added a weekly Figma-to-code check; next time, I would prioritize component coverage and legacy-brand accessibility before further polish.</p>
         <p class="case-section__text">I also would have asked for usage data sooner. Most of the evidence here shows the system is sound, not that it changed how fast teams ship, and I will not claim the second. My role ended in November 2026 when the company was acquired and restructured, so several threads, the AI explorations and the appointment redesign among them, ended unbuilt.</p>
       </div>
     </div>
@@ -253,7 +253,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="footer__inner">
-      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a> &middot; <button class="spec-mode-btn" type="button" aria-pressed="false" title="Toggle spec mode (Shift+S)">spec mode</button></p>
+      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a></p>
       <ul class="footer__links">
         <li><a href="index.html#work" class="footer__link">Work</a></li>
         <li><a href="index.html#live" class="footer__link">Live Sites</a></li>

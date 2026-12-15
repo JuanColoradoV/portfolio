@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HaloPT — A Clinical Design System, Shipped as a Real Product · Case Study | Juan David Colorado</title>
+  <title>HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado</title>
   <meta name="description" content="Equity partner at HaloPT, a physical-therapy platform. I designed the Editorial Clinical design system and the product, and built most of it with Claude Code and Codex: patient app, camera rep counting, clinic desk.">
   <meta name="author" content="Juan David Colorado Vargas">
   <link rel="canonical" href="https://juancoloradov.github.io/portfolio/case-halopt.html">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="HaloPT — A Clinical Design System, Shipped as a Real Product · Case Study | Juan David Colorado">
+  <meta property="og:title" content="HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado">
   <meta property="og:description" content="Equity partner at HaloPT, a physical-therapy platform. I designed the Editorial Clinical design system and the product, and built most of it with Claude Code and Codex.">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
@@ -20,7 +20,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="HaloPT — A Clinical Design System, Shipped as a Real Product · Case Study | Juan David Colorado">
+  <meta name="twitter:title" content="HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado">
   <meta name="twitter:description" content="Equity partner at HaloPT, a physical-therapy platform. I designed the Editorial Clinical design system and the product, and built most of it with Claude Code and Codex.">
   <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/mocks/halopt-og.jpg">
 
@@ -38,10 +38,10 @@
   <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/styles.css?v=20260730b">
-  <link rel="stylesheet" href="css/case-v2.css?v=8">
-  <link rel="stylesheet" href="css/case-halopt.css?v=1">
-  <script src="js/main.js?v=20260705b" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20260730c">
+  <link rel="stylesheet" href="css/case-v2.css?v=9">
+  <link rel="stylesheet" href="css/case-halopt.css?v=2">
+  <script src="js/main.js?v=20260705c" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -126,27 +126,10 @@
         <a href="#clinic">Clinic side</a>
         <a href="#trust">Trust</a>
         <a href="#ai">Building with AI</a>
-        <a href="#figma">Figma</a>
+        <a href="#figma">Clinic onboarding</a>
         <a href="#reflection">Reflection</a>
       </div>
     </nav>
-
-    <!-- Ownership proof -->
-    <div class="metrics-row fade-in">
-      <div class="metric-card">
-        <div class="metric-card__value">~65%</div>
-        <div class="metric-card__label">of the repository's commits are mine (about 1,580), Aug&ndash;Dec 2026, in a monorepo shared with my partner</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-card__value">53+</div>
-        <div class="metric-card__label">of my pull requests merged after review</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-card__value">~586</div>
-        <div class="metric-card__label">test files across unit, route and integration suites (whole repository, not only mine)</div>
-      </div>
-    </div>
-    <div class="hp-section" style="padding-top:0;padding-bottom:0"><div class="hp-section__inner"><p class="hp-note">These numbers show ownership and engineering discipline, not impact. Impact needs more users than we have today; the Reflection says so plainly.</p></div></div>
 
     <!-- 1. Problem -->
     <section class="hp-section" id="problem">
@@ -155,9 +138,9 @@
         <h2 class="hp-h2">Care continues at home. The clinic cannot see it.</h2>
         <p class="hp-text">Physical therapy works when patients keep doing the work between visits. In practice that is where it breaks down, and three problems sit on top of each other.</p>
         <ul class="hp-cards hp-cards--num hp-cards--3">
-          <li><b>Patients do the exercises wrong, or not at all.</b>A paper sheet or a video link does not tell a patient whether the movement was right, or help them keep going on a hard day.</li>
-          <li><b>Clinics lack visibility.</b>The therapist hears &ldquo;I did them&rdquo; at the next visit. There is little evidence of how the work went in between.</li>
-          <li><b>The admin is fragmented.</b>Scheduling, visit notes, insurance and claims, and payments live in different tools, so front desk, biller and therapist re-enter the same facts.</li>
+          <li><b>Patients do the exercises wrong, or not at all.</b> A paper sheet or a video link does not tell a patient whether the movement was right, or help them keep going on a hard day.</li>
+          <li><b>Clinics lack visibility.</b> The therapist hears &ldquo;I did them&rdquo; at the next visit. There is little evidence of how the work went in between.</li>
+          <li><b>The admin is fragmented.</b> Scheduling, visit notes, insurance and claims, and payments live in different tools, so front desk, biller and therapist re-enter the same facts.</li>
         </ul>
         <p class="hp-text">HaloPT answers with one continuous product: a patient app for the home program, a camera that counts and checks reps, and a clinic desk that holds the rest. Because it is a B2B2C product, every screen has two audiences, and the system underneath has to keep them consistent.</p>
       </div>
@@ -169,7 +152,7 @@
         <p class="hp-kicker">02 &middot; Design system</p>
         <h2 class="hp-h2">Editorial Clinical: one contract, three surfaces.</h2>
         <p class="hp-text">I built the design system as a contract first and a library second. <strong>Editorial Clinical</strong> is a token file that the Next.js web app, the Flutter app and the email templates all consume. The look is warm paper, near-black ink and two accents (sage for clinical and signed, clay for patient warmth), with an editorial serif for headlines so the product reads as calm rather than dashboard-like. The tagline in the file is &ldquo;Less aurora; more morning rounds&rdquo;: it replaced an earlier glassmorphism direction.</p>
-        <figure class="case-image" style="margin:2rem 0"><img src="assets/mocks/halopt-ds-board.webp" alt="Editorial Clinical spec sheet: color tokens, type roles, status pills, field, confirm dialog and the desk patient view" width="2400" height="1350" loading="lazy" decoding="async"><figcaption>Editorial Clinical at a glance: tokens, type roles and components from the shipped library.</figcaption></figure>
+        <figure class="case-image" role="button" tabindex="0" style="margin:2rem 0"><img src="assets/mocks/halopt-ds-board.webp" alt="Editorial Clinical spec sheet: color tokens, type roles, status pills, field, confirm dialog and the desk patient view" width="2400" height="1350" loading="lazy" decoding="async"><figcaption class="case-image__caption">Editorial Clinical at a glance: tokens, type roles and components from the shipped library.</figcaption></figure>
 
         <h3 class="hp-h3">Tokens</h3>
         <p class="hp-text">Colors are authored in OKLCH and carry computed sRGB hex values, with light and dark modes and a white-label override. Each token has a description that says what it is for, so a developer or an AI agent can pick the right one without asking me. Swatches below use the real values from <code>tokens.json</code>.</p>
@@ -274,22 +257,22 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <p class="hp-text">Halo Motion lets a patient do today&rsquo;s exercises in front of the phone camera. Live pose detection (Flutter camera and Google ML Kit pose detection, running on the device) counts repetitions and checks form, then sends a structured summary to the therapist. No video is stored. I worked on the interaction design, the copy and the counting engine, which is pure Dart and unit-tested.</p>
         <h3 class="hp-h3">Design decisions</h3>
         <ul class="hp-cards hp-cards--num">
-          <li><b>Explain before the camera asks for permission, on mobile and on web.</b>The permission prompt arrives after a plain screen that says what the camera does and does not do. In the movement check-in below: &ldquo;The camera runs on this phone. No video is saved. Stop if the movement hurts or feels unsafe.&rdquo;</li>
-          <li><b>Show only the working limb.</b>The overlay draws the limb that is exercising, not a full skeleton, so the patient watches one thing.</li>
-          <li><b>Pulse on every counted rep.</b>The count is confirmed with a small pulse, so the patient knows a rep registered without reading numbers.</li>
-          <li><b>Seated arm exercises.</b>Not every patient can stand. Arm exercises such as the pendulum are designed for a seated position, and the engine counts full swings on the moving arm.</li>
-          <li><b>The patient can always finish without the camera.</b>Leaving or finishing is never blocked by tracking. Stepping out of view pauses rather than ends the set.</li>
-          <li><b>Telemetry without patient identity.</b>Usage signals carry no patient identity, and the app never shows degrees, scores or a diagnosis to the patient.</li>
-          <li><b>The therapist sets the arm range.</b>Targets belong to the clinician, not to a default.</li>
-          <li><b>Four-week trend for the therapist.</b>Check-ins roll up to a four-week view, so the visit starts from a trend and not from memory.</li>
+          <li><b>Explain before the camera asks for permission, on mobile and on web.</b> The permission prompt arrives after a plain screen that says what the camera does and does not do. In the movement check-in below: &ldquo;The camera runs on this phone. No video is saved. Stop if the movement hurts or feels unsafe.&rdquo;</li>
+          <li><b>Show only the working limb.</b> The overlay draws the limb that is exercising, not a full skeleton, so the patient watches one thing.</li>
+          <li><b>Pulse on every counted rep.</b> The count is confirmed with a small pulse, so the patient knows a rep registered without reading numbers.</li>
+          <li><b>Seated arm exercises.</b> Not every patient can stand. Arm exercises such as the pendulum are designed for a seated position, and the engine counts full swings on the moving arm.</li>
+          <li><b>The patient can always finish without the camera.</b> Leaving or finishing is never blocked by tracking. Stepping out of view pauses rather than ends the set.</li>
+          <li><b>Telemetry without patient identity.</b> Usage signals carry no patient identity, and the app never shows degrees, scores or a diagnosis to the patient.</li>
+          <li><b>The therapist sets the arm range.</b> Targets belong to the clinician, not to a default.</li>
+          <li><b>Four-week trend for the therapist.</b> Check-ins roll up to a four-week view, so the visit starts from a trend and not from memory.</li>
         </ul>
         <h3 class="hp-h3">Counting honestly</h3>
         <p class="hp-text">A rep counter that over-counts is worse than none. A series of engine fixes, each with a failing test written first, taught the product to be careful:</p>
         <ul class="hp-cards">
-          <li><b>True angles.</b>Joint angles are measured in real image proportions, so the same movement reads the same in portrait and landscape.</li>
-          <li><b>The working side only.</b>Step-down and heel-slide read the working knee, not the average of both, so a small wobble on the other leg is not a rep.</li>
-          <li><b>Gaps and glitches.</b>A rep hidden by a tracking gap must be confirmed by two samples; single-frame spikes are ignored; a wobble is not a rep.</li>
-          <li><b>Honest words.</b>Every message says only what the camera did. Summaries say &ldquo;tracked&rdquo;, not &ldquo;recorded&rdquo; or &ldquo;filmed&rdquo;, because no video is kept.</li>
+          <li><b>True angles.</b> Joint angles are measured in real image proportions, so the same movement reads the same in portrait and landscape.</li>
+          <li><b>The working side only.</b> Step-down and heel-slide read the working knee, not the average of both, so a small wobble on the other leg is not a rep.</li>
+          <li><b>Gaps and glitches.</b> A rep hidden by a tracking gap must be confirmed by two samples; single-frame spikes are ignored; a wobble is not a rep.</li>
+          <li><b>Honest words.</b> Every message says only what the camera did. Summaries say &ldquo;tracked&rdquo;, not &ldquo;recorded&rdquo; or &ldquo;filmed&rdquo;, because no video is kept.</li>
         </ul>
         <div class="hp-grid hp-grid--2 hp-grid--phones">
           <figure class="case-image case-image--sm case-image--phone" role="button" tabindex="0">
@@ -309,13 +292,9 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
       <div class="hp-section__inner">
         <p class="hp-kicker">04 &middot; Patient home program</p>
         <h2 class="hp-h2">Today first. One exercise per page.</h2>
-        <figure class="case-image" style="margin:1.5rem 0 2rem"><img src="assets/mocks/halopt-mobile-trio.webp" alt="Three phones showing the HaloPT patient app" width="2400" height="1350" loading="lazy" decoding="async"></figure>
+        <figure class="case-image" role="button" tabindex="0" style="margin:1.5rem 0 2rem"><img src="assets/mocks/halopt-mobile-trio.webp" alt="Three phone screens from the HaloPT patient app showing today&rsquo;s program, a single exercise page and the post-visit check-in" width="2400" height="1350" loading="lazy" decoding="async"><p class="case-image__caption">Patient app overview: today&rsquo;s program, a single exercise and the check-in.</p></figure>
         <p class="hp-text">The patient app opens on what to do today, not on a menu. Each exercise gets its own page with an image and a short instruction, so a patient on a kitchen floor with one hand free can follow it. Weekly limits (&ldquo;No running. Sleep on your back.&rdquo;) sit at the top of the program, and avoid / do rules are shown as pictures. The day is marked by the camera or by hand, and the therapist can see which.</p>
-        <div class="hp-grid hp-grid--4 hp-grid--phones">
-          <figure class="case-image case-image--phone" role="button" tabindex="0">
-            <img src="assets/halopt/patient-program.webp" alt="Program screen listing today's exercises with Done and Couldn't buttons" width="390" height="844" loading="lazy" decoding="async">
-            <p class="case-image__caption">Program: today&rsquo;s set, the week&rsquo;s limits and each exercise with Done / Couldn&rsquo;t.</p>
-          </figure>
+        <div class="hp-grid hp-grid--3 hp-grid--phones">
           <figure class="case-image case-image--phone" role="button" tabindex="0">
             <img src="assets/halopt/patient-exercise.webp" alt="Exercise page for quad sets showing a photo of the starting position and a short instruction" width="390" height="844" loading="lazy" decoding="async">
             <p class="case-image__caption">One page per exercise: image, dose, a plain instruction, and a way out (&ldquo;Couldn&rsquo;t&rdquo;, &ldquo;Exit set&rdquo;).</p>
@@ -464,10 +443,10 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
 
         <h3 class="hp-h3">Notes, insurance and payments</h3>
         <ul class="hp-cards">
-          <li><b>SOAP notes.</b>The therapist dictates and the draft appears as Subjective, Objective, Assessment and Plan. Signing locks the note; later changes are dated addenda. The draft never adds clinical judgment the therapist did not state, and a failed first step still leaves a way to write by hand.</li>
-          <li><b>Insurance.</b>Coverage lives on the patient: payer, member ID, how many visits the plan pays and when proof is due. The desk shows plan status next to the visit, and eligibility checks are gated until the vendor agreement is confirmed.</li>
-          <li><b>Clinic payments.</b>Stripe Connect handles payments for clinics. Billing is shown only to the owner role and states plainly when something is not for sale yet.</li>
-          <li><b>Hardware.</b>An integration with Kinvent dynamometers brings strength measures into the record, with rules that stop a re-sync from unlinking participants.</li>
+          <li><b>SOAP notes.</b> The therapist dictates and the draft appears as Subjective, Objective, Assessment and Plan. Signing locks the note; later changes are dated addenda. The draft never adds clinical judgment the therapist did not state, and a failed first step still leaves a way to write by hand.</li>
+          <li><b>Insurance.</b> Coverage lives on the patient: payer, member ID, how many visits the plan pays and when proof is due. The desk shows plan status next to the visit, and eligibility checks are gated until the vendor agreement is confirmed.</li>
+          <li><b>Clinic payments.</b> Stripe Connect handles payments for clinics. Billing is shown only to the owner role and states plainly when something is not for sale yet.</li>
+          <li><b>Hardware.</b> An integration with Kinvent dynamometers brings strength measures into the record, with rules that stop a re-sync from unlinking participants.</li>
         </ul>
 
         <h3 class="hp-h3">Mapping every flow</h3>
@@ -488,11 +467,11 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <h2 class="hp-h2">Designing for people who must trust it with health data.</h2>
         <p class="hp-text">Compliance is a design material here, not a footer. I designed the screens and wrote much of the code behind these rules, with HIPAA in mind.</p>
         <ul class="hp-cards">
-          <li><b>Consent that expires.</b>Consent records carry an expiry. A caretaker whose consent was revoked cannot ask or read, and a test pins that rule.</li>
-          <li><b>Weekly access review.</b>A report for the Security Official reads the audit log: who opened which charts, off-hours use, refused requests, failed sign-ins. Patients are never named in it, and charts are counted, not listed.</li>
-          <li><b>No patient content in telemetry.</b>Emails and push messages are content-free, and Motion usage signals carry no patient identity.</li>
-          <li><b>A signed agreement for AI.</b>AI features, such as dictation and draft notes, are gated behind a business associate agreement.</li>
-          <li><b>Limits and logs.</b>Rate limits, security headers, and an append-only audit log where every request leaves a row.</li>
+          <li><b>Consent that expires.</b> Consent records carry an expiration date. A caregiver whose consent was revoked cannot ask or read, and a test pins that rule.</li>
+          <li><b>Weekly access review.</b> A report for the Security Official reads the audit log: who opened which charts, off-hours use, refused requests, failed sign-ins. Patients are never named in it, and charts are counted, not listed.</li>
+          <li><b>No patient content in telemetry.</b> Emails and push messages are content-free, and Motion usage signals carry no patient identity.</li>
+          <li><b>A signed agreement for AI.</b> AI features, such as dictation and draft notes, are gated behind a business associate agreement.</li>
+          <li><b>Limits and logs.</b> Rate limits, security headers, and an append-only audit log where every request leaves a row.</li>
         </ul>
       </div>
     </section>
@@ -502,14 +481,29 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
       <div class="hp-section__inner">
         <p class="hp-kicker">07 &middot; Building with AI</p>
         <h2 class="hp-h2">Design to code without handoff loss.</h2>
-        <p class="hp-text">I work with Claude Code and Codex every day. They are tools that I direct and check, not authors. The workflow is built so that a design decision survives all the way to the shipped screen.</p>
+        <p class="hp-text">I use Claude Code and Codex to implement designs, write tests and review changes. I direct the work and verify it in the build. The workflow is built so that a design decision survives all the way to the shipped screen.</p>
+<div class="metrics-row fade-in">
+      <div class="metric-card">
+        <div class="metric-card__value">~65%</div>
+        <div class="metric-card__label">of the repository's commits are mine (about 1,580), Aug&ndash;Dec 2026, in a monorepo shared with my partner</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-card__value">53+</div>
+        <div class="metric-card__label">of my pull requests merged after review</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-card__value">~586</div>
+        <div class="metric-card__label">test files across unit, route and integration suites (whole repository, not only mine)</div>
+      </div>
+    </div>
+        <p class="hp-note">Repository activity, Aug&ndash;Dec 2026. These counts describe implementation ownership; user outcomes have not yet been measured.</p>
         <ul class="hp-cards hp-cards--num">
-          <li><b>The contract comes first.</b>Tokens, components and screen specs live in the repository as plain files. An agent reads the same rules a human does, so it paints with <code>sage-deep</code> and not with a guessed hex.</li>
-          <li><b>Plans before code.</b>Each larger piece of work starts as a written plan with the goal, constraints and a test that should fail first. The Halo Motion fixes, for example, began as five failing tests that pinned the defects.</li>
-          <li><b>Tests as the check on speed.</b>The repository holds about 586 test files. An agent change that breaks a rule shows up in the suite, not in a patient&rsquo;s hands.</li>
-          <li><b>A second pair of eyes.</b>Pull requests go through review, and I use a second model to review the first model&rsquo;s work. Review findings become commits, such as &ldquo;close the review&rsquo;s bypasses&rdquo;.</li>
-          <li><b>Guardrails for agents.</b>CI blocks agents from deploying, changing access policy, or merging by hand, and no package code runs where a token can be minted. Agents propose; people publish.</li>
-          <li><b>Design verified in the build.</b>I capture the real app on devices and compare it with the design, and the repository keeps those captures as evidence.</li>
+          <li><b>The contract comes first.</b> Tokens, components and screen specs live in the repository as plain files. An agent reads the same rules a human does, so it paints with <code>sage-deep</code> and not with a guessed hex.</li>
+          <li><b>Plans before code.</b> Each larger piece of work starts as a written plan with the goal, constraints and a test that should fail first. The Halo Motion fixes, for example, began as five failing tests that pinned the defects.</li>
+          <li><b>Tests support review.</b> The repository contains about 586 test files across unit, route and integration suites. I use them alongside code review and checks on real devices.</li>
+          <li><b>A second pair of eyes.</b> Pull requests go through review, and I use a second model to review the first model&rsquo;s work. Review findings become commits, such as &ldquo;close the review&rsquo;s bypasses&rdquo;.</li>
+          <li><b>Guardrails for agents.</b> CI blocks agents from deploying, changing access policy, or merging by hand, and no package code runs where a token can be minted. Agents propose; people publish.</li>
+          <li><b>Design verified in the build.</b> I capture the real app on devices and compare it with the design, and the repository keeps those captures as evidence.</li>
         </ul>
       </div>
     </section>
@@ -517,16 +511,16 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
     <!-- 8. Figma -->
     <section class="hp-section section--alt hp-section--wide" id="figma">
       <div class="hp-section__inner">
-        <p class="hp-kicker">08 &middot; Figma</p>
+        <p class="hp-kicker">08 &middot; Clinic onboarding</p>
         <h2 class="hp-h2">Clinic onboarding: from email to first signed note.</h2>
         <p class="hp-text">One Figma file covers how a clinic owner gets into HaloPT. It started from a live test with my partner: every step of getting a clinic started depended on someone at HaloPT and on manual database work, the invitation email did not name the clinic, and the owner landed in an empty clinic with no guidance. The file documents how it works today, where it breaks, and a proposed six-step flow:</p>
         <ul class="hp-cards hp-cards--num">
-          <li><b>HaloPT sets up</b>An internal screen creates the clinic and its owner. No database script.</li>
-          <li><b>Invitation</b>An email that names the clinic and opens the right app.</li>
-          <li><b>First sign-in</b>Choose a password, accept the Terms and the BAA.</li>
-          <li><b>Guided setup</b>Three short steps: profile, clinic, how you work. What we already know is prefilled.</li>
-          <li><b>First use</b>Add a test patient, dictate a visit, sign the note. About five minutes.</li>
-          <li><b>Team and billing</b>Invite staff; connect a biller who is added with the owner always copied.</li>
+          <li><b>HaloPT sets up.</b> An internal screen creates the clinic and its owner. No database script.</li>
+          <li><b>Invitation.</b> An email that names the clinic and opens the right app.</li>
+          <li><b>First sign-in.</b> Choose a password, accept the Terms and the BAA.</li>
+          <li><b>Guided setup.</b> Three short steps: profile, clinic, how you work. What we already know is prefilled.</li>
+          <li><b>First use.</b> Add a test patient, dictate a visit, sign the note. About five minutes.</li>
+          <li><b>Team and billing.</b> Invite staff; connect a biller who is added with the owner always copied.</li>
         </ul>
         <p class="hp-text">The file has pages for the current production flow, the owner on phone and on desktop, the admin console, visual-QA captures of the live app, and the component sheet. Parts of the guided setup and the Team page shipped in December.</p>
         <div class="hp-grid hp-grid--1">
@@ -553,7 +547,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
     <a href="case-symplast.html" class="next-project">
       <div>
         <p class="next-project__label">Next case study</p>
-        <p class="next-project__title">Symplast: One source of truth for a healthcare product &rarr;</p>
+        <p class="next-project__title">Symplast: one design system for a healthcare product &rarr;</p>
       </div>
     </a>
     </article>
@@ -563,7 +557,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
   <!-- Footer -->
   <footer class="footer">
     <div class="footer__inner">
-      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a> &middot; <button class="spec-mode-btn" type="button" aria-pressed="false" title="Toggle spec mode (Shift+S)">spec mode</button></p>
+      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a></p>
       <ul class="footer__links">
         <li><a href="index.html#work" class="footer__link">Work</a></li>
         <li><a href="index.html#live" class="footer__link">Live Sites</a></li>
