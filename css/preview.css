@@ -198,6 +198,12 @@ a:focus-visible{outline:3px solid var(--acid-on-dark);outline-offset:4px;border-
 .career time{padding-top:.4rem;font-size:.68rem;letter-spacing:.04em;text-transform:none;color:var(--text-dark-2)}
 .career strong{display:block;font-size:1.35rem;font-weight:600;letter-spacing:-.02em}
 .career span{display:block;margin-top:.4rem;color:var(--text-dark);font-size:var(--t-small);line-height:1.6}
+.career .career__wins{margin-top:.9rem;display:grid;gap:.5rem;list-style:none}
+.career .career__wins li{display:block;position:relative;padding:0 0 0 1.1rem;border:0;color:var(--text-dark);font-size:.9375rem;line-height:1.6}
+.career .career__wins li::before{content:"";position:absolute;left:0;top:.75em;width:.5rem;height:2px;background:var(--acid)}
+.career .career__links{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem}
+.career__link{display:inline-flex;align-items:center;min-height:24px;font-size:.8125rem;color:var(--acid-on-dark);text-decoration:underline;text-underline-offset:3px}
+.career__link:hover,.career__link:focus-visible{color:var(--paper)}
 
 /* ── Writing ────────────────────────────────────────────────── */
 .writing{padding:0 max(16px,calc((100vw - var(--max))/2)) 16px;background:var(--ink)}
