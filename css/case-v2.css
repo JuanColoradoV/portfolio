@@ -306,3 +306,8 @@ html{scroll-padding-top:96px}
 .case-v2 .ul-table tbody th{width:42%;color:var(--case-ink);font-weight:640}
 .case-v2 .ul-table td{color:#4A4339}
 @media (max-width:640px){.case-v2 .ul-table tbody th{width:46%}}
+
+/* 2026-12-15: leadership deck strip on case-universal-login (2-column slide grid, lead slide spans both) */
+.case-v2 .case-image-grid--deck{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-v2 .case-image-grid--deck>.case-image--wide{grid-column:1/-1}
+@media(max-width:700px){.case-v2 .case-image-grid--deck{grid-template-columns:1fr}}
