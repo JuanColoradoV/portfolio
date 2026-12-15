@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
   <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=15">
+  <link rel="stylesheet" href="css/case-v2.css?v=17">
   <link rel="stylesheet" href="css/case-halopt.css?v=6">
   <script src="js/main.js?v=20261214" defer></script>
 </head>
@@ -67,7 +67,7 @@
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=12" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=13" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -82,7 +82,7 @@
         <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
         <p class="case-hero__company">HaloPT &middot; Aug 2026 &ndash; present &middot; In testing with real users</p>
         <h1 class="case-hero__title">A clinical design system, shipped as a real product</h1>
-        <p class="case-hero__subtitle">HaloPT is a personal project I build in my free time, as an equity partner. It is a physical-therapy platform for clinics and their patients. I made the product and design decisions and designed its design system, then built most of it, using Claude Code and Codex as tools to move faster: tokens, patient app, camera rep counting and the clinic desk.</p>
+        <p class="case-hero__subtitle">HaloPT is a personal project I build in my free time, as an equity partner. It is a physical-therapy platform for clinics and their patients. I made the product and design decisions and designed its design system, then built most of it: tokens, patient app, camera rep counting and the clinic desk.</p>
 
         <div class="case-meta">
           <div class="case-meta__item">
@@ -99,7 +99,7 @@
           </div>
           <div class="case-meta__item">
             <span class="case-meta__label">Tools</span>
-            <span class="case-meta__value">Figma, Pencil, Flutter, Next.js, Claude Code, Codex</span>
+            <span class="case-meta__value">Figma, Pencil, Flutter, Next.js</span>
           </div>
           <div class="case-meta__item">
             <span class="case-meta__label">Design system</span>
@@ -117,7 +117,7 @@
       <div class="case-tldr__inner">
         <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>Patients rarely do their home exercises correctly or consistently, clinics cannot see what happens between visits, and the admin around a visit (scheduling, notes, claims, payments) is spread across separate tools.</p></div>
         <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Designed Editorial Clinical, a token-based design system shared by web, Flutter and email. Then designed and built the patient home program, Halo Motion camera rep counting, and the clinic desk, with design and code kept in one loop.</p></div>
-        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Where it stands</span><p>In testing with real users. The user base is small, so there are no outcome metrics yet. What I can show is what shipped, how it was decided, and how it was built.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Where it stands</span><p>In testing with real users. The user base is small, so there are no outcome metrics yet; this page shows what shipped and how it was decided and built.</p></div>
       </div>
     </div>
 
@@ -458,13 +458,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         </ul>
 
         <h3 class="hp-h3">Mapping every flow</h3>
-        <p class="hp-text">To study the app screen by screen, I built a compiled copy, tapped every button one by one from a clean state, and kept the screen each tap opened. The result is a board of roughly 180 screens with arrows for what leads where, and a role map that shows which login lands where. It is written in Spanish.</p>
-        <div class="hp-grid hp-grid--1">
-          <figure class="case-image" role="button" tabindex="0">
-            <img src="assets/halopt/flow-entry-board.webp" alt="Flow board mapping how each person enters the app, from login to the therapist, desk, doctor, caregiver and patient homes, with errors and decisions marked" width="1600" height="788" loading="lazy" decoding="async">
-            <p class="case-image__caption">Flow board 1 (in Spanish): how each person enters and where each role lands. Color-coded: screens, errors, rules and decisions.</p>
-          </figure>
-        </div>
+        <p class="hp-text">To study the app screen by screen, I built a compiled copy, tapped every button one by one from a clean state, and kept the screen each tap opened. The result is a board of roughly 180 screens with arrows for what leads where, and a role map that shows which login lands where.</p>
       </div>
     </section>
 
@@ -504,7 +498,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <div class="metric-card__label">test files across unit, route and integration suites (whole repository, not only mine)</div>
       </div>
     </div>
-        <p class="hp-note">Repository activity, Aug&ndash;Dec 2026. These counts describe implementation ownership; user outcomes have not yet been measured.</p>
+        <p class="hp-note">Repository activity, Aug&ndash;Dec 2026. These counts describe implementation ownership.</p>
         <ul class="hp-cards hp-cards--num">
           <li><b>The contract comes first.</b> Tokens, components and screen specs live in the repository as plain files. An agent reads the same rules a human does, so it paints with <code>sage-deep</code> and not with a guessed hex.</li>
           <li><b>Plans before code.</b> Each larger piece of work starts as a written plan with the goal, constraints and a test that should fail first. The Halo Motion fixes, for example, began as five failing tests that pinned the defects.</li>
@@ -571,8 +565,8 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
     <section class="hp-section" id="reflection">
       <div class="hp-section__inner">
         <p class="hp-kicker">10 &middot; Reflection</p>
-        <h2 class="hp-h2">What this proves, and what it does not.</h2>
-        <p class="hp-text"><strong>Honest limits.</strong> HaloPT is in testing with real users, but the user base is small. I do not have retention, adherence or revenue numbers, and I will not invent them. Rep counting is a camera estimate, not a goniometer, and the product says so. Claim filing is not live. Dark mode and the white-label palette exist in the tokens but are not switched on. The mirroring of tokens between web and Flutter is still manual, with a checker and a list of recorded exceptions to keep it honest.</p>
+        <h2 class="hp-h2">Current limits, and what I would change.</h2>
+        <p class="hp-text"><strong>Current limits.</strong> Rep counting is a camera estimate, not a goniometer, and the product says so. Claim filing is not live. Dark mode and the white-label palette exist in the tokens but are not switched on. The mirroring of tokens between web and Flutter is still manual, with a checker and a list of recorded exceptions to keep it honest.</p>
         <p class="hp-text"><strong>What I would do differently.</strong> I would set up the adherence and four-week-trend measurements before the first pilot clinic, so the first real data is not a reconstruction. I would also generate the code tokens from the contract instead of mirroring them by hand.</p>
         <p class="hp-text"><strong>What is next.</strong> Measure what matters with real clinics (do patients finish more of the program, does the therapist see the trend), take the billing concepts through feedback to a shipped worklist, finish the guided clinic setup, and bring the camera checks to more exercises. The design system continues to be the part that makes each of these cheaper than the last.</p>
       </div>
@@ -602,6 +596,7 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <a class="footer__email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
         <a class="footer__social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="assets/brand/linkedin-mark.svg" alt="" width="24" height="24"></a>
         <a class="footer__social" href="https://behance.net/juancolorado" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on Behance"><img src="assets/brand/behance-mark.svg" alt="" width="28" height="24"></a>
+        <a class="footer__social" href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on GitHub"><img src="assets/brand/github-mark.svg" alt="" width="24" height="24"></a>
       </div>
     </div>
   </footer>

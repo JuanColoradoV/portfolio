@@ -42,7 +42,7 @@
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
   <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=15">
+  <link rel="stylesheet" href="css/case-v2.css?v=17">
   <script src="js/main.js?v=20261214" defer></script>
 </head>
 <body class="loading case-v2">
@@ -68,7 +68,7 @@
         <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
         <li><a href="index.html#experience" class="nav__link">Experience</a></li>
         <li><a href="index.html#contact" class="nav__link">Contact</a></li>
-        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=12" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=13" class="nav__link" target="_blank" rel="noopener noreferrer">Resume ↗</a></li>
         <li class="nav__indicator" aria-hidden="true"></li>
       </ul>
     </div>
@@ -104,7 +104,7 @@
       <div class="case-tldr__inner">
         <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>The shipped apps wore an older orange identity, new surfaces were being designed screen by screen, and what Figma defined had no shared code behind it.</p></div>
         <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Built a token-to-component pipeline with two brand modes, documented what it can and cannot claim on accessibility, and used it for sign-in, a migration wizard and AI note-taker explorations.</p></div>
-        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>25 React components, 1,172 icons and 1,219 Code Connect documents, with the packages published on Sep 14, 2026. The accessibility claim stayed scoped to what was measured.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>25 React components, 1,172 icons and 1,219 Code Connect documents, with the packages published on Sep 14, 2026.</p></div>
       </div>
     </div>
 
@@ -116,7 +116,7 @@
         <p class="case-section__text">Symplast is a practice-management and electronic health record platform for plastic surgery and med-spa practices. Its apps were built over years, and the identity customers saw in production was the older orange one. A new brand existed in Figma, along with new products that needed to look and behave like one system: a universal sign-in, AI features, and reworked admin workflows.</p>
         <p class="case-section__text">My title covered design and product ownership. In practice that meant three kinds of work: running UX and UI for those surfaces, deciding what to build and in what order for the design system, and writing the documentation that lets engineers and AI agents use it without asking me.</p>
         <p class="case-section__text">The system repository holds 499 commits between Jul 20 and Sep 25, 2026, and 449 of them are authored under my name. Engineers and an automated release bot contributed too, so the rest of this page is about decisions, not volume.</p>
-        <p class="case-section__text">Adoption was measured on the engineering side. Once the components existed in the system, engineers stopped rebuilding them screen by screen; in our CTO&rsquo;s assessment, implementation went from weeks to days. That is an attributed, qualitative signal, not a tracked metric.</p>
+        <p class="case-section__text">Adoption was measured on the engineering side. Once the components existed in the system, engineers stopped rebuilding them screen by screen; in our CTO&rsquo;s assessment, implementation went from weeks to days. This is an attributed signal, not a tracked metric.</p>
       </div>
     </div>
     <div class="case-section section--alt">
@@ -214,7 +214,7 @@
         <p class="case-section__text">The team framed Symplast&rsquo;s AI by who it serves: a surface for the patient and a surface for the clinic. My work sat on the clinic side, where an ambient note-taker lives inside the EHR note.</p>
         <p class="case-section__text">I started from evidence. A charting-workflow survey for clinicians drew 41 responses in August 2026, covering how they chart, when, and how they use the AI assistant. Then I walked one real session end to end: 16 screens from calendar to generated note, mapped as-is, with 11 friction points tied to the screen where each one happens. Typical ones were a template that was easy to miss, no clear sign that recording was still running, and session times shown in UTC.</p>
         <p class="case-section__text">Engineering had days, not months, so I scoped five quick wins, labeled A to E, and drew three options for each of B to E on top of the existing layout. A sixth, larger idea was parked on purpose. A QA pass found one high-severity item, link text at 2.66:1 contrast, and I fixed it on the board. Rules held for every option: the layout stays put, touch targets are at least 44 pt, recording is never shown by color alone, and the timer is not read out every second.</p>
-        <p class="case-section__text">In the review with product, QA and engineering, the order was agreed: the recording page first, the results page second, in pieces engineers could estimate, and shown to Client Success and a few clients before anyone builds. None of it has shipped, so this page makes no claim about impact.</p>
+        <p class="case-section__text">In the review with product, QA and engineering, the order was agreed: the recording page first, the results page second, in pieces engineers could estimate, and shown to Client Success and a few clients before anyone builds. None of it has shipped.</p>
       </div>
     </div>
     <div class="case-image-grid fade-in-stagger">
@@ -228,7 +228,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Other workflow and quality work.</h2>
-        <p class="case-section__text"><strong>Appointment requests.</strong> I worked on a redesign of the review screen for online appointment requests, so staff can compare what a patient submitted with the matching record before approving. It was in progress when my role ended, and I have no outcome to report.</p>
+        <p class="case-section__text"><strong>Appointment requests.</strong> I worked on a redesign of the review screen for online appointment requests, so staff can compare what a patient submitted with the matching record before approving. It was in progress when my role ended.</p>
         <p class="case-section__text"><strong>Item management.</strong> I mapped the as-is price-list and item flows, then drew a new-item form and table with the system&rsquo;s library components and a bulk-upload wizard concept, and traced what a change to an item affects downstream.</p>
         <p class="case-section__text"><strong>Liquid Glass audit.</strong> I audited the adoption of Apple&rsquo;s Liquid Glass in the mobile and Mac apps from eight screenshot composites: 25 findings, 6 High, 10 Medium and 9 Low. The main one was that solid color bars leave the glass nothing to float over. The audit is marked not signed off, and it covered static screens only.</p>
         <p class="case-section__text"><strong>SymFlow.</strong> I contributed to a proof of concept for a conversational assistant for practice staff: role-based access, a confirmation step before anything changes, and an audit panel that shows each tool call. It ran on mock data only.</p>
@@ -238,7 +238,7 @@
       <div class="case-section__inner">
         <h2 class="case-section__heading">Reflection.</h2>
         <p class="case-section__text">Coverage was the main gap. On Sep 23, only 6 of the 36 components in the Figma Components library had mapped code counterparts. The web package exported 25 React components, but that was a different inventory. I added a weekly Figma-to-code check; next time, I would prioritize component coverage and legacy-brand accessibility before further polish.</p>
-        <p class="case-section__text">I also would have asked for usage data sooner. Most of the evidence here shows the system is sound, not that it changed how fast teams ship, and I will not claim the second. My role ended in November 2026 when the company was acquired and restructured, so several threads, the AI explorations and the appointment redesign among them, ended unbuilt.</p>
+        <p class="case-section__text">I also would have asked for usage data sooner, to show how fast teams ship and not only that the system is sound. My role ended in November 2026 when the company was acquired and restructured, so several threads, the AI explorations and the appointment redesign among them, ended unbuilt.</p>
       </div>
     </div>
 
@@ -266,6 +266,7 @@
         <a class="footer__email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
         <a class="footer__social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="assets/brand/linkedin-mark.svg" alt="" width="24" height="24"></a>
         <a class="footer__social" href="https://behance.net/juancolorado" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on Behance"><img src="assets/brand/behance-mark.svg" alt="" width="28" height="24"></a>
+        <a class="footer__social" href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on GitHub"><img src="assets/brand/github-mark.svg" alt="" width="24" height="24"></a>
       </div>
     </div>
   </footer>

@@ -260,7 +260,7 @@ footer{padding:2rem var(--edge);display:flex;justify-content:space-between;align
   .career{padding-inline:1.25rem}.career li{grid-template-columns:1fr;gap:.4rem}
   .writing{padding-inline:10px}.writing-card{min-height:0;padding:3rem 1.25rem;gap:2.5rem;border-radius:var(--radius-md)}.writing-card h2{font-size:clamp(3.25rem,17vw,4.5rem)}
   .contact{border-radius:var(--radius-lg) var(--radius-lg) 0 0}.contact__brand{position:static;display:block;margin-bottom:3rem}.contact h2{font-size:clamp(3.25rem,16vw,5rem)}.contact>a{font-size:1rem;overflow-wrap:anywhere}
-  footer{display:grid;gap:1rem}.footer-actions{display:grid;grid-template-columns:1fr 1fr}.footer-email{grid-column:1/-1}.footer-social span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  footer{display:grid;gap:1rem}.footer-actions{display:grid;grid-template-columns:repeat(3,1fr)}.footer-email{grid-column:1/-1}.footer-social span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 }
 /* Under 480px the bar holds identity + Work, Contact and Resume. */
 @media(max-width:480px){.site-head nav a:nth-child(2){display:none}}
