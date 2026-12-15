@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs><style>
+    .k{font-size:10px;fill:#999;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+    .t{font-size:24px;font-weight:700;fill:#1A1A1A}
+    .h{font-size:14px;font-weight:700}
+    .s{font-size:13px;fill:#374151}
+    .m{font-size:12px;fill:#6B6B6B}
+  </style></defs>
+  <rect width="1200" height="560" rx="16" fill="#FAFAF8"/>
+  <rect width="1200" height="4" rx="2" fill="#1A1A1A"/>
+  <text x="48" y="44" class="k">Accessibility conformance page</text>
+  <text x="48" y="76" class="t">A claim and its scope travel together</text>
+  <text x="48" y="100" class="m">Redrawn for this page from the system's conformance document (status as of Sep 2026).</text>
+
+  <rect x="48" y="128" width="540" height="270" rx="12" fill="#fff" stroke="#BBF7D0"/>
+  <text x="68" y="158" class="h" style="fill:#15803D">What was tested</text>
+  <text x="68" y="188" class="s">axe-core on 64 stories across 11 components,</text>
+  <text x="68" y="206" class="s">New 2026 brand, default states: no violations found</text>
+  <text x="68" y="236" class="s">Keyboard traversal on 5 components</text>
+  <text x="68" y="266" class="s">Contrast calculated from emitted values:</text>
+  <text x="68" y="284" class="s">25 further color pairs in the QA pass</text>
+  <text x="68" y="314" class="s">Layout measured on 16 stories at 8 widths,</text>
+  <text x="68" y="332" class="s">320 to 1440 px: no horizontal overflow</text>
+
+  <rect x="612" y="128" width="540" height="270" rx="12" fill="#fff" stroke="#FECACA"/>
+  <text x="632" y="158" class="h" style="fill:#B91C1C">What it does not cover</text>
+  <text x="632" y="188" class="s">The Legacy brand (AA failures in 6 of 11 components)</text>
+  <text x="632" y="218" class="s">Screen-reader verification: no NVDA, JAWS or</text>
+  <text x="632" y="236" class="s">VoiceOver pass has been run</text>
+  <text x="632" y="266" class="s">Criteria axe cannot reach: non-text contrast,</text>
+  <text x="632" y="284" class="s">status messages, reflow, forced colors</text>
+  <text x="632" y="314" class="s">Hover, loading and error states beyond what</text>
+  <text x="632" y="332" class="s">a story renders; assemblies beyond sign-in</text>
+
+  <text x="48" y="436" class="k">Four blockers named in the page</text>
+  <rect x="48" y="450" width="264" height="84" rx="12" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <text x="64" y="476" class="h" style="fill:#15803D">Closed</text>
+  <text x="64" y="498" class="s">Silent failed sign-in:</text>
+  <text x="64" y="516" class="s">a live-region component</text>
+  <rect x="336" y="450" width="264" height="84" rx="12" fill="#FFFBEB" stroke="#FDE68A"/>
+  <text x="352" y="476" class="h" style="fill:#B45309">Accepted risk</text>
+  <text x="352" y="498" class="s">Legacy orange action color,</text>
+  <text x="352" y="516" class="s">2.66:1. Decided knowingly.</text>
+  <rect x="624" y="450" width="264" height="84" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="640" y="476" class="h" style="fill:#B91C1C">Open</text>
+  <text x="640" y="498" class="s">No border token clears 3:1;</text>
+  <text x="640" y="516" class="s">needs a token decision</text>
+  <rect x="912" y="450" width="240" height="84" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="928" y="476" class="h" style="fill:#B91C1C">Open</text>
+  <text x="928" y="498" class="s">Session-timeout warning:</text>
+  <text x="928" y="516" class="s">needs a component</text>
+</svg>

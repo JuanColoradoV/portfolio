@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">pd-design-team architecture</title>
+  <desc id="d">The pd-design-lead skill scopes a request, asks the user to confirm a plan, then routes work through specialist skills in order: research, architecture, flows, design, writing and visual in parallel, design system, mocks, then the pd-ux-qa quality gate and handoff. pd-design-system-ops runs as a side loop fed by gaps. Every skill sits on the pd-foundations shared contract.</desc>
+  <defs>
+    <style>
+      .lab { font-size: 10px; font-weight: 600; letter-spacing: 1px; fill: #68706B; text-transform: uppercase; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+      .ttl { font-size: 24px; font-weight: 700; fill: #101412; letter-spacing: -0.5px; }
+      .sub { font-size: 14px; fill: #68706B; }
+      .nm { font-size: 13px; font-weight: 650; fill: #101412; }
+      .ds { font-size: 10.5px; fill: #68706B; }
+      .ln { stroke: #101412; stroke-width: 1.5; fill: none; }
+      .box { fill: #FFFEFA; stroke: rgba(16,20,18,0.28); stroke-width: 1; }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#101412"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#315FD8"/></marker>
+  </defs>
+  <rect width="1200" height="640" rx="16" fill="#F3F1E9"/>
+  <rect width="1200" height="4" fill="#101412"/>
+
+  <text x="48" y="40" class="lab">Architecture</text>
+  <text x="48" y="72" class="ttl">One lead, specialists on a shared contract, one quality gate</text>
+
+  <!-- Lead -->
+  <rect x="48" y="100" width="300" height="76" rx="12" fill="#101412"/>
+  <text x="68" y="126" font-size="15" font-weight="700" fill="#F3F1E9">pd-design-lead</text>
+  <text x="68" y="146" font-size="11" fill="#B9C0BC">scope · session check · plan · route</text>
+  <text x="68" y="162" font-size="11" fill="#B9C0BC">keep INDEX.md · retro to LEARNINGS.md</text>
+
+  <!-- confirm -->
+  <path class="ln" d="M348 138 H420" marker-end="url(#a)"/>
+  <rect x="424" y="118" width="190" height="40" rx="20" fill="#B6D7C3" stroke="#101412" stroke-width="1"/>
+  <text x="519" y="143" text-anchor="middle" font-size="12" font-weight="650" fill="#101412">You confirm the plan</text>
+  <text x="640" y="136" class="ds">Nothing is routed until you agree.</text>
+  <text x="640" y="152" class="ds">The plan names who runs, what is skipped, and which checks can't run.</text>
+
+  <!-- routing bus -->
+  <text x="48" y="212" class="lab">Routes in order · each specialist reads input artifacts, writes one output artifact</text>
+  <path class="ln" d="M110 230 H1102"/>
+  <g class="ln">
+    <path d="M110 230 V250" marker-end="url(#a)"/><path d="M234 230 V250" marker-end="url(#a)"/><path d="M358 230 V250" marker-end="url(#a)"/><path d="M482 230 V250" marker-end="url(#a)"/><path d="M606 230 V250" marker-end="url(#a)"/><path d="M730 230 V250" marker-end="url(#a)"/><path d="M854 230 V250" marker-end="url(#a)"/><path d="M978 230 V250" marker-end="url(#a)"/><path d="M1102 230 V250" marker-end="url(#a)"/>
+  </g>
+  <path class="ln" d="M348 176 V230 H110" style="stroke-dasharray:3 3"/>
+
+  <!-- pipeline: columns x = 48 + i*124, w=124-16=108 -->
+  <g>
+    <rect class="box" x="56" y="254" width="108" height="84" rx="10"/><text x="110" y="288" text-anchor="middle" class="nm">research</text><text x="110" y="306" text-anchor="middle" class="ds">findings vs</text><text x="110" y="320" text-anchor="middle" class="ds">assumptions</text>
+    <rect class="box" x="180" y="254" width="108" height="84" rx="10"/><text x="234" y="288" text-anchor="middle" class="nm">architecture</text><text x="234" y="306" text-anchor="middle" class="ds">content model,</text><text x="234" y="320" text-anchor="middle" class="ds">navigation</text>
+    <rect class="box" x="304" y="254" width="108" height="84" rx="10"/><text x="358" y="288" text-anchor="middle" class="nm">flows</text><text x="358" y="306" text-anchor="middle" class="ds">task flows,</text><text x="358" y="320" text-anchor="middle" class="ds">state logic</text>
+    <rect class="box" x="428" y="254" width="108" height="84" rx="10"/><text x="482" y="288" text-anchor="middle" class="nm">ux-design</text><text x="482" y="306" text-anchor="middle" class="ds">screens, every</text><text x="482" y="320" text-anchor="middle" class="ds">state</text>
+    <rect class="box" x="552" y="254" width="108" height="38" rx="10"/><text x="606" y="278" text-anchor="middle" class="nm">ux-writing</text>
+    <rect class="box" x="552" y="300" width="108" height="38" rx="10"/><text x="606" y="324" text-anchor="middle" class="nm">visual-design</text>
+    <text x="606" y="351" text-anchor="middle" class="ds">run in parallel</text>
+    <rect class="box" x="676" y="254" width="108" height="84" rx="10"/><text x="730" y="288" text-anchor="middle" class="nm">design-system</text><text x="730" y="306" text-anchor="middle" class="ds">map to real</text><text x="730" y="320" text-anchor="middle" class="ds">parts, log gaps</text>
+    <rect class="box" x="800" y="254" width="108" height="84" rx="10"/><text x="854" y="288" text-anchor="middle" class="nm">mocks</text><text x="854" y="306" text-anchor="middle" class="ds">design tool</text><text x="854" y="320" text-anchor="middle" class="ds">or code</text>
+    <rect x="924" y="254" width="108" height="84" rx="10" fill="#4C7DFF" stroke="#101412" stroke-width="1.5"/><text x="978" y="284" text-anchor="middle" class="nm">ux-qa</text><text x="978" y="302" text-anchor="middle" font-size="10.5" font-weight="650" fill="#101412">QUALITY GATE</text><text x="978" y="320" text-anchor="middle" font-size="10.5" fill="#101412">sign-off status</text>
+    <rect class="box" x="1048" y="254" width="108" height="84" rx="10"/><text x="1102" y="288" text-anchor="middle" class="nm">handoff</text><text x="1102" y="306" text-anchor="middle" class="ds">specs, token to</text><text x="1102" y="320" text-anchor="middle" class="ds">code mapping</text>
+  </g>
+  <g stroke="#101412" stroke-width="1.5" fill="none">
+    <path d="M164 296 H178" marker-end="url(#a)"/><path d="M288 296 H302" marker-end="url(#a)"/><path d="M412 296 H426" marker-end="url(#a)"/><path d="M536 296 H550" marker-end="url(#a)"/><path d="M660 296 H674" marker-end="url(#a)"/><path d="M784 296 H798" marker-end="url(#a)"/><path d="M908 296 H922" marker-end="url(#a)"/><path d="M1032 296 H1046" marker-end="url(#a)"/>
+  </g>
+
+  <!-- QA loop back -->
+  <path d="M978 338 V388 H482 V344" fill="none" stroke="#315FD8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#b)"/>
+  <text x="730" y="382" text-anchor="middle" font-size="11" font-weight="600" fill="#315FD8">findings go back to the owning specialist; re-test the whole pillar the fix touched</text>
+
+  <!-- optional + ops -->
+  <rect x="48" y="404" width="560" height="64" rx="12" fill="none" stroke="#101412" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="66" y="426" class="nm">pd-design-system-ops · side loop</text>
+  <text x="66" y="445" class="ds">Gaps flagged by any specialist land in SYSTEM-BACKLOG.md; ops decides whether to grow the system.</text>
+  <text x="66" y="459" class="ds">Always on, not a pipeline step.</text>
+
+  <rect x="632" y="404" width="524" height="64" rx="12" fill="none" stroke="#101412" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="650" y="426" class="nm">As the request needs</text>
+  <text x="650" y="445" class="ds">pd-responsive · pd-prototyping · pd-metrics</text>
+  <text x="650" y="459" class="ds">The lead skips any stage the job doesn't need.</text>
+
+  <!-- foundations -->
+  <rect x="48" y="492" width="1108" height="100" rx="14" fill="#101412"/>
+  <text x="72" y="522" font-size="15" font-weight="700" fill="#F3F1E9">pd-foundations</text>
+  <text x="196" y="522" font-size="12" fill="#B6D7C3" style="font-family: 'JetBrains Mono', ui-monospace, monospace;">the shared contract every skill loads first</text>
+  <g font-size="11.5" fill="#E6E4DC">
+    <text x="72" y="552">PROJECT.md profile: tools, system, locale</text>
+    <text x="72" y="572">Bind to the live design system, never invent names</text>
+    <text x="440" y="552">Artifact header + INDEX.md, supersede don't overwrite</text>
+    <text x="440" y="572">Explain, then act; confirm anything hard to reverse</text>
+    <text x="840" y="552">WCAG 2.2 AA floor in every discipline</text>
+    <text x="840" y="572">Scope every claim to what was actually checked</text>
+  </g>
+  <text x="48" y="620" class="ds">Coordination happens through files in docs/design/, not a private agent channel, so any model or runtime that can read and write files can pick up the work.</text>
+</svg>

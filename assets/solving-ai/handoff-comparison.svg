@@ -16,7 +16,7 @@
 
   <text x="48" y="44" class="metric-label">DESIGN-TO-DEV HANDOFF</text>
   <text x="48" y="76" class="title">Handoff Workflow — Before &amp; After</text>
-  <text x="48" y="100" style="font-size: 14px; fill: #6B6B6B;">Design system standardization reduced handoff time by ~30%</text>
+  <text x="48" y="100" style="font-size: 14px; fill: #6B6B6B;">Design system standardization reduced handoff time by about a third</text>
 
   <!-- BEFORE -->
   <text x="48" y="146" style="font-size: 14px; font-weight: 700; fill: #DC2626;">BEFORE — Ad-hoc handoff process</text>
@@ -64,25 +64,25 @@
   <!-- After steps -->
   <rect x="72" y="340" width="160" height="60" rx="8" fill="#F0FDF4" stroke="#CCFBF1" stroke-width="1"/>
   <text x="82" y="364" class="step">Design with system</text>
-  <text x="82" y="382" class="time" fill="#0F766E">~1.5 days (reusable)</text>
+  <text x="82" y="382" class="time" fill="#0F766E">~2 days (reusable)</text>
 
   <line x1="232" y1="370" x2="260" y2="370" stroke="#CBD5E1" stroke-width="1.5" marker-end="url(#arr)"/>
 
   <rect x="264" y="340" width="160" height="60" rx="8" fill="#F0FDF4" stroke="#CCFBF1" stroke-width="1"/>
   <text x="274" y="364" class="step">Auto specs (Variables)</text>
-  <text x="274" y="382" class="time" fill="#0F766E">~0 days (automated)</text>
+  <text x="274" y="382" class="time" fill="#0F766E">~0.5 days (automated)</text>
 
   <line x1="424" y1="370" x2="452" y2="370" stroke="#CBD5E1" stroke-width="1.5" marker-end="url(#arr)"/>
 
   <rect x="456" y="340" width="160" height="60" rx="8" fill="#F0FDF4" stroke="#CCFBF1" stroke-width="1"/>
   <text x="466" y="364" class="step">Dev inspects tokens</text>
-  <text x="466" y="382" class="time" fill="#0F766E">~2 days (self-serve)</text>
+  <text x="466" y="382" class="time" fill="#0F766E">~2.5 days (self-serve)</text>
 
   <line x1="616" y1="370" x2="644" y2="370" stroke="#CBD5E1" stroke-width="1.5" marker-end="url(#arr)"/>
 
   <rect x="648" y="340" width="160" height="60" rx="8" fill="#F0FDF4" stroke="#CCFBF1" stroke-width="1"/>
   <text x="658" y="364" class="step">Minimal QA (system)</text>
-  <text x="658" y="382" class="time" fill="#0F766E">~0.5 days</text>
+  <text x="658" y="382" class="time" fill="#0F766E">~1 day</text>
 
   <line x1="808" y1="370" x2="840" y2="370" stroke="#CBD5E1" stroke-width="1.5" marker-end="url(#arr)"/>
 
@@ -92,6 +92,6 @@
 
   <!-- Savings callout -->
   <rect x="1000" y="340" width="130" height="60" rx="12" fill="#1A1A1A"/>
-  <text x="1020" y="366" style="font-size: 20px; font-weight: 700; fill: white;">~30%</text>
+  <text x="1020" y="366" style="font-size: 20px; font-weight: 700; fill: white;">~33%</text>
   <text x="1020" y="386" style="font-size: 11px; fill: #999;">time saved</text>
 </svg>

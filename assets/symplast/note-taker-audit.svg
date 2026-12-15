@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs><style>
+    .k{font-size:10px;fill:#999;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+    .t{font-size:24px;font-weight:700;fill:#1A1A1A}
+    .n{font-size:44px;font-weight:700;fill:#1A1A1A}
+    .h{font-size:14px;font-weight:700;fill:#1A1A1A}
+    .s{font-size:13px;fill:#6B6B6B}
+    .m{font-size:12px;fill:#6B6B6B}
+  </style>
+  <marker id="a" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#9CA3AF"/></marker></defs>
+  <rect width="1200" height="380" rx="16" fill="#FAFAF8"/>
+  <rect width="1200" height="4" rx="2" fill="#1A1A1A"/>
+  <text x="48" y="44" class="k">AI note-taker exploration</text>
+  <text x="48" y="76" class="t">From one walkthrough to five small, shippable fixes</text>
+  <text x="48" y="100" class="m">Redrawn for this page. No product screens shown.</text>
+
+  <rect x="48" y="130" width="250" height="150" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="68" y="190" class="n">16</text>
+  <text x="68" y="216" class="h">screens walked</text>
+  <text x="68" y="238" class="s">One end-to-end session, calendar</text>
+  <text x="68" y="256" class="s">to generated note, mapped as-is</text>
+  <line x1="298" y1="205" x2="346" y2="205" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="350" y="130" width="250" height="150" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="370" y="190" class="n">11</text>
+  <text x="370" y="216" class="h">friction points</text>
+  <text x="370" y="238" class="s">Each tied to the screen where</text>
+  <text x="370" y="256" class="s">it happens</text>
+  <line x1="600" y1="205" x2="648" y2="205" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="652" y="130" width="250" height="150" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="672" y="190" class="n">5</text>
+  <text x="672" y="216" class="h">quick wins, A to E</text>
+  <text x="672" y="238" class="s">Scoped to days of work; one</text>
+  <text x="672" y="256" class="s">larger idea parked on purpose</text>
+  <line x1="902" y1="205" x2="950" y2="205" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="954" y="130" width="198" height="150" rx="12" fill="#1A1A1A"/>
+  <text x="972" y="190" class="n" style="fill:#fff">3</text>
+  <text x="972" y="216" class="h" style="fill:#fff">options, B to E</text>
+  <text x="972" y="238" class="s" style="fill:#9CA3AF">Plus a QA pass on the</text>
+  <text x="972" y="256" class="s" style="fill:#9CA3AF">options before review</text>
+
+  <text x="48" y="326" class="s">Ground rules held for every option: the layout stays put; targets of at least 44 pt; recording state</text>
+  <text x="48" y="346" class="s">is never color alone; the timer is not read out every second; no wait-time promise until it is measured.</text>
+</svg>

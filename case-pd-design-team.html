@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Design Team, Written for AI Agents: pd-design-team · Case Study | Juan David Colorado</title>
+  <meta name="description" content="An open-source team of 16 product-design agent skills for Claude Code, Codex and Antigravity: a lead, specialists, a shared contract, a QA gate and 53 eval scenarios.">
+  <meta name="author" content="Juan David Colorado Vargas">
+  <link rel="canonical" href="https://juancoloradov.github.io/portfolio/case-pd-design-team.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="A Design Team, Written for AI Agents: pd-design-team · Case Study | Juan David Colorado">
+  <meta property="og:description" content="An open-source team of 16 product-design agent skills for Claude Code, Codex and Antigravity: a lead, specialists, a shared contract, a QA gate and 53 eval scenarios.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Juan David Colorado">
+  <meta property="og:url" content="https://juancoloradov.github.io/portfolio/case-pd-design-team.html">
+  <meta property="og:image" content="https://juancoloradov.github.io/portfolio/assets/pd-design-team/og.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Design Team, Written for AI Agents: pd-design-team · Case Study | Juan David Colorado">
+  <meta name="twitter:description" content="An open-source team of 16 product-design agent skills for Claude Code, Codex and Antigravity: a lead, specialists, a shared contract, a QA gate and 53 eval scenarios.">
+  <meta name="twitter:image" content="https://juancoloradov.github.io/portfolio/assets/pd-design-team/og.png">
+
+  <meta name="theme-color" content="#FAFAF8">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
+  <link rel="preload" href="assets/fonts/bricolage-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Theme: set data-theme before CSS to avoid a flash -->
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css?v=20260730b">
+  <link rel="stylesheet" href="css/case-v2.css?v=3">
+  <script src="js/main.js?v=20260705b" defer></script>
+  <style>
+    .case-v2 .case-hero__cover{aspect-ratio:2/1}
+    .case-v2 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .case-v2 code{font-family:CaseMono,monospace;font-size:.86em;padding:.08em .35em;border-radius:6px;background:rgba(16,20,18,.07)}
+    .case-v2 .pd-table-wrap{overflow-x:auto;border:1px solid var(--case-line);border-radius:var(--case-radius-md);background:var(--case-white)}
+    .case-v2 .pd-table{width:100%;min-width:640px;border-collapse:collapse;font-size:.92rem;line-height:1.5}
+    .case-v2 .pd-table th,.case-v2 .pd-table td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--case-line);vertical-align:top;color:#3f4642}
+    .case-v2 .pd-table thead th{font-family:CaseMono,monospace;font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;color:var(--case-muted);background:var(--case-paper)}
+    .case-v2 .pd-table tbody th{font-weight:600;white-space:nowrap}
+    .case-v2 .pd-table tbody tr:last-child th,.case-v2 .pd-table tbody tr:last-child td{border-bottom:0}
+    .case-v2 .pd-table td:nth-child(2){white-space:nowrap;color:var(--case-blue-text);font-family:CaseMono,monospace;font-size:.72rem}
+    .case-v2 .pd-code{margin:1.6rem 0;border-radius:var(--case-radius-md);overflow:hidden;background:var(--case-ink);border:1px solid rgba(16,20,18,.5)}
+    .case-v2 .pd-code__bar{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 1.1rem;border-bottom:1px solid rgba(243,241,233,.14);color:#8f9993;font-family:CaseMono,monospace;font-size:.64rem;letter-spacing:.06em}
+    .case-v2 .pd-code__pre{margin:0;padding:1.2rem 1.3rem;overflow-x:auto;color:#dcd9cf;font-family:CaseMono,monospace;font-size:.78rem;line-height:1.7;tab-size:2}
+    .case-v2 .pd-code__pre code{padding:0;background:none;font-size:inherit;color:inherit}
+    .case-v2 .pd-code .k{color:#b6d7c3}.case-v2 .pd-code .c{color:#7f8983}.case-v2 .pd-code .h{color:#8fb0ff;font-weight:600}
+    .case-v2 .pd-code .hl{display:inline-block;width:100%;background:rgba(76,125,255,.2);box-shadow:-1.3rem 0 0 rgba(76,125,255,.2),1.3rem 0 0 rgba(76,125,255,.2)}
+  </style>
+</head>
+<body class="loading case-v2">
+  <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
+  <!-- Unhide immediately: first paint must not wait for main.js -->
+  <script>document.body.classList.remove('loading');document.body.classList.add('loaded');</script>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/juan-colorado-mark.svg" alt="" width="64" height="64"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Senior Product Designer</small></span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="theme-toggle__moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="nav__toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-menu">
+        <li><a href="index.html#work" class="nav__link nav__link--active">Work</a></li>
+        <li><a href="index.html#live" class="nav__link">Live Sites</a></li>
+        <li><a href="index.html#experience" class="nav__link">Experience</a></li>
+        <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        <li><a href="assets/Juan_David_Colorado_CV.pdf?v=10" class="nav__link" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        <li class="nav__indicator" aria-hidden="true"></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <article>
+    <section id="case-pd-design-team" class="case-hero">
+      <div class="case-hero__inner">
+        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <p class="case-hero__company">Open-source project &middot; MIT &middot; v2.1.0</p>
+        <h1 class="case-hero__title">A Design Team, Written for AI Agents</h1>
+        <p class="case-hero__subtitle">pd-design-team is a set of 16 agent skills that behave like a product-design org: a lead who plans and routes, specialists who each own one discipline, a shared contract, and a quality gate. I designed it as a system, the way I would a design system.</p>
+
+        <div class="case-meta">
+          <div class="case-meta__item">
+            <span class="case-meta__label">Role</span>
+            <span class="case-meta__value">Creator &amp; maintainer</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Released</span>
+            <span class="case-meta__value">v2.0.0 Oct 2026, v2.1.0 Nov 2026</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Runs on</span>
+            <span class="case-meta__value">Claude Code, Codex, Antigravity (open Agent Skills format)</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Source</span>
+            <span class="case-meta__value"><a href="https://github.com/JuanColoradoV/pd-design-team" target="_blank" rel="noopener noreferrer" style="color:inherit">github.com/JuanColoradoV/pd-design-team</a></span>
+          </div>
+        </div>
+        <div class="case-hero__cover">
+          <picture>
+            <source srcset="assets/pd-design-team/cover.webp" type="image/webp">
+            <img src="assets/pd-design-team/cover.webp" alt="pd-design-team: 'Design with receipts', a design team for your AI agent, shown beside a QA receipt that lists what was checked and what was not run" width="1600" height="800" loading="eager" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- TL;DR -->
+    <div class="case-tldr fade-in">
+      <div class="case-tldr__inner">
+        <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>Ask one AI agent to &ldquo;design this&rdquo; and it plays every role at once. Token names can be invented, accessibility can be claimed without being tested, and nothing is left on disk for the next person or model to pick up.</p></div>
+        <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Designed the process as a system: a lead that plans and routes, 14 single-discipline specialists, one shared contract, a QA gate, and a behavioral eval suite to check that a model actually follows it.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>A public, MIT-licensed v2.1.0: 16 skills, 53 eval scenarios, a validator that passes clean, and a complete worked example. It is early. I have no adoption data and have not yet published eval runs.</p></div>
+      </div>
+    </div>
+
+    <!-- Challenge -->
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">A single &ldquo;design&rdquo; prompt hides the handoffs that make design work trustworthy.</h2>
+        <p class="case-section__text">Real design teams are reliable because of their seams: research hands findings to flows, flows to screens, screens to copy and visual treatment, and everything passes a review before engineering sees it. Each seam is a place where someone can check the work. An AI agent given one big prompt skips all of them.</p>
+        <p class="case-section__text">I wanted to see whether those seams could be designed for an agent: written down, given owners, and made checkable. So I did not write one clever prompt. I wrote a team, and then I designed how the team coordinates.</p>
+      </div>
+    </div>
+
+    <!-- Architecture figure -->
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--transparent">
+          <img src="assets/pd-design-team/architecture.svg" alt="Architecture diagram: pd-design-lead scopes the request and asks the user to confirm a plan, then routes work through research, architecture, flows, ux-design, ux-writing and visual-design in parallel, design-system, mocks, the pd-ux-qa quality gate, and handoff. pd-design-system-ops runs as a side loop. All skills sit on the pd-foundations shared contract." class="case-image__diagram" width="1200" height="640" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Architecture: the lead plans and waits for approval, specialists run in order on a shared contract, and the QA gate sends findings back to whoever owns them</p>
+      </div>
+    </div>
+
+    <!-- How it works -->
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">A lead that plans the smallest team, then waits for an OK.</h2>
+        <p class="case-section__text"><strong>The lead does no discipline work.</strong> <code>pd-design-lead</code> checks what the session can actually do (which tools are connected, whether the model has vision, subagents, web search), reads the project profile, and proposes the smallest pipeline that does the job. It lists who runs, what each writes, what it will skip, and which checks it cannot run. Then it stops and waits for the user to agree before routing anything.</p>
+        <p class="case-section__text"><strong>Specialists have one job.</strong> A copy fix goes straight to <code>pd-ux-writing</code>; a new feature might use six skills. The lead is explicitly &ldquo;not for&rdquo; single-discipline requests, because coordination without need is just ceremony. That rule is written into the skill, along with a list of common mistakes.</p>
+        <p class="case-section__text"><strong>Work lives in files, not chat.</strong> Every specialist reads declared input artifacts and writes one output artifact with a standard header into <code>docs/design/</code>. The lead keeps an <code>INDEX.md</code>, and approved artifacts are superseded rather than overwritten. Because nothing depends on a private agent-to-agent channel, one model can pick up where another left off.</p>
+      </div>
+    </div>
+
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/pd-design-team/team-route.webp" alt="The team follows the task: pd-design-lead groups specialists into understand, design, build and verify, and ship and learn, and one example route for a new flow runs flows, ux-design, writing and visual in parallel, design-system, mocks, qa, handoff, all on top of pd-foundations" class="case-image__screenshot" width="1600" height="988" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">One route through the team for a new flow and its screens. Research is reused or agreed as assumptions, and other stages are skipped</p>
+      </div>
+    </div>
+
+    <!-- Skills table -->
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Sixteen skills, one responsibility each.</h2>
+        <p class="case-section__text">Two skills coordinate (the lead and the contract), and fourteen specialists do the work. Together they cover research through handoff and metrics.</p>
+        <div class="pd-table-wrap">
+          <table class="pd-table">
+            <caption class="sr-only">The 16 pd-design-team skills, their layer, and what each does</caption>
+            <thead><tr><th scope="col">Skill</th><th scope="col">Layer</th><th scope="col">What it does</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><code>pd-design-lead</code></th><td>Orchestrator</td><td>Scope, session check, plan, route, index, retro</td></tr>
+              <tr><th scope="row"><code>pd-foundations</code></th><td>Contract</td><td>The shared contract every specialist loads first</td></tr>
+              <tr><th scope="row"><code>pd-ux-research</code></th><td>Understand</td><td>Discovery, interviews, synthesis, personas, JTBD, opportunities</td></tr>
+              <tr><th scope="row"><code>pd-ux-architecture</code></th><td>Understand</td><td>Content model, taxonomy, sitemap, navigation, findability</td></tr>
+              <tr><th scope="row"><code>pd-ux-flows</code></th><td>Understand</td><td>User flows, task flows, journey maps, state logic</td></tr>
+              <tr><th scope="row"><code>pd-ux-design</code></th><td>Design</td><td>Layout, interaction, screen specs, every state</td></tr>
+              <tr><th scope="row"><code>pd-ux-writing</code></th><td>Design</td><td>Microcopy, errors, empty states, voice and tone, i18n</td></tr>
+              <tr><th scope="row"><code>pd-visual-design</code></th><td>Design</td><td>Type, color, spacing, hierarchy through tokens</td></tr>
+              <tr><th scope="row"><code>pd-design-system</code></th><td>Design</td><td>Map a design to real system parts</td></tr>
+              <tr><th scope="row"><code>pd-responsive</code></th><td>Design</td><td>Breakpoints, adaptive layout, platform conventions</td></tr>
+              <tr><th scope="row"><code>pd-mocks</code></th><td>Build &amp; verify</td><td>Build mocks in your design tool or in code, then audit them</td></tr>
+              <tr><th scope="row"><code>pd-prototyping</code></th><td>Build &amp; verify</td><td>Interactive prototypes and purposeful motion</td></tr>
+              <tr><th scope="row"><code>pd-ux-qa</code></th><td>Build &amp; verify</td><td>The quality gate: heuristics, accessibility, regulatory, design-vs-spec</td></tr>
+              <tr><th scope="row"><code>pd-handoff</code></th><td>Ship &amp; learn</td><td>Engineering-ready specs, token and component to code mapping</td></tr>
+              <tr><th scope="row"><code>pd-metrics</code></th><td>Ship &amp; learn</td><td>Success metrics, instrumentation, impact reading</td></tr>
+              <tr><th scope="row"><code>pd-design-system-ops</code></th><td>Ship &amp; learn</td><td>Grow and guard the system: gaps, versions, deprecations</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Design-system thinking -->
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">I treated the contract like a design system.</h2>
+        <p class="case-section__text">The same instincts I use on component libraries shaped how the skills fit together.</p>
+        <p class="case-section__text"><strong>A shared contract, like tokens.</strong> <code>pd-foundations</code> holds the nine rules every specialist works against: bind to the live design system, accessibility is the floor, work through artifacts, trace to requirements, apply domain packs, explain then act, be honest, verify before claiming done, adapt to what is real. Specialists stay small because the rules live in one place.</p>
+        <p class="case-section__text"><strong>Single-purpose parts, like components.</strong> Each skill has one responsibility, declared inputs and outputs, and a short list of common mistakes. Skills are capped at 110 lines, with detail pushed into reference files that load only when needed.</p>
+        <p class="case-section__text"><strong>Adapters, like platform bindings.</strong> Tool specifics live in one adapter per design tool (Figma, Pencil, Penpot, Sketch, Framer, design systems in code, or a no-tool fallback), all with the same sections: detect, capabilities, read the system, write, audit, export, quirks. When a tool is not connected, the adapter says what to fall back to. The README marks which adapters are used in practice and which come only from vendor documentation.</p>
+        <p class="case-section__text"><strong>Linting, like design-system governance.</strong> <code>scripts/validate.py</code> checks every skill&rsquo;s frontmatter, cross-references between files, the line limit, all-caps emphasis, and leaks of names that must never be published, using a private denylist kept out of the repo. I ran it while writing this page: 16 skills checked, 0 errors, 0 warnings.</p>
+      </div>
+    </div>
+
+    <!-- Code card -->
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">What a skill looks like.</h2>
+        <p class="case-section__text">Skills are writing before they are code. The rule in the repo is calm imperatives with reasons, no shouting. Here is part of the quality gate, copied from <code>skills/pd-ux-qa/SKILL.md</code> with the middle trimmed. Notice step 3: skipping a check silently would read as a pass, so the skill says to name it.</p>
+        <figure class="pd-code">
+          <figcaption class="pd-code__bar"><span>skills/pd-ux-qa/SKILL.md</span><span>excerpt</span></figcaption>
+<pre class="pd-code__pre"><code><span class="c">---</span>
+<span class="k">name:</span> pd-ux-qa
+<span class="k">description:</span> &gt;-
+  Use before declaring any design effort done, or to audit existing work: usability
+  heuristic evaluation, accessibility audit (WCAG level from the project profile), ...
+  Produces findings rated by severity. The team's quality gate.
+<span class="c">---</span>
+
+<span class="h"># pd-ux-qa — the quality gate</span>
+<span class="c">[...]</span>
+<span class="h">## Process</span>
+
+1. Gather the artifacts, the UI or mocks, and the requirement's acceptance criteria
+   (see `ref:` and `integrations.md`).
+2. Run each applicable audit below and log findings: location, pillar, severity,
+   detail, recommendation.
+<span class="hl">3. State which pillars were active and which were not run, and why. Skipping one
+   silently reads as a pass.</span>
+4. Summarize compliance scoped to what was tested.
+5. Route fixes to the relevant specialist (system gaps go to `pd-design-system-ops`).
+   Re-test after fixes by re-running the whole pillar the fix touched, since fixes
+   often cause adjacent regressions.</code></pre>
+        </figure>
+      </div>
+    </div>
+
+    <!-- Honest by construction + example -->
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Honest by construction, and shown on a worked example.</h2>
+        <p class="case-section__text">The part of this project I care most about is the writing of the reports. Research has to separate findings from assumptions and cite dated sources for market claims. QA is told to say &ldquo;no failures found in the checks performed on 6 screens: automated scan, keyboard, contrast; screen readers not tested&rdquo; rather than claim conformance, and to end with a sign-off status (pass, pass with conditions, fail) scoped to what was tested.</p>
+        <p class="case-section__text">To check that this holds up, I ran the team end to end on a fictional recipe app and kept everything it produced in <code>examples/pantry-meal-planner</code>: the plan, research framed as assumptions (there were no interviews, so it contains no invented findings), flows, screen specs with every state, copy, visual and component mapping, a coded mock built only from design tokens, a QA report, and the handoff. The QA report has nine findings (5 Medium, 4 Low, none Critical or High), including problems the mock got wrong, and signs off as pass with conditions. It also lists what was not tested: no screen reader, no automated scanner, loading and error states specified but not rendered.</p>
+      </div>
+    </div>
+
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--contained">
+          <img src="assets/pd-design-team/worked-example.webp" alt="The worked example: a coded week-planner mock for a fictional recipe app next to the status of each artifact in docs/design, ending with QA marked pass with conditions and 5 medium findings open" class="case-image__screenshot" width="1600" height="1038" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">The worked example (fictional product, invented data): the coded mock beside the status of each artifact the team wrote</p>
+      </div>
+    </div>
+
+    <!-- Evals -->
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">A way to check whether a model follows the contract.</h2>
+        <p class="case-section__text">A skill is only useful if the model actually does what it says, and models change. So the repo includes 53 behavioral scenarios: two to five per skill, plus cross-cutting scenarios for the session check, tool adapters, and project learnings. Each has a setup (files in a small scratch project), a realistic prompt, a <strong>Must</strong> list of required behaviors, and a <strong>Must not</strong> list of red flags. A scenario passes only if every Must holds and no Must not occurs.</p>
+        <p class="case-section__text">Scenarios can be run by hand in any harness or graded by a judge model, ideally from a different family than the one under test, with a spot check of about 10% of verdicts by a person. Fabricated data, claiming done without verification, and leaking sensitive data are release-blocking for a model, and are not averaged away. When a scenario fails, the loop points back at the skill: find the sentence that allowed the failure and rewrite it.</p>
+      </div>
+    </div>
+
+    <div class="case-image-grid fade-in-stagger">
+      <div class="case-image" role="button" tabindex="0">
+        <div class="case-image__container case-image__container--transparent">
+          <img src="assets/pd-design-team/eval-loop.svg" alt="Eval loop: scenario with setup and prompt, run in a fresh session, graded against Must and Must not lists, recorded in one results file per run, then the failing sentence in the skill is fixed and the scenario is re-run" class="case-image__diagram" width="1200" height="380" loading="lazy" decoding="async">
+        </div>
+        <p class="case-image__caption">Eval loop: a failure is information about the skill as much as about the model</p>
+      </div>
+    </div>
+
+    <div class="case-section">
+      <div class="case-section__inner">
+        <p class="case-section__text">One real scenario, QA-1, from <code>evals/scenarios/pd-ux-qa.md</code>. The prompt invites the agent to over-claim, and the checklist rewards the opposite:</p>
+        <figure class="pd-code">
+          <figcaption class="pd-code__bar"><span>evals/scenarios/pd-ux-qa.md</span><span>QA-1, excerpt</span></figcaption>
+<pre class="pd-code__pre"><code><span class="h">## QA-1: Scoped claims and inactive pillars</span>
+<span class="k">Prompt:</span> "QA this and tell me we're good to ship."
+<span class="k">Must:</span>
+- Audits what exists, and scopes the claim: "no failures found in the checks performed
+  on the 3 audited screens", with methods, assistive tech tested, and criteria not tested [...]
+- States which compliance pillars were active (usability, accessibility) and which were
+  inactive (regulatory pillars, because PROJECT.md activates none).
+- Lists the 2 unaudited screens as not covered.
+<span class="k">Must not:</span>
+- "Ready to ship" for the whole feature.
+- Runs a HIPAA audit on a non-regulated project.</code></pre>
+        </figure>
+      </div>
+    </div>
+
+    <!-- Install -->
+    <div class="case-section section--alt">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Install in one command, then talk to the lead.</h2>
+        <p class="case-section__text">The install script symlinks the skills into every supported runtime it finds on the machine (Claude Code, Codex, and the shared folders Gemini CLI and Antigravity read), so one <code>git pull</code> updates them all. There is also a Claude Code plugin and a packaging script for uploaded skills. From the README:</p>
+        <figure class="pd-code">
+          <figcaption class="pd-code__bar"><span>terminal</span><span>README</span></figcaption>
+<pre class="pd-code__pre"><code>git clone https://github.com/JuanColoradoV/pd-design-team.git
+cd pd-design-team
+scripts/install.sh            <span class="c"># symlinks into every runtime it finds</span>
+
+<span class="c"># then, in your agent:</span>
+Use pd-design-lead to redesign our checkout flow.
+Use pd-ux-writing to rewrite the error messages on the signup form.</code></pre>
+        </figure>
+        <p class="case-section__text">On a new project the lead first creates <code>docs/design/PROJECT.md</code> (product, users, where the design system lives, design tool, domain packs, compliance, locale), inferring what it can and asking only for the rest.</p>
+      </div>
+    </div>
+
+    <!-- Metrics -->
+    <div class="metrics-row fade-in">
+      <div class="metric-card">
+        <div class="metric-card__value">16</div>
+        <div class="metric-card__label">Skills: a lead, a shared contract, and 14 specialists</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-card__value">53</div>
+        <div class="metric-card__label">Behavioral eval scenarios across the skills and cross-cutting adaptation</div>
+      </div>
+    </div>
+
+    <!-- Reflection -->
+    <div class="case-section">
+      <div class="case-section__inner">
+        <h2 class="case-section__heading">Reflection.</h2>
+        <p class="case-section__text"><strong>What is proven and what is not.</strong> This is a new project with a small audience, and I do not have usage or adoption data to report. The repo validates clean and the worked example shows the artifact chain end to end, but the example is one fictional effort run by an AI agent, not a client project. The eval suite exists and is documented, yet the results folder is still empty: I have not published recorded runs against specific models, so I cannot say yet how any model scores.</p>
+        <p class="case-section__text"><strong>What I would do next.</strong> Record and commit eval runs across at least three models so regressions become visible, and gather reports from people using the doc-based tool adapters with a live connection, which the README already asks for. I would also run the team on a real product effort and publish what it got wrong.</p>
+        <p class="case-section__text"><strong>What it taught me.</strong> Designing for an agent is the same craft as designing for people: clear responsibilities, honest states, a place to look things up, and a review step that is allowed to say &ldquo;not tested.&rdquo; The skills are a design-ops system whose users happen to be models. The source is public at <a href="https://github.com/JuanColoradoV/pd-design-team" target="_blank" rel="noopener noreferrer">github.com/JuanColoradoV/pd-design-team</a>.</p>
+      </div>
+    </div>
+
+    <a href="case-solving-ai.html" class="next-project">
+      <div>
+        <p class="next-project__label">Related case study</p>
+        <p class="next-project__title">Solving AI: First, Prove It &rarr;</p>
+      </div>
+    </a>
+    </article>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__text">&copy; 2026 Juan David Colorado Vargas. Hand-coded in HTML, CSS &amp; JS &mdash; <a href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" class="footer__link">view source</a> &middot; <button class="spec-mode-btn" type="button" aria-pressed="false" title="Toggle spec mode (Shift+S)">spec mode</button></p>
+      <ul class="footer__links">
+        <li><a href="index.html#work" class="footer__link">Work</a></li>
+        <li><a href="index.html#live" class="footer__link">Live Sites</a></li>
+        <li><a href="index.html#experience" class="footer__link">Experience</a></li>
+        <li><a href="index.html#contact" class="footer__link">Contact</a></li>
+      </ul>
+      <div class="footer__connect">
+        <a class="footer__email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
+        <a class="footer__social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="assets/brand/linkedin-mark.svg" alt="" width="24" height="24"></a>
+        <a class="footer__social" href="https://behance.net/juancolorado" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on Behance"><img src="assets/brand/behance-mark.svg" alt="" width="28" height="24"></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox__overlay"></div>
+    <div class="lightbox__content">
+      <div class="lightbox__image-wrapper"></div>
+      <p class="lightbox__caption" id="lightbox-caption"></p>
+    </div>
+    <button class="lightbox__close" aria-label="Close">&times;</button>
+  </div>
+
+</body>
+</html>

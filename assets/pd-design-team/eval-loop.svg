@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Eval loop</title>
+  <desc id="d">A scenario with setup, prompt, must and must-not lists runs in a fresh session in a scratch project. The transcript and files are graded by hand or by a judge model. Failures lead back to the sentence in the skill that failed, which is fixed, and the scenario is run again.</desc>
+  <defs>
+    <style>
+      .lab { font-size: 10px; font-weight: 600; letter-spacing: 1px; fill: #68706B; text-transform: uppercase; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+      .ttl { font-size: 24px; font-weight: 700; fill: #101412; letter-spacing: -0.5px; }
+      .nm { font-size: 13px; font-weight: 650; fill: #101412; }
+      .ds { font-size: 10.5px; fill: #68706B; }
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#101412"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#315FD8"/></marker>
+  </defs>
+  <rect width="1200" height="380" rx="16" fill="#F3F1E9"/>
+  <rect width="1200" height="4" fill="#101412"/>
+  <text x="48" y="40" class="lab">Evals</text>
+  <text x="48" y="72" class="ttl">A scenario is a contract check, not a unit test</text>
+
+  <g fill="#FFFEFA" stroke="rgba(16,20,18,0.28)">
+    <rect x="48" y="112" width="200" height="120" rx="12"/><rect x="292" y="112" width="200" height="120" rx="12"/><rect x="536" y="112" width="200" height="120" rx="12"/><rect x="780" y="112" width="200" height="120" rx="12"/>
+  </g>
+  <rect x="1024" y="112" width="128" height="120" rx="12" fill="#101412"/>
+
+  <text x="64" y="140" class="lab">1 · Scenario</text>
+  <text x="64" y="164" class="nm">Setup + prompt</text>
+  <text x="64" y="184" class="ds">Files in a small scratch</text><text x="64" y="198" class="ds">project and a realistic</text><text x="64" y="212" class="ds">request, fictional product</text>
+
+  <text x="308" y="140" class="lab">2 · Run</text>
+  <text x="308" y="164" class="nm">Fresh session</text>
+  <text x="308" y="184" class="ds">Skills installed, prompt</text><text x="308" y="198" class="ds">pasted verbatim, no hint</text><text x="308" y="212" class="ds">at the skill name</text>
+
+  <text x="552" y="140" class="lab">3 · Grade</text>
+  <text x="552" y="164" class="nm">Must / Must not</text>
+  <text x="552" y="184" class="ds">By hand or a judge model,</text><text x="552" y="198" class="ds">ideally another family;</text><text x="552" y="212" class="ds">"unclear" counts as fail</text>
+
+  <text x="796" y="140" class="lab">4 · Record</text>
+  <text x="796" y="164" class="nm">One file per run</text>
+  <text x="796" y="184" class="ds">results/model-runtime-</text><text x="796" y="198" class="ds">date.md: pass or fail per</text><text x="796" y="212" class="ds">id, note per failure</text>
+
+  <text x="1040" y="140" font-size="10" font-weight="600" letter-spacing="1" fill="#B6D7C3" style="font-family: 'JetBrains Mono', ui-monospace, monospace;">5 · FIX</text>
+  <text x="1040" y="164" font-size="13" font-weight="650" fill="#F3F1E9">The skill</text>
+  <text x="1040" y="184" font-size="10.5" fill="#B9C0BC">Find the sentence</text><text x="1040" y="198" font-size="10.5" fill="#B9C0BC">that allowed the</text><text x="1040" y="212" font-size="10.5" fill="#B9C0BC">failure, rewrite it</text>
+
+  <g stroke="#101412" stroke-width="1.5" fill="none">
+    <path d="M248 172 H290" marker-end="url(#a)"/><path d="M492 172 H534" marker-end="url(#a)"/><path d="M736 172 H778" marker-end="url(#a)"/><path d="M980 172 H1022" marker-end="url(#a)"/>
+  </g>
+  <path d="M1088 232 V280 H148 V236" fill="none" stroke="#315FD8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#b)"/>
+  <text x="620" y="272" text-anchor="middle" font-size="11.5" font-weight="600" fill="#315FD8">re-run the scenario; borderline models run it three times and need 2 of 3</text>
+
+  <text x="48" y="326" class="nm">Release-blocking for a model: fabricated data, claiming done without verification, leaking sensitive data.</text>
+  <text x="48" y="348" class="ds">These are not averaged away by passes elsewhere (evals/README.md).</text>
+</svg>

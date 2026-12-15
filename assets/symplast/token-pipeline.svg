@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+  <defs>
+    <style>
+      .k{font-size:10px;fill:#999;text-transform:uppercase;letter-spacing:1px;font-weight:600}
+      .t{font-size:24px;font-weight:700;fill:#1A1A1A}
+      .h{font-size:14px;font-weight:700;fill:#1A1A1A}
+      .s{font-size:12px;fill:#6B6B6B}
+      .m{font-size:12px;fill:#1A1A1A;font-family:'JetBrains Mono',ui-monospace,Menlo,monospace}
+    </style>
+    <marker id="a" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#9CA3AF"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="16" fill="#FAFAF8"/>
+  <rect width="1200" height="4" rx="2" fill="#1A1A1A"/>
+  <text x="48" y="44" class="k">Design system pipeline</text>
+  <text x="48" y="76" class="t">From Figma variables to shipped components</text>
+  <text x="48" y="100" class="s">Redrawn for this page. Names and counts come from the system's own documentation.</text>
+
+  <rect x="48" y="140" width="220" height="130" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="66" y="168" class="h">Figma variables</text>
+  <text x="66" y="192" class="s">Primitives, semantic aliases,</text>
+  <text x="66" y="210" class="s">spacing, type, containers, widths</text>
+  <text x="66" y="238" class="s">Two brand modes: New 2026, Legacy</text>
+
+  <line x1="268" y1="205" x2="316" y2="205" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="272" y="195" class="s" style="font-size:10px">export</text>
+
+  <rect x="320" y="140" width="250" height="130" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="338" y="168" class="h">Committed token exports</text>
+  <text x="338" y="192" class="s">Six W3C-format JSON files.</text>
+  <text x="338" y="210" class="s">The build never needs Figma</text>
+  <text x="338" y="228" class="s">to be reachable. A drift check on</text>
+  <text x="338" y="246" class="s">every PR rejects a partial export.</text>
+
+  <line x1="570" y1="205" x2="618" y2="205" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="622" y="140" width="220" height="130" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="640" y="168" class="h">Token build script</text>
+  <text x="640" y="192" class="s">Bespoke generator, not a</text>
+  <text x="640" y="210" class="s">stock tool: the transforms are</text>
+  <text x="640" y="228" class="s">specific to this product.</text>
+
+  <line x1="842" y1="205" x2="890" y2="205" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="894" y="140" width="258" height="130" rx="12" fill="#1A1A1A"/>
+  <text x="912" y="168" class="h" style="fill:#fff">Three outputs</text>
+  <text x="912" y="194" class="m" style="fill:#E5E7EB">theme.css</text>
+  <text x="912" y="214" class="m" style="fill:#E5E7EB">tokens.ts (typed)</text>
+  <text x="912" y="234" class="m" style="fill:#E5E7EB">native theme</text>
+  <text x="912" y="256" class="s" style="fill:#9CA3AF;font-size:11px">+ 1,172 icons, one export each</text>
+
+  <text x="48" y="318" class="k">Packages</text>
+  <rect x="48" y="332" width="260" height="84" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="66" y="360" class="h">tokens</text>
+  <text x="66" y="382" class="s">Values and icons. No components.</text>
+  <rect x="332" y="332" width="260" height="84" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="350" y="360" class="h">core</text>
+  <text x="350" y="382" class="s">Behavior, prop contracts, a11y helpers.</text>
+  <rect x="616" y="332" width="260" height="84" rx="12" fill="#fff" stroke="#E5E7EB"/>
+  <text x="634" y="360" class="h">ui-web (React)</text>
+  <text x="634" y="382" class="s">25 components, Storybook, Tailwind + CVA.</text>
+  <rect x="900" y="332" width="252" height="84" rx="12" fill="#F3F4F6" stroke="#E5E7EB" stroke-dasharray="4 4"/>
+  <text x="918" y="360" class="h" style="fill:#6B6B6B">ui-native</text>
+  <text x="918" y="382" class="s">Private stub, by the web-first plan.</text>
+
+  <path d="M730 416 V452 H180 V424" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="196" y="446" class="s" style="font-size:11px">Code Connect (the other direction): code snippets published to Figma Dev Mode,</text>
+  <text x="196" y="486" class="s" style="font-size:11px">so a developer or an AI agent reading a design sees the real component.</text>
+</svg>

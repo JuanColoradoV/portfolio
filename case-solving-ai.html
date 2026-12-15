@@ -53,7 +53,7 @@
   <!-- Navigation -->
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
-      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/juan-colorado-mark.svg" alt="" width="64" height="64"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Product Design Lead</small></span></a>
+      <a href="index.html" class="nav__name" aria-label="Juan Colorado - Home"><img src="assets/brand/juan-colorado-mark.svg" alt="" width="64" height="64"><span class="nav__brand-copy"><span><b>Juan</b> Colorado</span><small>Senior Product Designer</small></span></a>
       <button class="theme-toggle" type="button" aria-label="Switch color theme">
         <svg class="theme-toggle__moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="theme-toggle__sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
@@ -104,8 +104,7 @@
         </div>
         <div class="case-hero__cover">
           <picture>
-            <source srcset="assets/solving-ai/card-cover-real.webp" type="image/webp">
-            <img src="assets/solving-ai/card-cover-real.jpg" alt="Solving AI Autopilot app, shown floating in a spatial quantum scene" width="1600" height="1000" loading="eager" decoding="async">
+            <img src="assets/mocks/solvingai-hero.webp" alt="Solving AI workflow builder shown on a laptop" width="2400" height="1350" loading="eager" decoding="async">
           </picture>
         </div>
       </div>
@@ -116,7 +115,7 @@
       <div class="case-tldr__inner" data-spec="Problem / Did / Outcome inside the first viewport">
         <div class="case-tldr__col"><span class="case-tldr__label">Problem</span><p>Users abandoned multi-step AI workflows, and design decisions were driven by opinion, not data.</p></div>
         <div class="case-tldr__col"><span class="case-tldr__label">What I did</span><p>Refused to redesign blind: measured a baseline in Maze first, then redesigned against the evidence with onboarding, tool-selection changes and tooltips, and systematized it.</p></div>
-        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>Users who understood the canvas on first arrival went from 2 of 10 to 8 of 10 (Maze prototype testing), handoff 30% faster (9 &rarr; 6 days), and WCAG AA compliance.</p></div>
+        <div class="case-tldr__col case-tldr__col--out"><span class="case-tldr__label">Outcome</span><p>Users who understood the canvas on first arrival went from 2 of 10 to 8 of 10 (Maze prototype testing), handoff a third faster (9 &rarr; 6 days), and WCAG AA compliance.</p></div>
       </div>
     </div>
 
@@ -134,10 +133,10 @@
               <span>Design</span><span>Spec</span>
             </button>
             <ul class="spec-layer" aria-label="Design rationale annotations">
-              <li class="spec-pin" style="--x:3%; --y:10%; --i:0"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">Basics up front; advanced parameters behind progressive disclosure</span></li>
-              <li class="spec-pin" style="--x:3%; --y:60%; --i:1"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">The AI narrates its state: configuring, running, done. No black box</span></li>
-              <li class="spec-pin" style="--x:58%; --y:16%; --i:2"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">Confidence sits next to every output, not buried in a tooltip</span></li>
-              <li class="spec-pin" style="--x:58%; --y:70%; --i:3"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">AA contrast throughout: 12 audit violations resolved</span></li>
+              <li class="spec-pin" style="--x:3%; --y:11%; --i:0"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">Flat sidebar with four destinations: Studio, Autopilot, Organization Settings, Usage</span></li>
+              <li class="spec-pin" style="--x:23%; --y:27%; --i:1"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">One primary action, in the brand purple, with a short plain-language intro above it</span></li>
+              <li class="spec-pin" style="--x:22%; --y:36%; --i:2"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">Recent / All files / Shared tabs to filter the list once Autopilots exist</span></li>
+              <li class="spec-pin" style="--x:58%; --y:72%; --i:3"><span class="spec-pin__dot" aria-hidden="true"></span><span class="spec-pin__label">Empty state states the situation and repeats the same single next step</span></li>
             </ul>
         </div>
         <p class="case-image__caption">Solving AI Autopilot dashboard: the production interface I designed for AI-driven task automation</p>
@@ -211,7 +210,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <h2 class="case-section__heading">The data pointed where opinion hadn’t.</h2>
-        <p class="case-section__text">Task analysis and session data located the real failure points: <strong>configuration</strong> and <strong>results interpretation</strong>. Not onboarding, where most internal theories pointed. The redesign finally had a target.</p>
+        <p class="case-section__text">Task analysis and session data located the real failure points: <strong>configuration</strong> and <strong>results interpretation</strong>. Together with the first arrival on the canvas, where only 2 of 10 participants knew what to do, that gave the redesign a target: onboarding and tool selection first, then configuration and results.</p>
         <p class="case-section__text"><strong>Progressive disclosure for AI configuration.</strong> I restructured the configuration flow so that basic settings were front and center, while advanced parameters were accessible but not overwhelming. This reduced cognitive load for new users while preserving flexibility for power users.</p>
         <p class="case-section__text"><strong>Transparent AI feedback.</strong> Instead of treating AI processing as a black box, I designed inline progress indicators, confidence scores, and natural-language explanations of what the AI was doing at each step. Users could see <em>why</em> the AI made a recommendation, not just <em>what</em> it recommended.</p>
         <p class="case-section__text"><strong>Accessible data visualization.</strong> I redesigned charts and outputs to meet WCAG AA standards: adding text alternatives, keyboard navigation for interactive elements, sufficient color contrast, and screen-reader-compatible data tables alongside visual representations.</p>
@@ -244,9 +243,9 @@
     <div class="case-image-grid fade-in-stagger">
       <div class="case-image" role="button" tabindex="0">
         <div class="case-image__container case-image__container--transparent">
-          <img src="assets/solving-ai/handoff-comparison.svg" alt="Design-to-dev handoff workflow comparison: before (9 days, manual) vs after (6 days, design system-driven) — 30% time reduction" class="case-image__diagram" width="1200" height="460" loading="lazy" decoding="async">
+          <img src="assets/solving-ai/handoff-comparison.svg" alt="Design-to-dev handoff workflow comparison: before (9 days, manual) vs after (6 days, design system-driven) — a third faster" class="case-image__diagram" width="1200" height="460" loading="lazy" decoding="async">
         </div>
-        <p class="case-image__caption">Handoff workflow transformation: from ad-hoc process (9 days) to design system-driven (6 days), 30% faster</p>
+        <p class="case-image__caption">Handoff workflow transformation: from ad-hoc process (9 days) to design system-driven (6 days), a third faster</p>
       </div>
     </div>
 
@@ -292,7 +291,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <h2 class="case-section__heading">Reflection.</h2>
-        <p class="case-section__text">If I could do this project again, I would push for quantitative baseline metrics <em>before</em> starting the redesign. We measured improvement, but our "before" data was partially reconstructed from session recordings rather than controlled baseline tests. Starting every project with a measurable benchmark is now a non-negotiable in my process.</p>
+        <p class="case-section__text">The main limit of this evidence is sample size. Ten participants per round is enough to see where people get stuck, but it is directional, formative usability evidence, not a statistically significant result. If I did it again, I would pair the Maze tests with production funnel instrumentation, so the before and after could be checked against real usage at scale.</p>
         <p class="case-section__text">This project fundamentally shaped how I approach design: not as an aesthetic exercise, but as a hypothesis to be validated.</p>
       </div>
     </div>

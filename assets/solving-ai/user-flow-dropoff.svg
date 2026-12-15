@@ -39,7 +39,7 @@
   <text x="68" y="134" font-size="12" font-weight="700" fill="white">100%</text>
   <text x="290" y="134" font-size="12" font-weight="700" fill="white">80%</text>
   <text x="510" y="134" font-size="12" font-weight="600" fill="#0B5A54">50%</text>
-  <text x="730" y="134" font-size="12" font-weight="600" fill="#0B5A54">30%</text>
+  <text x="730" y="134" font-size="12" font-weight="600" fill="#0B5A54">40%</text>
   <text x="950" y="134" font-size="12" font-weight="600" fill="#0B5A54">20%</text>
 
   <!-- Retention context labels -->
