@@ -1,0 +1,233 @@
+/* Motion for the case pages: quieter than the home, because people come here to read.
+   The still page is the finished state. Body text never moves. */
+@media screen and (prefers-reduced-motion:no-preference){
+  @supports(animation-timeline:view()){
+    /* reading light: a thin line that travels with the page */
+    .case-v2::before{content:'';position:fixed;z-index:1200;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,#C23E22,#E9A23B 85%,#FFE3B5);box-shadow:0 0 12px 1px rgba(233,162,59,.6);transform-origin:0 50%;animation:read-line linear both;animation-timeline:scroll(root)}
+    @keyframes read-line{from{transform:scaleX(0)}to{transform:none}}
+
+    /* evidence images rise into place, under a light that comes up */
+    .case-v2 .case-image,.case-v2 .case-reel{view-timeline:--shot block;animation:shot-rise linear both;animation-timeline:--shot;animation-range:entry 0% entry min(70%,420px)}
+    /* named timeline: the image sits in a clipped container, so view() would track that box instead of the page */
+    .case-v2 .case-image img{animation:shot-light linear both;animation-timeline:--shot;animation-range:entry 0% entry min(90%,480px)}
+    @keyframes shot-rise{from{translate:0 56px;scale:.965}to{translate:none;scale:none}}
+    @keyframes shot-light{from{filter:brightness(.62)}to{filter:none}}
+
+  }
+}
+@media print{.case-v2::before{display:none}}
+
+/* ================= Stage: the case stands between the brackets ================= */
+.case-v2 .case-hero{padding-bottom:0}
+.stage{--w:min(66vw,1080px,calc((100svh - 230px)/var(--k)));min-height:0;aspect-ratio:auto;position:relative;margin-inline:calc(50% - 50vw);width:100vw;background:var(--case-ink)}
+.stage__pin{display:grid;place-items:center;padding:3.5rem 0 7rem;overflow:hidden}
+.stage__set{position:relative;width:var(--w);--b:calc(var(--w)*var(--k)*1.2)}
+/* colored light of each product, on the table and behind the screen */
+.stage__set::before{content:'';position:absolute;z-index:0;left:-35%;right:-35%;top:-25%;bottom:-55%;background:radial-gradient(closest-side,color-mix(in srgb,var(--tint) 50%,transparent) 0%,color-mix(in srgb,var(--tint) 41%,transparent) 22%,color-mix(in srgb,var(--tint) 28%,transparent) 42%,color-mix(in srgb,var(--tint) 14%,transparent) 62%,color-mix(in srgb,var(--tint) 5%,transparent) 80%,color-mix(in srgb,var(--tint) 1%,transparent) 93%,transparent);pointer-events:none}
+.case-v2 .stage .case-hero__cover{position:relative;z-index:2;margin:0;border-color:rgba(255,226,190,.34);border-radius:clamp(10px,1.4vw,20px);box-shadow:none}
+.case-v2 .stage .case-hero__cover img{display:block;width:100%}
+.stage__mirror{position:absolute;z-index:1;left:0;top:calc(100% + var(--b)*.2);width:100%;height:auto;border-radius:20px;scale:1 -1;opacity:.34;filter:blur(3px);-webkit-mask-image:linear-gradient(transparent 58%,#000);mask-image:linear-gradient(transparent 58%,#000)}
+/* the bracket art is 640x1800: the bracket itself is 74% of its height, base at 84% */
+.stage__br{--h:calc(var(--b)/.74);position:absolute;z-index:3;height:var(--h);width:auto;max-width:none;bottom:calc(var(--h)*-.234);pointer-events:none}
+.stage__br--l{right:calc(100% - var(--h)*.125)}
+.stage__br--r{left:calc(100% - var(--h)*.125);scale:-1 1}
+
+/* ================= Dark room for the key screens ================= */
+.case-v2 .case-image-grid.theater{position:relative;background:var(--case-ink);box-shadow:0 0 0 100vmax var(--case-ink);clip-path:inset(0 -100vmax);padding-block:clamp(4rem,9vw,8rem)}
+.case-v2 .theater .case-image{border-color:rgba(255,226,190,.22);background:#221E18;box-shadow:0 0 64px -14px rgba(233,162,59,.45)}
+.case-v2 .theater .case-image__caption{color:var(--jdc-on-ink-soft)}
+
+/* ================= Figures switch on ================= */
+.case-v2 .metrics-row{background:var(--case-ink);box-shadow:0 0 0 100vmax var(--case-ink);clip-path:inset(0 -100vmax)}
+.case-v2 .metric-card{border-color:rgba(244,239,230,.16);background:#221E18}
+.case-v2 .metric-card__value{position:relative;width:fit-content;max-width:none;padding:0 .3em;font-size:clamp(1.9rem,2.9vw,3.1rem);white-space:nowrap;color:#FFE3B5;text-shadow:0 0 34px rgba(233,162,59,.55)}
+.case-v2 .metric-card__value::before,.case-v2 .metric-card__value::after{content:'';position:absolute;top:.04em;bottom:.04em;width:.17em;border:.075em solid var(--jdc-colorado)}
+.case-v2 .metric-card__value::before{left:0;border-right:0}
+.case-v2 .metric-card__value::after{right:0;border-left:0}
+.case-v2 .metric-card__label{color:var(--jdc-on-ink-soft);margin-top:.9rem}
+
+/* ================= Next case, lit between the brackets ================= */
+.case-v2 .next-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:center;overflow:hidden;background:var(--case-ink);color:var(--case-paper);border:1px solid rgba(244,239,230,.12)}
+.case-v2 .next-project:hover{background:#1c1812}
+.case-v2 .next-project__label{color:var(--jdc-on-ink-soft)}
+.case-v2 .next-project__title{color:var(--case-paper);font-size:clamp(2rem,3.5vw,3.5rem)}
+.next-stage{position:relative;width:78%;margin:1rem auto;--b:clamp(150px,20vw,300px)}
+.next-stage::before{content:'';position:absolute;inset:-38% -26%;background:radial-gradient(closest-side,color-mix(in srgb,var(--tint) 78%,transparent) 0%,color-mix(in srgb,var(--tint) 64%,transparent) 22%,color-mix(in srgb,var(--tint) 43%,transparent) 42%,color-mix(in srgb,var(--tint) 22%,transparent) 62%,color-mix(in srgb,var(--tint) 8%,transparent) 80%,color-mix(in srgb,var(--tint) 2%,transparent) 93%,transparent)}
+.next-stage__cover{position:relative;z-index:2;display:block;width:100%;height:auto;border-radius:12px}
+.next-stage .stage__br{--h:calc(var(--b)/.74)}
+.next-stage--dawn .next-stage__cover{box-shadow:none;-webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent);mask-image:radial-gradient(closest-side,#000 60%,transparent)}
+
+/* the light line that reaches each chapter */
+.case-v2 .case-section__heading,.case-v2 .hp-h2{position:relative}
+.case-v2 .case-section__heading::before{content:'';position:absolute;right:calc(100% + 1.4rem);top:.52em;width:50vw;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--jdc-colorado),#E9A23B);box-shadow:0 0 14px rgba(233,122,44,.55)}
+.case-v2 .case-section__heading::after{content:'';position:absolute;right:calc(100% + 1.4rem - 6px);top:calc(.52em - 5px);width:13px;height:13px;border-radius:50%;background:#FFC36B;box-shadow:0 0 18px 5px rgba(233,122,44,.6)}
+@media(max-width:1040px){.case-v2 .next-project{grid-template-columns:1fr}.stage{--w:min(70vw,calc((100svh - 230px)/var(--k)))}}
+@media(max-width:680px){.stage__pin{padding:2.5rem 0 4.5rem}.next-stage{--b:46vw}.case-v2 .case-section__heading::before,.case-v2 .case-section__heading::after{display:none}}
+
+@media screen and (prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+  .stage{height:200vh;view-timeline:--stage block}
+  .stage__pin{position:sticky;top:0;height:100vh;padding:56px 0 40px}
+  .stage__set{animation:set-grow linear both;animation-timeline:--stage;animation-range:entry 20% contain 70%}
+  @keyframes set-grow{from{transform:translateY(-6vh) scale(.58)}to{transform:none}}
+  .stage__br--l{animation:br-open-l linear both;animation-timeline:--stage;animation-range:entry 55% contain 62%}
+  .stage__br--r{animation:br-open-r linear both;animation-timeline:--stage;animation-range:entry 55% contain 62%}
+  @keyframes br-open-l{from{translate:calc(var(--w)*.4) 0}to{translate:none}}
+  @keyframes br-open-r{from{translate:calc(var(--w)*-.4) 0}to{translate:none}}
+  /* the screen is uncovered exactly as the brackets part, and warms up */
+  .case-v2 .stage .case-hero__cover{animation:cover-open linear both;animation-timeline:--stage;animation-range:entry 55% contain 62%}
+  @keyframes cover-open{from{clip-path:inset(-20% 40%);filter:sepia(.55) brightness(.35)}to{clip-path:inset(-20% -20%);filter:sepia(0) brightness(1)}}
+  .stage__mirror{animation:mirror-on linear both;animation-timeline:--stage;animation-range:contain 30% contain 70%}
+  @keyframes mirror-on{from{opacity:0}to{opacity:.34}}
+  .stage__set::before{animation:tint-on linear both;animation-timeline:--stage;animation-range:entry 60% contain 70%}
+  @keyframes tint-on{from{opacity:.15;scale:.6}to{opacity:1;scale:none}}
+
+  .case-v2 .theater .case-image{animation:theater-in linear both;animation-timeline:--shot;animation-range:entry 0% cover 50%}
+  .case-v2 .theater .case-image img{animation-range:entry 20% cover 46%;animation-name:theater-light}
+  @keyframes theater-in{from{transform:perspective(1500px) translateY(60px) rotateX(20deg) scale(.68)}to{transform:none}}
+  @keyframes theater-light{from{filter:brightness(.22) sepia(.5)}to{filter:brightness(1) sepia(0)}}
+
+  .case-v2 .case-section__heading,.case-v2 .hp-h2{animation:head-in linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+  @keyframes head-in{from{translate:0 16px;opacity:.15}to{translate:none;opacity:1}}
+  .case-v2 .case-section__heading{view-timeline:--head block}
+  .case-v2 .case-section__heading::before{transform-origin:0 50%;animation:line-in linear both;animation-timeline:--head;animation-range:entry 0% cover 34%}
+  .case-v2 .case-section__heading::after{animation:tip-in linear both;animation-timeline:--head;animation-range:entry 0% cover 34%}
+  @keyframes line-in{from{transform:scaleX(0)}to{transform:none}}
+  @keyframes tip-in{from{translate:-50vw 0}to{translate:none}}
+
+  .case-v2 .metrics-row{view-timeline:--fig block}
+  .case-v2 .metric-card__value{view-timeline:--val block;animation:fig-on linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+  @keyframes fig-on{from{color:#5b4a38;text-shadow:0 0 0 transparent}to{color:#FFE3B5;text-shadow:0 0 34px rgba(233,162,59,.55)}}
+  .case-v2 .metric-card__value::before{animation:val-l linear both;animation-timeline:--val;animation-range:entry 0% cover 32%}
+  .case-v2 .metric-card__value::after{animation:val-r linear both;animation-timeline:--val;animation-range:entry 0% cover 32%}
+  @keyframes val-l{from{left:50%;opacity:0}to{left:0;opacity:1}}
+  @keyframes val-r{from{right:50%;opacity:0}to{right:0;opacity:1}}
+  .case-v2 .metric-card{animation:shot-rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+
+  .case-v2 .next-project{view-timeline:--next block;animation:none}
+  .next-stage .stage__br--l{animation-name:next-l;animation-timeline:--next;animation-range:entry 30% entry 100%}
+  .next-stage .stage__br--r{animation-name:next-r;animation-timeline:--next;animation-range:entry 30% entry 100%}
+  .next-stage__cover{animation:cover-open linear both;animation-timeline:--next;animation-range:entry 30% entry 100%}
+  @keyframes next-l{from{translate:9vw 0}to{translate:none}}
+  @keyframes next-r{from{translate:-9vw 0}to{translate:none}}
+}
+/* short screens: the reflection has less floor, so it fades out sooner */
+@media(max-width:680px) and (max-height:640px){.stage__mirror{-webkit-mask-image:linear-gradient(transparent 76%,#000);mask-image:linear-gradient(transparent 76%,#000)}}
+/* upright phones only: a short landscape screen needs the full-height pin */
+@media(max-width:680px) and (min-height:501px),(max-width:680px) and (orientation:portrait){@supports(animation-timeline:view()){.stage{height:86svh}.stage__pin{height:52svh}}}
+@media(max-width:680px) and (max-height:640px) and (orientation:portrait){@supports(animation-timeline:view()){.stage__pin{height:60svh}}}
+}
+
+/* ================= The way back ================= */
+.dock{position:fixed;z-index:900;left:50%;bottom:max(18px,env(safe-area-inset-bottom));translate:-50% 0;display:flex;gap:2px;padding:5px;border:1px solid rgba(244,239,230,.2);border-radius:14px;background:#17140F;box-shadow:0 14px 40px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .25s,transform .45s cubic-bezier(.16,1,.3,1),visibility 0s .25s}
+.dock--on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.dock a{display:flex;align-items:center;gap:.6rem;min-height:44px;padding:0 1.05rem;border-radius:10px;color:#F4EFE6;font:500 .875rem/1 var(--jdc-mono);text-decoration:none;white-space:nowrap;transition:background .2s}
+.dock a:hover{background:#C23E22}
+.dock a:focus-visible{outline:3px solid #E9A23B;outline-offset:-3px}
+.dock svg{width:16px;height:16px;transition:translate .3s cubic-bezier(.16,1,.3,1)}
+.dock a:first-child:hover svg{translate:-3px 0}.dock a:last-child:not(:first-child):hover svg{translate:3px 0}
+html{scroll-padding-bottom:84px}
+@media print{.dock{display:none}}
+@media(prefers-reduced-motion:reduce){.dock,.dock svg{transition:none}}
+/* no light strip between the last block and the footer */
+.case-v2 .next-project{margin:0;border:0;border-radius:0;padding-inline:max(24px,calc((100vw - var(--case-max))/2))}
+.case-v2 .footer{border-top:1px solid rgba(244,239,230,.14)}
+.case-v2 .case-section__text a{text-decoration:underline;text-underline-offset:.18em}
+/* next case: brackets take their size from the screen they hold, and the glow has room to fade out */
+.next-stage{margin:13% auto}
+.next-stage .stage__br{height:162%;bottom:-37.9%}
+.next-stage .stage__br--l{right:88.6%}.next-stage .stage__br--r{left:88.6%}
+.next-stage--dawn{margin:0 auto}.next-stage--dawn::before{display:none}
+@media(min-width:1041px){.next-stage{margin:7% auto 9%}}
+.case-v2 article p a:not([class]),.case-v2 article li a:not([class]){text-decoration:underline;text-underline-offset:.18em}
+.case--bruja .footer__social img{filter:brightness(0) invert(1)}
+/* chapters: the index travels with the reader */
+.case-v2 h2[id],.case-v2 section[id]{scroll-margin-top:12px}
+.case-v2 h2[id]:focus,.case-v2 section[id]:focus{outline:none}
+.dock__toggle{display:flex;align-items:center;gap:.6rem;min-height:44px;padding:0 1.05rem;border:0;border-radius:10px;background:none;color:#F4EFE6;font:500 .875rem/1 var(--jdc-mono);white-space:nowrap;cursor:pointer;transition:background .2s}
+.dock__toggle:hover,.dock__toggle[aria-expanded=true]{background:rgba(244,239,230,.14)}
+.dock__toggle:focus-visible{outline:3px solid #E9A23B;outline-offset:-3px}
+.dock__count{min-width:3.1em;color:#E9A23B;text-align:right;font-variant-numeric:tabular-nums}
+.dock__panel{position:absolute;left:50%;bottom:calc(100% + 10px);translate:-50% 0;width:min(720px,calc(100vw - 24px));max-height:min(64vh,560px);overflow-y:auto;overscroll-behavior:contain;padding:10px;border:1px solid rgba(244,239,230,.2);border-radius:16px;background:#17140F;box-shadow:0 24px 70px rgba(0,0,0,.5);scrollbar-color:#8a4a34 transparent}
+.dock__panel[hidden]{display:none}
+.dock__panel ol{margin:0;padding:0;list-style:none;columns:2;column-gap:6px;counter-reset:ch}
+.dock__panel li{margin:0;break-inside:avoid;counter-increment:ch}
+.dock .dock__panel a{display:grid;grid-template-columns:2.2em 1fr;gap:.35rem;align-items:baseline;padding:.75rem .8rem;font:500 .9375rem/1.35 var(--jdc-sans,"Geist",sans-serif);white-space:normal}
+.dock .dock__panel a::before{content:counter(ch,decimal-leading-zero);color:#B8AFA2;font:500 .8125rem/1.35 var(--jdc-mono)}
+.dock .dock__panel a:hover{background:rgba(244,239,230,.1)}
+.dock .dock__panel a[aria-current]{background:#C23E22}.dock .dock__panel a[aria-current]::before{color:#F4EFE6}
+@media screen and (prefers-reduced-motion:no-preference){.dock__panel:not([hidden]){animation:dock-up .35s cubic-bezier(.16,1,.3,1)}@keyframes dock-up{from{opacity:0;transform:translateY(14px)}}}
+.dock__now,.dock__chev,.dock__out{display:none}
+@media(max-width:680px){
+  /* one bar at a time: once the reader is in, the reading bar replaces the site menu */
+  .case-v2 .nav{background:#17140F;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .case-v2.has-dock .nav,.has-dock .nav{transform:translateY(calc(-100% - 24px))!important;visibility:hidden}
+  .case-v2 .nav__links{gap:.75rem}
+  .case-v2 .nav__links li:first-child .nav__link{padding:.6rem .8rem}
+  .case-v2 .nav__links li:nth-last-child(3) .nav__link{padding:.6rem 0}
+  .case-v2 .nav__links li:nth-last-child(2) .nav__link{padding:.6rem .7rem}
+  .dock--chapters{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));translate:none;gap:4px;padding:5px;border-radius:16px}
+  .dock--chapters>a:first-of-type{width:48px;min-height:48px;padding:0;justify-content:center;flex:none;background:rgba(244,239,230,.1)}
+  .dock--chapters>a:first-of-type>span,.dock__label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .dock--chapters>a:last-child{display:none}
+  .dock--chapters>a:last-child:first-of-type{display:flex}
+  .dock__toggle{flex:1;min-width:0;min-height:48px;padding:0 .9rem;gap:.7rem;font-size:.875rem}
+  .dock__count{flex:none;min-width:0}
+  .dock__now{display:block;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;text-align:left;font:500 .9375rem/1.4 var(--jdc-sans,"Geist",sans-serif)}
+  .dock__chev{display:block;flex:none;transition:rotate .3s cubic-bezier(.16,1,.3,1)}.dock__toggle[aria-expanded=true] .dock__chev{rotate:180deg}
+  .dock__panel{left:-1px;right:-1px;translate:none;width:auto;bottom:calc(100% + 8px);max-height:min(66vh,560px);padding:8px}
+  .dock__panel ol{columns:1}
+  .dock__out{position:sticky;bottom:-8px;display:flex;gap:6px;margin:8px -8px -8px;padding:8px;border-top:1px solid rgba(244,239,230,.16);background:#17140F}
+  .dock .dock__out a{flex:1;display:flex;justify-content:center;align-items:center;gap:.6rem;min-height:48px;padding:0 .5rem;background:rgba(244,239,230,.1);font:500 .875rem/1 var(--jdc-mono);white-space:nowrap}
+  .dock .dock__out a::before{content:none}
+}
+@media(max-width:400px){.case-v2 .nav__brand-copy{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+/* ================= Note: the proof, person by person ================= */
+.case-v2 .stage .case-hero__cover.proof{container-type:inline-size;aspect-ratio:2/1;display:grid;grid-template-rows:1fr 1fr;padding:0 6%;background:#1E1A14}
+.proof__row{display:grid;grid-template-columns:1fr auto;align-content:center;align-items:baseline;row-gap:2.2cqw}
+.proof__row+.proof__row{border-top:1px solid rgba(244,239,230,.14)}
+.proof__row span{font:500 2.3cqw/1 var(--jdc-mono);color:#B8AFA2}
+.proof__row b{font:600 6cqw/1 var(--jdc-sans);letter-spacing:-.04em;color:#F4EFE6}
+.proof__row--after b{color:#FFE3B5}
+.proof__row div{grid-column:1/3;display:grid;grid-template-columns:repeat(10,1fr);gap:1.6cqw}
+.proof__row i{height:4.6cqw;border-radius:1cqw;border:1px solid rgba(244,239,230,.24);background:#2A251E}
+.proof__row i.on{border-color:#FFC36B;background:#E9A23B;box-shadow:0 0 3cqw rgba(233,162,59,.5)}
+@media(max-width:680px){.proof__row span{font-size:3.6cqw}}
+/* ================= 404: the brackets open on nothing ================= */
+.lost{min-height:calc(100svh - 150px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4rem;align-items:center;overflow:hidden}
+.lost__stage{position:relative;width:62%;aspect-ratio:1;margin:auto;display:grid;place-items:center}
+.lost__stage::before{content:'';position:absolute;inset:-45%;background:radial-gradient(closest-side,rgba(233,162,59,.34),rgba(233,162,59,.2) 34%,rgba(233,162,59,.08) 62%,rgba(233,162,59,.02) 84%,transparent)}
+.lost__stage span{position:relative;font:600 clamp(4rem,8.5vw,8.5rem)/1 var(--jdc-sans);letter-spacing:-.05em;color:#FFE3B5}
+.lost__stage .stage__br{height:150%;bottom:-24%}
+.lost__stage .stage__br--l{right:auto;left:-30%}.lost__stage .stage__br--r{left:auto;right:-30%}
+.case-v2 .lost .hero__cta{border:1px solid var(--jdc-colorado);background:var(--jdc-colorado);color:#fff}
+.case-v2 .lost .hero__cta--secondary{border-color:rgba(244,239,230,.4);background:transparent;color:#F4EFE6}
+.case-v2 .lost .hero__cta--secondary:hover{background:rgba(244,239,230,.12)}
+@media(max-width:1040px){.lost{grid-template-columns:1fr;gap:5rem;padding-bottom:7rem!important}.lost__stage{width:min(52%,300px)}}
+@media screen and (prefers-reduced-motion:no-preference){
+  .lost__stage .stage__br--l{animation:lost-l 1.5s .25s cubic-bezier(.16,1,.3,1) both}
+  .lost__stage .stage__br--r{animation:lost-r 1.5s .25s cubic-bezier(.16,1,.3,1) both}
+  .lost__stage span{animation:lost-n 1.5s .25s cubic-bezier(.16,1,.3,1) both}
+  .lost__stage::before{animation:lost-g 1.8s .5s ease-out both}
+  @keyframes lost-l{from{translate:66% 0;filter:brightness(.35)}}
+  @keyframes lost-r{from{translate:-66% 0;filter:brightness(.35)}}
+  @keyframes lost-n{from{clip-path:inset(-10% 50%);color:#6b3a1c}to{clip-path:inset(-10% -5%)}}
+  @keyframes lost-g{from{opacity:0}}
+  @supports(animation-timeline:view()){
+    .proof__row i.on{animation:lit linear both;animation-timeline:--stage;animation-range:contain calc(4% + var(--i)*8%) contain calc(14% + var(--i)*8%)}
+    .proof__row--after i.on{animation-range:contain calc(26% + var(--i)*6%) contain calc(34% + var(--i)*6%)}
+    @keyframes lit{from{border-color:rgba(244,239,230,.24);background:#2A251E;box-shadow:0 0 0 rgba(233,162,59,0)}}
+  }
+}
+/* the dock can hand focus back to the page without drawing a ring around it */
+#main:focus{outline:none}
+/* ================= Paper: the finished page ================= */
+@media print{
+  *,*::before,*::after{animation:none!important;transition:none!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.skip-link,.dock,.lightbox,.section-nav{display:none!important}
+  h1,h2,h3{break-inside:avoid;break-after:avoid}
+  footer{break-inside:avoid}
+  /* a dark room cannot be split cleanly across pages: the screens keep their own frames */
+  .case-v2 .case-image-grid.theater{background:none;box-shadow:none;clip-path:none;padding-block:1rem}
+  .case-v2 .case-section__heading::before,.case-v2 .case-section__heading::after{display:none}
+  .stage,figure,.case-image,.metric-card,.case-tldr__col,.next-project,.hp-code,.ds-item,.ds-code,.ds-demo,tr{break-inside:avoid}
+}

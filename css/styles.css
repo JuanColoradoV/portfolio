@@ -2340,6 +2340,15 @@ body.lightbox-open {
   transform: translateY(0);
 }
 
+/* on paper nothing waits to be scrolled into view */
+@media print {
+  .fade-in,
+  .fade-in-stagger > * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 /* Spacing utilities */
 .mt-xl { margin-top: var(--space-xl); }
 .mt-2xl { margin-top: var(--space-2xl); }

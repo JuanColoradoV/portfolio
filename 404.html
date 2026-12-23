@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page not found | Juan David Colorado</title>
   <meta name="description" content="That page doesn't exist. The work, the case studies, and the contact details are one click away.">
@@ -17,15 +17,14 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="/portfolio/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="/portfolio/css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="/portfolio/css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="/portfolio/css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="/portfolio/css/case-v2.css?v=17">
-  <script src="/portfolio/js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="/portfolio/css/styles.css?v=20261223">
+  <link rel="stylesheet" href="/portfolio/css/case-v2.css?v=21">
+  <link rel="stylesheet" href="/portfolio/css/motion-case.css?v=18">
+  <script src="/portfolio/js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -59,7 +58,7 @@
 
   <!-- Main Content -->
   <main id="main">
-    <section class="case-hero">
+    <section class="case-hero lost">
       <div class="case-hero__inner">
         <p class="case-hero__company">404 &middot; Page not found</p>
         <h1 class="case-hero__title">This page doesn&rsquo;t exist. The work does.</h1>
@@ -74,6 +73,7 @@
           </a>
         </div>
       </div>
+      <div class="lost__stage" aria-hidden="true"><img class="stage__br stage__br--l" src="/portfolio/assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async"><span>404</span><img class="stage__br stage__br--r" src="/portfolio/assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async"></div>
     </section>
   </main>
 
@@ -91,7 +91,7 @@
         <a class="footer__email" href="mailto:juancolorado87@gmail.com">juancolorado87@gmail.com</a>
         <a class="footer__social" href="https://linkedin.com/in/juan-david-colorado-vargas-470b20122" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on LinkedIn"><img src="/portfolio/assets/brand/linkedin-mark.svg" alt="" width="24" height="24"></a>
         <a class="footer__social" href="https://behance.net/juancolorado" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on Behance"><img src="/portfolio/assets/brand/behance-mark.svg" alt="" width="28" height="24"></a>
-        <a class="footer__social" href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on GitHub"><img src="assets/brand/github-mark.svg" alt="" width="24" height="24"></a>
+        <a class="footer__social" href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on GitHub"><img src="/portfolio/assets/brand/github-mark.svg" alt="" width="24" height="24"></a>
       </div>
     </div>
   </footer>

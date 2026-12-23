@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HaloPT — A clinical design system, shipped as a real product · Case Study | Juan David Colorado</title>
   <meta name="description" content="HaloPT case study: the Editorial Clinical design system, a patient app with camera rep counting, and a clinic desk, designed and built by Juan Colorado.">
@@ -33,16 +33,16 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
-  <link rel="stylesheet" href="css/case-halopt.css?v=6">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
+  <link rel="stylesheet" href="css/case-halopt.css?v=7">
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <script src="js/main.js?v=20261223" defer></script>
+  <script src="js/hero-reel.js" defer></script>
 </head>
 <body class="loading case-v2 case--halopt">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -72,6 +72,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="index.html#case-halopt"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="dock__long">All</span> work</span></a><a href="case-solving-ai.html"><span>Next<span class="dock__long"> case</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
   <!-- Main Content -->
   <main id="main">
@@ -79,7 +82,7 @@
     <article>
     <section id="case-halopt" class="case-hero">
       <div class="case-hero__inner">
-        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <a href="index.html#case-halopt" class="case-hero__back">&larr; Back to all work</a>
         <p class="case-hero__company">HaloPT &middot; Aug 2026 &ndash; present &middot; In testing with real users</p>
         <h1 class="case-hero__title">A clinical design system, shipped as a real product</h1>
         <p class="case-hero__subtitle">HaloPT is a personal project I build in my free time. It is a physical-therapy platform for clinics and their patients. I made the product and design decisions and designed its design system, then built most of it: tokens, patient app, camera rep counting and the clinic desk.</p>
@@ -106,9 +109,16 @@
             <span class="case-meta__value"><a href="ds-halopt.html">Explore Editorial Clinical &rarr;</a></span>
           </div>
         </div>
+      </div>
+      <div class="stage" style="--tint:#6FA98B;--ar:2400/1350;--k:0.5625">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
         <div class="case-hero__cover">
           <img src="assets/mocks/halopt-hero.webp" alt="HaloPT clinic desk on a laptop next to the patient app on two phones, all in the same paper, ink and sage visual system" width="2400" height="1350" loading="eager" decoding="async">
         </div>
+          <img class="stage__mirror" src="assets/mocks/halopt-hero.webp" alt="" width="2400" height="1350" decoding="async">
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </section>
 
@@ -350,6 +360,12 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
         <p class="hp-kicker">05 &middot; Clinic side</p>
         <h2 class="hp-h2">The desk: where the clinic&rsquo;s day lives.</h2>
         <p class="hp-text">The desk is for the front desk, practice manager and biller. It is organized around one question: what needs a person right now? I explored each part in several versions before building it, and kept the alternatives. Where a direction is still a prototype, the captions say so.</p>
+        <figure class="case-reel">
+          <video class="hero-reel" autoplay muted loop playsinline controls preload="metadata" poster="assets/mocks/hero-reel-poster.webp" width="1600" height="1200" aria-label="Silent reel of the live halopt.com site scrolling">
+            <source src="assets/mocks/hero-reel.webm" type="video/webm">
+            <source src="assets/mocks/hero-reel.mp4" type="video/mp4">
+          </video>
+        </figure>
 
         <h3 class="hp-h3">Board: from a dashboard to a morning list</h3>
         <p class="hp-text">Version 1 was a conventional operations dashboard with analytics beside the cards. Versions 2 and 3 dropped the analytics panel and made the board a list of what is left today, with columns for forms, coverage and referrals and a one-line insights footer. The desk as built follows the editorial direction.</p>
@@ -572,12 +588,13 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
       </div>
     </section>
 
-    <a href="case-solving-ai.html" class="next-project">
-      <div>
+    <a href="case-solving-ai.html" class="next-project" style="--tint:#E9A23B">
+        <div class="next-project__copy">
         <p class="next-project__label">Next case study</p>
         <p class="next-project__title">Solving AI: first, prove it &rarr;</p>
       </div>
-    </a>
+        <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/mocks/solvingai-hero.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
+      </a>
     </article>
 
   </main>
@@ -611,5 +628,6 @@ static const Color sageEdge = Color(0xFFA2D1B8);</pre></div>
     <button class="lightbox__close" aria-label="Close">&times;</button>
   </div>
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

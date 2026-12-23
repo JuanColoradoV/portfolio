@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>First, Prove It — a note on refusing to redesign blind | Juan David Colorado</title>
   <meta name="description" content="Why I refuse to start a redesign before I can measure it: the weeks of zero screens at Solving AI that became a validation culture, and the principle I kept.">
@@ -33,15 +33,14 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -71,6 +70,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="index.html#writing"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Portfolio</a><a href="case-solving-ai.html">Next case<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
   <!-- Main Content -->
   <main id="main">
@@ -78,10 +80,20 @@
     <article>
     <section class="case-hero">
       <div class="case-hero__inner">
-        <a href="index.html#work" class="case-hero__back">&larr; Back to portfolio</a>
+        <a href="index.html#writing" class="case-hero__back">&larr; Back to portfolio</a>
         <p class="case-hero__company">Note &middot; June 2026 &middot; 4 min read</p>
         <h1 class="case-hero__title" data-spec="68ch measure · 4 minutes · no images needed">First, Prove It</h1>
         <p class="case-hero__subtitle">Why I refuse to start a redesign before I can measure it. A note on the most uncomfortable weeks of my favorite project.</p>
+      </div>
+      <div class="stage stage--proof" style="--tint:#E9A23B;--k:0.5">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+          <div class="case-hero__cover proof" role="img" aria-label="Before the redesign, 2 of 10 participants could tell what to do. In the follow-up test, 8 of 10 could.">
+            <div class="proof__row"><span>Before</span><b>2 of 10</b><div><i class=on style="--i:0"></i><i class=on style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i></div></div>
+            <div class="proof__row proof__row--after"><span>After</span><b>8 of 10</b><div><i class=on style="--i:0"></i><i class=on style="--i:1"></i><i class=on style="--i:2"></i><i class=on style="--i:3"></i><i class=on style="--i:4"></i><i class=on style="--i:5"></i><i class=on style="--i:6"></i><i class=on style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i></div></div>
+          </div>
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </section>
 
@@ -112,11 +124,12 @@
       </div>
     </div>
 
-    <a href="case-solving-ai.html" class="next-project">
-      <div>
+    <a href="case-solving-ai.html" class="next-project" style="--tint:#E9A23B">
+      <div class="next-project__copy">
         <p class="next-project__label">The case study behind this note</p>
         <p class="next-project__title">First, Prove It: A Validation Culture for AI Products &rarr;</p>
       </div>
+      <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/mocks/solvingai-hero.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
     </a>
     </article>
 
@@ -141,5 +154,6 @@
     </div>
   </footer>
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

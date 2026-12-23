@@ -48,6 +48,18 @@
 
   document.querySelectorAll('.fade-in-stagger').forEach(el => staggerObserver.observe(el));
 
+  // A block several screens tall can never show 10% or 15% of itself: reveal it once it fills half the screen
+  const tallObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      const half = (entry.rootBounds ? entry.rootBounds.height : window.innerHeight) / 2;
+      if (!entry.isIntersecting || entry.intersectionRect.height < half - 1) return;
+      entry.target.classList.add('visible');
+      tallObserver.unobserve(entry.target);
+    });
+  }, { threshold: Array.from({ length: 16 }, (_, i) => i / 100) });
+
+  document.querySelectorAll('.fade-in, .fade-in-stagger').forEach(el => tallObserver.observe(el));
+
   // --- Nav hide/show on scroll direction ---
   const nav = document.querySelector('.nav');
   let lastScrollY = window.scrollY;
@@ -55,7 +67,8 @@
 
   function updateNav() {
     const currentScrollY = window.scrollY;
-    if (currentScrollY > lastScrollY && currentScrollY > 100) {
+    // never hide the header from under a keyboard user (a mouse click doesn't count as :focus-visible)
+    if (currentScrollY > lastScrollY && currentScrollY > 100 && !nav.querySelector(':focus-visible')) {
       nav.style.transform = 'translateY(calc(-100% - 24px))';
     } else {
       nav.style.transform = 'translateY(0)';
@@ -70,6 +83,10 @@
       ticking = true;
     }
   }, { passive: true });
+
+  if (nav) nav.addEventListener('focusin', (e) => {
+    if (e.target.matches(':focus-visible')) nav.style.transform = 'translateY(0)';
+  });
 
   // --- Active nav link based on scroll position ---
   const sections = document.querySelectorAll('section[id]');
@@ -250,8 +267,10 @@
     }
 
     function closeLightbox() {
+      if (pendingCloseEnd) return;
       lightbox.classList.remove('lightbox--visible');
       const onEnd = () => {
+        clearTimeout(pendingCloseTimer);
         lightbox.hidden = true;
         document.body.classList.remove('lightbox-open');
         setInert(false);

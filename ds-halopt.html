@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Editorial Clinical: the HaloPT design system reference | Juan David Colorado</title>
   <meta name="description" content="Reference for Editorial Clinical, the design system I created for HaloPT: color, type, spacing, radius and elevation tokens, rebuilt components, accessibility decisions and tokens to code for web, Flutter and email.">
@@ -27,14 +27,16 @@
   <link rel="apple-touch-icon" href="assets/brand/favicon-180-apple-touch.png">
   <link rel="manifest" href="site.webmanifest">
 
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
   <link rel="stylesheet" href="css/ds-halopt.css?v=5">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <link rel="stylesheet" href="css/motion-ds.css?v=4">
+  <script src="js/ds-motion.js?v=2" defer></script>
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2 ds-page case--halopt">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -63,6 +65,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="case-halopt.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>HaloPT case</span></a><a href="index.html#case-halopt"><span>All work</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
 
   <main id="main" class="ds">
@@ -83,6 +88,18 @@
           <a href="#a11y">Accessibility</a>
           <a href="#code">Tokens to code</a>
         </nav>
+      </div>
+      <div class="stage" style="--tint:#6FA98B;--k:0.5625" aria-hidden="true">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+          <div class="case-hero__cover ds-kit"><div class="ds-kit__in">
+            <div class="ds-kit__aa"><b>Aa</b><span>Newsreader</span></div>
+            <div class="ds-kit__cols"><i style="--i:0;background:#16100D"></i><i style="--i:1;background:#3D765C"></i><i style="--i:2;background:#A2D1B8"></i><i style="--i:3;background:#C56A3E"></i><i style="--i:4;background:#FDC2A2"></i><i style="--i:5;background:#ECE9E4"></i></div>
+            <div class="ds-kit__card" style="--i:0"><div><strong>Right knee</strong><small>Visit 5 of 18</small></div><span class="ds-kit__btn">Sign and file</span></div>
+            <div class="ds-kit__card" style="--i:1"><div><strong>Home program</strong><small>Three exercises, about ten minutes.</small></div><div class="ds-kit__pills"><i style="background:#CEEDDC;color:#074F35">Signed</i><i style="background:#FFE6D1;color:#97400D">Due</i></div></div>
+          </div></div>
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </header>
 
@@ -529,28 +546,35 @@
         <h2 class="ds-h2" id="code-h">The same token on every surface.</h2>
         <p class="ds-text">One token, <code>sage</code>, as it appears in the contract and in each platform that paints it. Tailwind classes resolve to the CSS variable, so a theme change reaches every utility.</p>
         <div class="ds-codes">
-          <figure class="ds-code"><figcaption>Contract &middot; tokens.json</figcaption><pre><code>"sage": {
+          <figure class="ds-code"><figcaption>Contract &middot; tokens.json</figcaption><pre tabindex="0"><code>"sage": {
   "$type": "color",
   "$value": { "oklch": "0.52 0.075 162",
               "hex": "#3D765C" }
 }</code></pre></figure>
-          <figure class="ds-code"><figcaption>CSS variable &middot; web</figcaption><pre><code>:root { --sage: oklch(0.52 0.075 162); }
+          <figure class="ds-code"><figcaption>CSS variable &middot; web</figcaption><pre tabindex="0"><code>:root { --sage: oklch(0.52 0.075 162); }
 
 .pill { background: var(--sage); }</code></pre></figure>
-          <figure class="ds-code"><figcaption>Tailwind class &middot; web</figcaption><pre><code>/* tailwind.config.js */
+          <figure class="ds-code"><figcaption>Tailwind class &middot; web</figcaption><pre tabindex="0"><code>/* tailwind.config.js */
 sage: { DEFAULT: 'var(--sage)',
         deep: 'var(--sage-deep)' }
 
 &lt;button class="bg-sage text-paper"&gt;</code></pre></figure>
-          <figure class="ds-code"><figcaption>Dart constant &middot; Flutter</figcaption><pre><code>static const Color sage     = Color(0xFF3D765C);
+          <figure class="ds-code"><figcaption>Dart constant &middot; Flutter</figcaption><pre tabindex="0"><code>static const Color sage     = Color(0xFF3D765C);
 static const Color sageDeep = Color(0xFF074F35);</code></pre></figure>
-          <figure class="ds-code"><figcaption>Email class &middot; hex only</figcaption><pre><code>.email-sage { color: #3D765C; }
+          <figure class="ds-code"><figcaption>Email class &middot; hex only</figcaption><pre tabindex="0"><code>.email-sage { color: #3D765C; }
 .email-sage-deep { color: #074F35; }</code></pre></figure>
         </div>
         <p class="ds-fine ds-fine--page">Because no codegen step exists, the mirroring is checked by a script that compares the real CSS, Tailwind config, Dart constants and email utilities with the contract.</p>
-        <a href="case-halopt.html#system" class="ds-back ds-back--end">&larr; Back to the HaloPT case</a>
       </div>
     </section>
+
+    <a href="case-halopt.html#system" class="next-project" style="--tint:#6FA98B">
+      <div class="next-project__copy">
+        <p class="next-project__label">Back to the case</p>
+        <p class="next-project__title">See the system at work in HaloPT &rarr;</p>
+      </div>
+      <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/mocks/halopt-hero.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
+    </a>
 
   </main>
 
@@ -574,5 +598,6 @@ static const Color sageDeep = Color(0xFF074F35);</code></pre></figure>
   </footer>
 
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

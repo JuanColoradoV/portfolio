@@ -2,7 +2,7 @@
 (function () {
   var links = {};
   document.querySelectorAll('.site-head nav a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-  var map = { top: 'work', work: 'work', more: 'work', 'brand-web': 'work', live: 'work', experience: 'experience', contact: 'contact' };
+  var map = { top: 'work', work: 'work', 'design-systems': 'design-systems', more: 'work', 'brand-web': 'work', live: 'work', experience: 'experience', contact: 'contact' };
   var current = null;
   function set(key) {
     if (key === current || !links[key]) return;

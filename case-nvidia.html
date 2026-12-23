@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NVIDIA Supply Chain Intelligence, Enterprise AI UX · Case Study | Juan David Colorado</title>
   <meta name="description" content="Leading the UX transformation of NVIDIA’s supply-chain intelligence platform: from a flat interface to a task-oriented SAP Fiori dashboard for global supply-chain teams.">
@@ -33,15 +33,14 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -71,6 +70,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="index.html#case-nvidia"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="dock__long">All</span> work</span></a><a href="case-pd-design-team.html"><span>Next<span class="dock__long"> case</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
   <!-- Main Content -->
   <main id="main">
@@ -78,7 +80,7 @@
     <article>
     <section id="case-nvidia" class="case-hero">
       <div class="case-hero__inner" data-spec="NDA as a design decision: redact, never fake">
-        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <a href="index.html#case-nvidia" class="case-hero__back">&larr; Back to all work</a>
         <img src="assets/nvidia/Logo@2x.png" alt="NVIDIA" class="case-hero__logo case-hero__logo--nvidia" width="429" height="243" decoding="async">
 
         <div class="nda-badge">
@@ -108,11 +110,18 @@
             <span class="case-meta__value">Figma, SAP Fiori, Atomic Design</span>
           </div>
         </div>
+      </div>
+      <div class="stage" style="--tint:#8FAE4A;--ar:2400/1350;--k:0.5625">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
         <div class="case-hero__cover">
           <picture>
             <img src="assets/mocks/nvidia-redacted.webp" alt="Redacted recreation of the NVIDIA supply-chain assistant in a browser window; no client data" width="2400" height="1350" loading="eager" decoding="async">
           </picture>
         </div>
+          <img class="stage__mirror" src="assets/mocks/nvidia-redacted.webp" alt="" width="2400" height="1350" decoding="async">
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </section>
 
@@ -127,7 +136,7 @@
 
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">A global supply chain team needed faster, more confident decisions.</h2>
+        <h2 class="case-section__heading" id="a-global-supply-chain-team-needed">A global supply chain team needed faster, more confident decisions.</h2>
         <p class="case-section__text">I led design and product strategy for NVIDIA's supply-chain intelligence platform, an enterprise AI analytics tool for supply-chain operations. It served global teams making high-stakes operational decisions on AI-generated insights and real-time data.</p>
         <p class="case-section__text">The existing interface was flat and unstructured; information was presented without hierarchy, forcing users to mentally organize data before they could act on it. This slowed decision-making and increased error rates, particularly for cross-functional teams who needed different views of the same data.</p>
       </div>
@@ -145,7 +154,7 @@
 
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Enterprise structure meets AI-powered intelligence.</h2>
+        <h2 class="case-section__heading" id="enterprise-structure-meets-ai-powered-intelligence">Enterprise structure meets AI-powered intelligence.</h2>
         <p class="case-section__text"><strong>SAP Fiori as the structural foundation.</strong> I selected SAP Fiori as the design framework for two reasons: it is the enterprise standard that supply chain teams already understand, and its structured dashboard patterns (Overview Pages, Object Pages, List Reports) map directly to supply chain decision-making workflows.</p>
         <p class="case-section__text"><strong>Navigation overhaul.</strong> I restructured the platform's IA from a flat list of features into a task-oriented hierarchy. Users no longer navigated by feature name; they navigated by decision type: "What needs my attention?", "What is the current status?", "What action should I take?"</p>
         <p class="case-section__text"><strong>AI integration patterns.</strong> I designed interaction patterns for AI-generated recommendations that maintained user agency. The AI surfaced insights, but humans made the final decisions, with clear confidence indicators and the ability to drill into the underlying data.</p>
@@ -178,7 +187,7 @@
 
     <div class="case-section section--alt">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Designing trust into every AI interaction.</h2>
+        <h2 class="case-section__heading" id="designing-trust-into-every-ai-interaction">Designing trust into every AI interaction.</h2>
         <ul class="case-bullets">
           <li><strong>Deep Reasoning UI:</strong> the conversational AI end-to-end: onboarding prompts, step-by-step reasoning, structured data tables, and suggested follow-ups, each with transparent reasoning and confidence indicators.</li>
           <li><strong>Guardrails &amp; safety:</strong> off-topic and restricted-data queries handled gracefully: the AI explains <em>why</em> and offers in-scope alternatives instead of failing silently.</li>
@@ -224,12 +233,13 @@
       </div>
     </div>
 
-    <a href="case-pd-design-team.html" class="next-project">
-      <div>
+    <a href="case-pd-design-team.html" class="next-project" style="--tint:#FF6A3C">
+        <div class="next-project__copy">
         <p class="next-project__label">Next case study</p>
         <p class="next-project__title">pd-design-team: a design team, written for AI agents &rarr;</p>
       </div>
-    </a>
+        <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/pd-design-team/cover.webp" alt="" width="1600" height="800" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
+      </a>
     </article>
 
   </main>
@@ -263,5 +273,6 @@
     <button class="lightbox__close" aria-label="Close">&times;</button>
   </div>
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

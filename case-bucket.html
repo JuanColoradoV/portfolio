@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bucket.io — AI-powered blueprint generation · Case Study | Juan David Colorado</title>
   <meta name="description" content="Redesigning a complex AI configuration process into an accessible guided funnel, validated through interactive prototyping before engineering investment.">
@@ -33,15 +33,14 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -71,6 +70,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="index.html#case-bucket"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="dock__long">All</span> work</span></a><a href="case-yma.html"><span>Next<span class="dock__long"> case</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
   <!-- Main Content -->
   <main id="main">
@@ -78,7 +80,7 @@
     <article>
     <section id="case-bucket" class="case-hero">
       <div class="case-hero__inner" data-spec="prototype-first: validated before a line of code">
-        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <a href="index.html#case-bucket" class="case-hero__back">&larr; Back to all work</a>
         <img src="assets/bucket/Brand.png" alt="Bucket.io — Quizzes that convert" class="case-hero__logo case-hero__logo--lg" width="780" height="206" decoding="async">
         <p class="case-hero__company">Ideaware &middot; Client: Bucket.io &middot; Sep 2023 &ndash; May 2024</p>
         <h1 class="case-hero__title">AI-powered blueprint generation</h1>
@@ -102,11 +104,18 @@
             <span class="case-meta__value">Figma, Prototyping</span>
           </div>
         </div>
+      </div>
+      <div class="stage" style="--tint:#F08A3C;--ar:2400/1350;--k:0.5625">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
         <div class="case-hero__cover">
           <picture>
             <img src="assets/mocks/bucket-hero.webp" alt="Bucket.io Blueprints dashboard and Manage your Blueprints table in two browser windows" width="2400" height="1350" loading="eager" decoding="async">
           </picture>
         </div>
+          <img class="stage__mirror" src="assets/mocks/bucket-hero.webp" alt="" width="2400" height="1350" decoding="async">
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </section>
 
@@ -145,7 +154,7 @@
 
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Making AI content creation accessible to non-technical users.</h2>
+        <h2 class="case-section__heading" id="making-ai-content-creation-accessible-to">Making AI content creation accessible to non-technical users.</h2>
         <p class="case-section__text">Bucket.io uses AI to automatically generate marketing documents (webinar outlines, enrollment scripts, attraction funnels) based on user inputs. The existing workflow required users to navigate a multi-step configuration process that was confusing, particularly for users without technical backgrounds.</p>
         <p class="case-section__text">Drop-off rates were high in the middle of the funnel. Users frequently misconfigured parameters, leading to poor AI output quality and frustration.</p>
       </div>
@@ -163,7 +172,7 @@
 
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Journey mapping to find the friction. Prototypes to prove the fix.</h2>
+        <h2 class="case-section__heading" id="journey-mapping-to-find-the-friction">Journey mapping to find the friction. Prototypes to prove the fix.</h2>
         <p class="case-section__text"><strong>Journey mapping</strong> revealed three critical friction points: blueprint selection (too many options, no guidance), question configuration (unclear what each parameter affected), and result interpretation (no way to refine output without starting over).</p>
         <p class="case-section__text"><strong>Guided funnel redesign.</strong> I restructured the flow with clear progress indication. Each step had a single focus: select blueprint type, answer guided questions, review the AI-generated result, then refine or regenerate.</p>
         <p class="case-section__text"><strong>Prototype-driven validation.</strong> Before engineering investment, I delivered high-fidelity interactive prototypes that stakeholders could test with real scenarios. This made the trade-offs visible and gave the team a concrete direction to evaluate.</p>
@@ -181,7 +190,7 @@
     </div>
 
     <!-- Bucket.io: Detailed wireframe states -->
-    <div class="case-image-grid fade-in-stagger">
+    <div class="case-image-grid theater">
       <div class="case-image" role="button" tabindex="0">
         <div class="case-image__container case-image__container--contained">
           <picture>
@@ -196,7 +205,7 @@
     <!-- Design Decisions -->
     <div class="case-section section--alt">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Two prototypes evaluated before engineering.</h2>
+        <h2 class="case-section__heading" id="two-prototypes-evaluated-before-engineering">Two prototypes evaluated before engineering.</h2>
         <p class="case-section__text"><strong>Option A &middot; Guided Simplicity:</strong> A linear 4-step funnel optimized for first-time users. Each step had a single focus, contextual help, and inline validation. This option prioritized reducing configuration errors and minimizing time-to-first-output.</p>
         <p class="case-section__text"><strong>Option B &middot; Power Dashboard:</strong> A configurable workspace for repeat users who needed more control over parameters. This option exposed advanced settings upfront while maintaining the guided flow as an optional onboarding path.</p>
         <p class="case-section__text">Stakeholders evaluated both high-fidelity Figma prototypes using realistic scenarios before engineering began.</p>
@@ -294,17 +303,18 @@
     <!-- Reflection -->
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Reflection.</h2>
+        <h2 class="case-section__heading" id="reflection">Reflection.</h2>
         <p class="case-section__text">This project reinforced that the highest-leverage design work often happens before any screen is designed. The journey mapping phase took two weeks, and it gave design and engineering a shared view of the right problems to solve before any screen was built. If I did this project again, I would have pushed to run a live A/B test between the two design options with real users rather than relying solely on stakeholder evaluation; the data would have made the final decision more defensible.</p>
       </div>
     </div>
 
-    <a href="case-yma.html" class="next-project">
-      <div>
+    <a href="case-yma.html" class="next-project" style="--tint:#D9A05B">
+        <div class="next-project__copy">
         <p class="next-project__label">Next case study</p>
         <p class="next-project__title">YMA / Smartel: designing an AI ecosystem from zero to one &rarr;</p>
       </div>
-    </a>
+        <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/mocks/yma-hero.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
+      </a>
     </article>
 
   </main>
@@ -338,5 +348,6 @@
     <button class="lightbox__close" aria-label="Close">&times;</button>
   </div>
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

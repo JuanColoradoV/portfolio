@@ -1,0 +1,106 @@
+/* The design system page: the system assembles as you read. Every moving part is the token it documents.
+   The still page is the finished state. */
+/* opening: same dark room as the cases, in the product's own sage */
+.ds-page main.ds .ds-hero{padding-bottom:0;border:0;background:var(--case-ink);--ink:#F4EFE6;--ink-2:#D9D1C4;--ink-3:#B8AFA2;--paper:#17140F;--paper-2:#2A251E;--rule-strong:rgba(244,239,230,.3);--sage-deep:#A2D1B8;--sage-soft:#24382E;--sage-edge:#4E7F67}
+/* the kit between the brackets is live HTML, so it stays sharp at any size */
+.case-v2 .stage .ds-kit{container-type:inline-size;aspect-ratio:16/9;background:#FBFAF7!important;color:#16100D}
+.ds-kit__in{display:grid;grid-template-columns:1.05fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:1.6cqw;height:100%;padding:1.6cqw}
+.ds-kit__aa{grid-row:1/3;display:flex;flex-direction:column;justify-content:space-between;padding:2.4cqw;border-radius:1.4cqw;background:#074F35;color:#FBFAF7}
+.ds-kit__aa b{margin-top:1.2cqw;font:400 19cqw/.9 var(--spec-serif);letter-spacing:-.05em}
+.ds-kit__aa span{font:400 3.1cqw/1.1 var(--spec-serif);letter-spacing:-.015em}
+.ds-kit__cols{grid-column:2/4;display:grid;grid-template-columns:repeat(6,1fr);overflow:hidden;border-radius:1.4cqw}
+.ds-kit__card{display:flex;flex-direction:column;justify-content:space-between;padding:2cqw;border:1px solid #DAD7D0;border-radius:1.4cqw;background:#FBFAF7}
+.ds-kit__card strong{display:block;font:400 2.7cqw/1.1 var(--spec-serif);letter-spacing:-.015em}
+.ds-kit__card small{display:block;margin-top:.6cqw;font:400 1.55cqw/1.4 var(--jdc-sans);color:#67625F}
+.ds-kit__btn{align-self:start;padding:1.1cqw 1.8cqw;border-radius:1cqw;background:#3D765C;color:#FBFAF7;font:500 1.6cqw/1 var(--jdc-sans)}
+.ds-kit__pills{display:flex;flex-wrap:wrap;gap:.8cqw}
+.ds-kit__pills i{padding:.7cqw 1.2cqw;border-radius:9cqw;font:500 1.45cqw/1 var(--jdc-sans);font-style:normal}
+
+/* chapter light, as in the cases */
+.ds-h2{position:relative}
+.ds-h2::before{content:'';position:absolute;right:calc(100% + 1.4rem);top:.5em;width:50vw;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--jdc-colorado),#E9A23B);box-shadow:0 0 14px rgba(233,122,44,.55)}
+.ds-h2::after{content:'';position:absolute;right:calc(100% + 1.4rem - 6px);top:calc(.5em - 5px);width:13px;height:13px;border-radius:50%;background:#FFC36B;box-shadow:0 0 18px 5px rgba(233,122,44,.6)}
+@media(max-width:1300px){.ds-h2::before,.ds-h2::after{display:none}}
+.ds-page main.ds{overflow-x:clip}
+
+/* motion tokens: each one runs at its real duration and curve */
+.ds-motion li{position:relative}
+.mo{position:relative;display:block;height:10px;margin-top:.55rem;border-radius:9px;background:var(--paper-3)}
+.mo::before{content:'';position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--sage)}
+.mo b{position:absolute;inset:0;display:block}
+.mo b::before{content:'';position:absolute;right:0;top:-3px;width:16px;height:16px;border-radius:50%;background:var(--sage-deep)}
+.mo-play{min-height:44px;margin-top:1rem;padding:.5rem 1.1rem;border:1px solid var(--rule-strong);border-radius:var(--r-2);background:var(--paper);color:var(--ink);font:500 .875rem/1 var(--sans);cursor:pointer}
+.mo-play:hover{background:var(--sage-soft);border-color:var(--sage-edge)}
+
+/* last chapter: one token lights every surface */
+.ds-page main.ds #code{border:0;background:var(--case-ink);--ink:#F4EFE6;--ink-2:#D9D1C4;--ink-3:#B8AFA2;--paper-3:#2E2820;--sage-deep:#A2D1B8}
+#code .ds-codes{position:relative;padding-top:3.2rem}
+#code .ds-codes::before{content:'';position:absolute;left:0;right:0;top:1.2rem;height:3px;border-radius:3px;background:linear-gradient(90deg,#3D765C,#A2D1B8);box-shadow:0 0 16px 2px rgba(111,169,139,.6)}
+#code .ds-code{border:1px solid rgba(162,209,184,.34);background:#1E1A14;box-shadow:0 0 60px -18px rgba(111,169,139,.55)}
+#code .ds-code figcaption{display:flex;align-items:center;gap:.7rem;color:#C9C1B5}
+#code .ds-code figcaption::before{content:'';flex:none;width:14px;height:14px;border-radius:4px;background:#3D765C;box-shadow:0 0 0 1px rgba(162,209,184,.6)}
+.ds-page .next-project{border-top:1px solid rgba(244,239,230,.14)}
+
+@media screen and (prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+  .ds-h2{view-timeline:--h block;animation:ds-head linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+  @keyframes ds-head{from{translate:0 18px;opacity:.15}to{translate:none;opacity:1}}
+  .ds-h2::before{transform-origin:0 50%;animation:line-in linear both;animation-timeline:--h;animation-range:entry 0% cover 34%}
+  .ds-h2::after{animation:tip-in linear both;animation-timeline:--h;animation-range:entry 0% cover 34%}
+
+  /* inside the brackets: color pours, letters stand up */
+  .ds-kit__cols i{animation:pour linear both;animation-timeline:--stage;animation-range:contain calc(4% + var(--i)*5%) contain calc(34% + var(--i)*6%)}
+  .ds-kit__aa b{animation:kit-aa linear both;animation-timeline:--stage;animation-range:contain 0% contain 55%}
+  @keyframes kit-aa{from{transform:translateY(28%) scale(.5);opacity:0}to{transform:none;opacity:1}}
+  .ds-kit__card{animation:kit-card linear both;animation-timeline:--stage;animation-range:contain calc(18% + var(--i)*10%) contain calc(50% + var(--i)*10%)}
+  @keyframes kit-card{from{transform:translateY(40%);opacity:0}to{transform:none;opacity:1}}
+
+  /* swatches: the cards deal out, the color fills each chip */
+  .sw,.ds-surface,.ds-family,.rd,.sh{--i:0;view-timeline:--it block;animation:deal linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+  :is(.sws,.ds-surfaces,.ds-families,.ds-radii,.ds-shadows)>:nth-child(5n+2){--i:1}
+  :is(.sws,.ds-surfaces,.ds-families,.ds-radii,.ds-shadows)>:nth-child(5n+3){--i:2}
+  :is(.sws,.ds-surfaces,.ds-families,.ds-radii,.ds-shadows)>:nth-child(5n+4){--i:3}
+  :is(.sws,.ds-surfaces,.ds-families,.ds-radii,.ds-shadows)>:nth-child(5n+5){--i:4}
+  @keyframes deal{from{translate:0 calc(50px + var(--i)*34px);rotate:calc(1deg + var(--i)*.7deg)}to{translate:none;rotate:none}}
+  .sw__chip{animation:pour linear both;animation-timeline:--it;animation-range:entry 30% cover calc(28% + var(--i)*2%)}
+  @keyframes pour{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+
+  /* type sets itself */
+  .ds-family__sample{transform-origin:0 100%;animation:aa linear both;animation-timeline:--it;animation-range:entry 20% cover 32%}
+  @keyframes aa{from{transform:scale(.35)}to{transform:none}}
+  .ty{view-timeline:--ty block}
+  .ty__sample{width:fit-content;max-width:100%;animation:set-type linear both;animation-timeline:--ty;animation-range:entry 20% cover 34%}
+  @keyframes set-type{from{clip-path:inset(-20% 100% -20% -2%)}to{clip-path:inset(-20% -4% -20% -2%)}}
+
+  /* space grows from its base unit, corners turn, paper lifts */
+  .sp{view-timeline:--sp block}
+  .sp__bar{transform-origin:0 50%;animation:grow linear both;animation-timeline:--sp;animation-range:entry 0% cover 30%}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+  .rd__box{animation:turn linear both;animation-timeline:--it;animation-range:entry 40% cover 38%}
+  @keyframes turn{from{border-radius:0;background:var(--paper-3)}}
+  .sh__box{animation:lift linear both;animation-timeline:--it;animation-range:entry 50% cover 40%}
+  @keyframes lift{from{box-shadow:0 0 0 1px var(--rule),0 0 0 rgba(40,30,20,0);transform:translateY(16px)}}
+  .tt__box{animation:touch linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+  @keyframes touch{from{scale:.3}to{scale:none}}
+
+  /* components stand up from the page */
+  .ds-demo{animation:stand linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,460px)}
+  @keyframes stand{from{transform:perspective(1400px) translateY(70px) rotateX(14deg) scale(.93)}to{transform:none}}
+  .pill,.ds-row .btn{animation:pop linear both;animation-timeline:view();animation-range:entry 60% cover 26%}
+  @keyframes pop{from{scale:.6}to{scale:none}}
+
+  /* contrast: each pair is checked, one row after another */
+  .ds-tablewrap{view-timeline:--tb block}
+  .ds-table tbody tr{--i:0}.ds-table tbody tr:nth-child(2){--i:1}.ds-table tbody tr:nth-child(3){--i:2}.ds-table tbody tr:nth-child(4){--i:3}.ds-table tbody tr:nth-child(5){--i:4}.ds-table tbody tr:nth-child(6){--i:5}.ds-table tbody tr:nth-child(7){--i:6}.ds-table tbody tr:nth-child(8){--i:7}.ds-table tbody tr:nth-child(9){--i:8}.ds-table tbody tr:nth-child(10){--i:9}.ds-table tbody tr:nth-child(11){--i:10}.ds-table tbody tr:nth-child(12){--i:11}.ds-table tbody tr:nth-child(13){--i:12}.ds-table tbody tr:nth-child(14){--i:13}
+  .ds-table .ct__chip,.ds-table .ct__tag{display:inline-grid;animation:check linear both;animation-timeline:--tb;animation-range:entry calc(2% + var(--i)*6%) entry calc(14% + var(--i)*6%)}
+  .ds-table .ct__tag{animation-name:stamp}
+  @keyframes check{from{scale:.2;rotate:-40deg}to{scale:none;rotate:none}}
+  @keyframes stamp{from{clip-path:inset(0 100% 0 0 round 99px)}to{clip-path:inset(0 0 0 0 round 99px)}}
+
+  /* the sage line runs, and each surface receives the token */
+  .ds-codes{view-timeline:--cd block}
+  #code .ds-codes::before{transform-origin:0 50%;animation:grow linear both;animation-timeline:--cd;animation-range:entry 0% cover 46%}
+  #code .ds-code{view-timeline:--fg block;animation:receive linear both;animation-timeline:view();animation-range:entry 0% cover 34%}
+  @keyframes receive{from{translate:0 60px;border-color:rgba(162,209,184,.06);box-shadow:0 0 0 0 rgba(111,169,139,0)}}
+  #code .ds-code figcaption::before{animation:token-on linear both;animation-timeline:--fg;animation-range:entry 40% cover 38%}
+  @keyframes token-on{from{scale:.2;background:#3a342b}to{scale:none;background:#3D765C}}
+}}

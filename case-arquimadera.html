@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arquimadera · Designed to be found, built to show the work · Case Study | Juan David Colorado</title>
   <meta name="description" content="I designed and coded the website of an interiors and carpentry studio in Medellín, built its design system, and keep tuning its SEO. Lighthouse and search evidence measured 14 December 2026.">
@@ -33,16 +33,15 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
   <link rel="stylesheet" href="css/case-arquimadera.css?v=5">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -72,6 +71,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="index.html#case-arquimadera"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="dock__long">All</span> work</span></a><a href="case-bruja.html"><span>Next<span class="dock__long"> case</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
   <!-- Main Content -->
   <main id="main">
@@ -79,7 +81,7 @@
     <article>
     <section id="case-arquimadera" class="case-hero">
       <div class="case-hero__inner">
-        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <a href="index.html#case-arquimadera" class="case-hero__back">&larr; Back to all work</a>
         <p class="case-hero__company">Arquimadera &middot; Medellín, Colombia &middot; Jun 2026 &ndash; ongoing</p>
         <h1 class="case-hero__title">Designed to be found, built to show the work</h1>
         <p class="case-hero__subtitle">Arquimadera is an interiors and custom-carpentry studio in Medellín. I designed and coded its website, design system included, and I keep tuning its search visibility. This page shows what I built, what I measured on 14 December 2026, and where the evidence stops.</p>
@@ -102,11 +104,18 @@
             <span class="case-meta__value">Next.js, React, Tailwind, GSAP, Cloudflare Workers</span>
           </div>
         </div>
+      </div>
+      <div class="stage" style="--tint:#C98A5A;--ar:2400/1350;--k:0.5625">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
         <div class="case-hero__cover">
           <picture>
             <img src="assets/mocks/arquimadera-hero.webp" alt="The Arquimadera website on a laptop and a phone: a 3D render of a walnut kitchen beside the headline Diseñamos lo que se ve y lo que se guarda" width="2400" height="1350" loading="eager" decoding="async">
           </picture>
         </div>
+          <img class="stage__mirror" src="assets/mocks/arquimadera-hero.webp" alt="" width="2400" height="1350" decoding="async">
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </section>
 
@@ -143,7 +152,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <p class="arq-kicker">The problem</p>
-        <h2 class="case-section__heading">Good work, hard to find, hard to judge.</h2>
+        <h2 class="case-section__heading" id="good-work-hard-to-find-hard">Good work, hard to find, hard to judge.</h2>
         <p class="case-section__text">Arquimadera designs interiors and builds the furniture in them: kitchens, closets, entertainment centers and commercial counters, cut by machine from the studio&rsquo;s own drawings. Its clients are homeowners and construction companies, and most of the real conversations happen on WhatsApp.</p>
         <p class="case-section__text">The studio needed two things from a website. First, to be <strong>found locally</strong>: someone in Medellín searching for interiors or custom furniture should be able to land on it. Second, to <strong>show the work before asking for anything</strong>, so a builder can check quality and a homeowner can picture the result before writing.</p>
         <p class="case-section__text">An earlier version of the site existed. I replaced its pages with a single, ordered home page and redirected the old addresses to it, so search engines and visitors would see one clear site instead of several thin pages.</p>
@@ -154,7 +163,7 @@
     <div class="case-section section--alt">
       <div class="case-section__inner">
         <p class="arq-kicker">My role</p>
-        <h2 class="case-section__heading">Design, build and keep tuning.</h2>
+        <h2 class="case-section__heading" id="design-build-and-keep-tuning">Design, build and keep tuning.</h2>
         <p class="case-section__text">I worked on three layers, and the same person owning all three is what made the SEO decisions cheap to ship.</p>
         <ul class="arq-list">
           <li><strong>Design:</strong> the visual direction, the design system, every section of the home page, and the labeling rules for photos and renders.</li>
@@ -169,7 +178,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <p class="arq-kicker">Design system</p>
-        <h2 class="case-section__heading">A printed monograph for a studio.</h2>
+        <h2 class="case-section__heading" id="a-printed-monograph-for-a-studio">A printed monograph for a studio.</h2>
         <p class="case-section__text">The brief language settled early: refined, architectural, warm. The reference was a printed studio book, with numbered plates and discreet captions, rather than the dark-hero luxury template that most interior sites converge on. I wrote that down as anti-references so later decisions had something to be checked against.</p>
         <p class="case-section__text">The system lives in code, as custom properties and a small set of type roles, so design and implementation cannot drift apart.</p>
       </div>
@@ -203,7 +212,7 @@
     <div class="case-section section--alt">
       <div class="case-section__inner">
         <p class="arq-kicker">Build decisions</p>
-        <h2 class="case-section__heading">Static, fast and accessible by default.</h2>
+        <h2 class="case-section__heading" id="static-fast-and-accessible-by-default">Static, fast and accessible by default.</h2>
         <h3 class="arq-h3">Stack</h3>
         <p class="case-section__text">Next.js 16 and React 19 exported to plain static files, styled with Tailwind 4, with GSAP animation driven by a single set of data attributes. A Cloudflare Worker serves the files, and a push to the main branch builds and deploys. A static site has no database or admin panel to maintain or attack.</p>
         <h3 class="arq-h3">Performance</h3>
@@ -247,7 +256,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <p class="arq-kicker">SEO work</p>
-        <h2 class="case-section__heading">Technical, local and content, in that order.</h2>
+        <h2 class="case-section__heading" id="technical-local-and-content-in-that">Technical, local and content, in that order.</h2>
         <h3 class="arq-h3">Technical</h3>
         <ul class="arq-list">
           <li><strong>Structured data:</strong> a HomeAndConstructionBusiness record with coordinates, service areas, founder and four services, plus a FAQPage record.</li>
@@ -300,7 +309,7 @@
     <div class="case-section section--alt">
       <div class="case-section__inner">
         <p class="arq-kicker">Results</p>
-        <h2 class="case-section__heading">What I can say so far.</h2>
+        <h2 class="case-section__heading" id="what-i-can-say-so-far">What I can say so far.</h2>
         <p class="case-section__text">The technical foundation is in place and measurable: the site is fast, passes Lighthouse&rsquo;s accessibility and SEO audits, and exposes structured data a search engine can read. For the studio&rsquo;s own name plus &ldquo;Medellín&rdquo;, the homepage was the top result on DuckDuckGo on the day I checked.</p>
         <p class="arq-note">Scope: this page reports Lighthouse scores and a brand-name search on DuckDuckGo. It has no Google rankings, clicks or leads; the site is two months old in its current form.</p>
       </div>
@@ -310,7 +319,7 @@
     <div class="case-section">
       <div class="case-section__inner">
         <p class="arq-kicker">What&rsquo;s next</p>
-        <h2 class="case-section__heading">Measure the part that matters.</h2>
+        <h2 class="case-section__heading" id="measure-the-part-that-matters">Measure the part that matters.</h2>
         <ul class="arq-list">
           <li><strong>Search Console baseline:</strong> record impressions, clicks and average position for non-brand queries such as custom kitchens and closets in Medellín, and review them monthly.</li>
           <li><strong>Reviews and photos on the Google profile:</strong> client reviews are the strongest local signal the studio does not yet control from the site.</li>
@@ -321,12 +330,13 @@
       </div>
     </div>
 
-    <a href="case-bruja.html" class="next-project">
-      <div>
+    <a href="case-bruja.html" class="next-project" style="--tint:#8F74D8">
+        <div class="next-project__copy">
         <p class="next-project__label">Next case study</p>
         <p class="next-project__title">Bruja Mística: a knot drawn to hold together &rarr;</p>
       </div>
-    </a>
+        <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/mocks/bruja-hero.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
+      </a>
     </article>
 
   </main>
@@ -360,5 +370,6 @@
     <button class="lightbox__close" aria-label="Close">&times;</button>
   </div>
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

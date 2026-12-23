@@ -26,15 +26,16 @@
 .case-v2 a:focus-visible,.case-v2 button:focus-visible{outline:3px solid var(--case-blue);outline-offset:4px}
 
 /* Floating portfolio navigation */
-.case-v2 .nav{top:16px;left:max(16px,calc((100vw - var(--case-max))/2));right:max(16px,calc((100vw - var(--case-max))/2));width:auto;height:64px;border:1px solid rgba(244,239,230,.16);border-radius:var(--case-radius-md);background:rgba(23,20,15,.88);box-shadow:0 14px 38px rgba(0,0,0,.2);backdrop-filter:blur(20px) saturate(1.3)}
-.case-v2 .nav__inner{max-width:none;height:100%;padding:0 20px;gap:1rem}
+.case-v2 .nav{top:16px;left:max(16px,calc((100vw - var(--case-max))/2));right:max(16px,calc((100vw - var(--case-max))/2));width:auto;min-height:64px;border:1px solid rgba(244,239,230,.16);border-radius:var(--case-radius-md);background:rgba(23,20,15,.88);box-shadow:0 14px 38px rgba(0,0,0,.2);backdrop-filter:blur(20px) saturate(1.3)}
+.case-v2 .nav__inner{max-width:none;min-height:62px;flex-wrap:wrap;padding:0 20px;gap:1rem}
 .case-v2 .nav__name{min-height:44px;margin-right:auto;display:flex;align-items:center;gap:.7rem;color:var(--case-paper);font-family:var(--jdc-sans);text-decoration:none}
 .case-v2 .nav__name img{width:auto;height:30px;flex:none}
 .case-v2 .nav__brand-copy{display:grid;gap:.18rem;font-size:.88rem;font-weight:470;letter-spacing:.015em;line-height:1}
 .case-v2 .nav__brand-copy b{font-weight:760}
 .case-v2 .nav__brand-copy small{font-family:var(--jdc-mono);font-size:.54rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:#A39A8C}
 .case-v2 .theme-toggle,.case-v2 .nav__indicator{display:none!important}
-.case-v2 .nav__links{align-items:center;gap:1.55rem}
+.case-v2 .nav__links{flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:1.55rem;margin-left:auto}
+.case-v2 .nav__link{white-space:nowrap}
 .case-v2 .nav__link{min-height:44px;padding:.7rem 0;display:inline-flex;align-items:center;color:var(--jdc-on-ink-soft);font-family:var(--jdc-mono);font-size:.64rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
 .case-v2 .nav__link::after{display:none}
 .case-v2 .nav__link:hover,.case-v2 .nav__link--active{color:var(--case-white)}
@@ -109,10 +110,10 @@
 }
 
 @media(max-width:700px){
-  .case-v2 .nav{top:10px;left:10px;right:10px;height:58px;border-radius:var(--case-radius-md)}
-  .case-v2 .nav__inner{padding:0 10px}.case-v2 .nav__name{gap:.5rem}.case-v2 .nav__name img{width:auto;height:26px}.case-v2 .nav__brand-copy{font-size:.76rem}.case-v2 .nav__brand-copy small{display:none}
+  .case-v2 .nav{top:10px;left:10px;right:10px;min-height:58px;border-radius:var(--case-radius-md)}
+  .case-v2 .nav__inner{min-height:56px;padding:0 10px}.case-v2 .nav__name{gap:.5rem}.case-v2 .nav__name img{width:auto;height:26px}.case-v2 .nav__brand-copy{font-size:.76rem}.case-v2 .nav__brand-copy small{display:none}
   .case-v2 .nav__links{display:flex!important;flex-direction:row;position:static;width:auto;padding:0;background:transparent;box-shadow:none;opacity:1;visibility:visible;pointer-events:auto;transform:none;transition:none}.case-v2 .nav__toggle{display:none}.case-v2 .nav__links li{display:none!important}.case-v2 .nav__links li:nth-last-child(2),.case-v2 .nav__links li:nth-last-child(3){display:block!important}.case-v2 .nav__links li:nth-last-child(2) .nav__link{padding:.6rem .68rem}.case-v2 .nav__links li:nth-last-child(3) .nav__link{padding:.6rem .55rem}.case-v2 .nav__links li:first-child{display:block!important}.case-v2 .nav__links{gap:.15rem}.case-v2 .nav__links li:first-child .nav__link{padding:.6rem .55rem}
-  .case-v2 .case-hero{padding:92px 16px 40px}.case-v2 .case-hero__back{margin-bottom:1.5rem}.case-v2 .case-hero__title{font-size:clamp(3rem,14vw,4.4rem)}.case-v2 .case-hero__subtitle{font-size:1rem}
+  .case-v2 .case-hero{padding:max(92px,11rem - 84px) 16px 40px}.case-v2 .case-hero__back{margin-bottom:1.5rem}.case-v2 .case-hero__title{font-size:clamp(3rem,14vw,4.4rem)}.case-v2 .case-hero__subtitle{font-size:1rem}
   .case-v2 .case-meta{grid-template-columns:1fr}.case-v2 .case-meta__item{min-height:82px;border-right:0;border-bottom:1px solid rgba(244,239,230,.16)}.case-v2 .case-meta__item:last-child{border-bottom:0}
   .case-v2 .case-hero__cover{border-radius:var(--case-radius-md)}
   .case-v2 .case-tldr{padding-inline:10px;padding-bottom:40px}.case-v2 .case-tldr__inner{grid-template-columns:1fr;padding:.75rem}.case-v2 .case-tldr__col{padding:1rem;border-right:0;border-bottom:1px solid rgba(23,20,15,.22)}.case-v2 .case-tldr__col:last-child{border-bottom:0}
@@ -189,7 +190,8 @@
 /* 2026-12-14: presented UI screenshots. case-image--frame = light browser frame
    (slim bar, three dots, rounded corners, soft shadow); case-image--phone = phone bezel.
    Boards, diagrams and mockups do not get these classes. Images stay whole (contain). */
-html .case-v2 .case-image.case-image--frame>img{
+html .case-v2 .case-image.case-image--frame>img,
+html .case-v2 .case-image.case-image--frame>.case-image__container>img{
   display:block;width:100%;height:auto;box-sizing:border-box;padding-top:28px;border-radius:12px;
   background:radial-gradient(circle 4.5px at 18px 14px,#d0cdc6 96%,transparent),radial-gradient(circle 4.5px at 34px 14px,#d0cdc6 96%,transparent),radial-gradient(circle 4.5px at 50px 14px,#d0cdc6 96%,transparent),#efeeea;
   box-shadow:0 0 0 1px rgba(0,0,0,.08),0 28px 48px -22px rgba(10,14,12,.4),0 8px 18px -10px rgba(10,14,12,.25)}
@@ -200,13 +202,22 @@ html .case-v2 .case-image.case-image--frame>img{
   height:28px;border-bottom:1px solid rgba(0,0,0,.07);
   background:radial-gradient(circle 4.5px at 18px 14px,#d0cdc6 96%,transparent),radial-gradient(circle 4.5px at 34px 14px,#d0cdc6 96%,transparent),radial-gradient(circle 4.5px at 50px 14px,#d0cdc6 96%,transparent),#efeeea}
 .case-v2 .case-image--frame .case-image__container--contained::before{top:38px}
-html .case-v2 .case-image.case-image--phone>img{
+html .case-v2 .case-image.case-image--phone>img,
+html .case-v2 .case-image.case-image--phone>.case-image__container>img{
   display:block;width:100%;max-width:340px;height:auto;margin-inline:auto;box-sizing:border-box;padding:8px;border-radius:34px;background:#14110d;
   box-shadow:0 0 0 1.5px #3a3631 inset,0 28px 44px -20px rgba(20,16,10,.5),0 10px 18px -10px rgba(20,16,10,.35)}
 .case-v2 .case-image--phone .case-image__container--contained{
   max-width:320px;margin-inline:auto;padding:9px;border-radius:36px;background:#14110d;overflow:hidden;
   box-shadow:0 0 0 1.5px #3a3631 inset,0 28px 44px -20px rgba(20,16,10,.5),0 10px 18px -10px rgba(20,16,10,.35)}
 .case-v2 .case-image--phone .case-image__container--contained::after{display:none}
+/* main.js wraps a captioned image in a span (the lightbox button): it must not clip the frame's shadow,
+   and the expand mark stays on the screen, under the browser bar or inside the bezel */
+.case-v2 .case-image--frame>.case-image__container:not(.case-image__container--contained),
+.case-v2 .case-image--phone>.case-image__container:not(.case-image__container--contained){overflow:visible;background:none}
+.case-v2 .case-image--frame>.case-image__container:not(.case-image__container--contained){border-radius:12px}
+.case-v2 .case-image--frame>.case-image__container:not(.case-image__container--contained)::before{top:38px}
+.case-v2 .case-image--phone>.case-image__container:not(.case-image__container--contained){width:100%;max-width:340px;margin-inline:auto;border-radius:34px}
+.case-v2 .case-image--phone>.case-image__container:not(.case-image__container--contained)::before{top:20px;right:20px}
 .case-v2 .case-image--phone .case-image__container--contained img{border-radius:27px}
 html{background:var(--jdc-ink)}
 

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-theme="light" lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Zh1N8zIVPXb9TEA6ByQbiIdIGAmq9WxnXcTI+PkD/jA=' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VORTxTYJZJicydBk3OJQUwPnLkdvIfH2QFflBW/Iis8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Solving AI — First, prove it: a validation culture for AI products · Case Study | Juan David Colorado</title>
   <meta name="description" content="Hired to redesign an AI product, I built the measurement system first. How a refused quick redesign became a validation culture, a design system, and a faster team.">
@@ -33,15 +33,14 @@
   <!-- Fonts: self-hosted variable subsets (no third-party, no render-blocking CSS) -->
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-  <!-- Theme: set data-theme before CSS to avoid a flash -->
-  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/styles.css?v=20261214b">
-  <link rel="stylesheet" href="css/case-v2.css?v=17">
-  <script src="js/main.js?v=20261214" defer></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261223">
+  <link rel="stylesheet" href="css/case-v2.css?v=21">
+  <link rel="stylesheet" href="css/motion-case.css?v=18">
+  <script src="js/main.js?v=20261223" defer></script>
 </head>
 <body class="loading case-v2">
   <noscript><style>body.loading{opacity:1!important}.fade-in,.fade-in-stagger>*{opacity:1!important;transform:none!important}</style></noscript>
@@ -71,6 +70,9 @@
       </ul>
     </div>
   </nav>
+  <nav class="dock" aria-label="Case navigation">
+    <a href="index.html#case-solving-ai"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="dock__long">All</span> work</span></a><a href="case-nvidia.html"><span>Next<span class="dock__long"> case</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </nav>
 
   <!-- Main Content -->
   <main id="main">
@@ -78,7 +80,7 @@
     <article>
     <section id="case-solving-ai" class="case-hero">
       <div class="case-hero__inner" data-spec="story first: the costly decision leads, process follows">
-        <a href="index.html#work" class="case-hero__back">&larr; Back to all work</a>
+        <a href="index.html#case-solving-ai" class="case-hero__back">&larr; Back to all work</a>
         <img src="assets/solving-ai/Logo.svg" alt="Solving AI" class="case-hero__logo" width="147" height="38" decoding="async">
         <p class="case-hero__company">Solving AI &middot; Jun 2024 &ndash; Jun 2025</p>
         <h1 class="case-hero__title">First, prove it: a validation culture for AI products</h1>
@@ -102,11 +104,18 @@
             <span class="case-meta__value">Figma, Maze, Axe DevTools</span>
           </div>
         </div>
+      </div>
+      <div class="stage" style="--tint:#E9A23B;--ar:2400/1350;--k:0.5625">
+        <div class="stage__pin"><div class="stage__set">
+          <img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
         <div class="case-hero__cover">
           <picture>
             <img src="assets/mocks/solvingai-hero.webp" alt="Solving AI workflow builder shown on a laptop" width="2400" height="1350" loading="eager" decoding="async">
           </picture>
         </div>
+          <img class="stage__mirror" src="assets/mocks/solvingai-hero.webp" alt="" width="2400" height="1350" decoding="async">
+          <img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async">
+        </div></div>
       </div>
     </section>
 
@@ -169,7 +178,7 @@
     <!-- Challenge -->
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Everyone wanted the redesign to start on Monday.</h2>
+        <h2 class="case-section__heading" id="everyone-wanted-the-redesign-to-start">Everyone wanted the redesign to start on Monday.</h2>
         <p class="case-section__text">Solving AI was building intelligent automation tools for technical and non-technical users alike. People were abandoning multi-step AI workflows mid-process, the team could feel it, and the cure had been chosen before I arrived: a redesign, as soon as possible.</p>
         <p class="case-section__text">But two problems were tangled together. <strong>Comprehension was failing:</strong> users could not tell what the AI was doing, what it needed, or how to read its results. And <strong>decisions had no evidence:</strong> every fix was argued from opinion, because nothing was measured. A redesign would treat the first problem while leaving the machine that produced it untouched.</p>
         <p class="case-section__text">So I made the call I would spend weeks defending: no screens yet.</p>
@@ -179,7 +188,7 @@
     <!-- Discovery -->
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">The costly decision: weeks of work with zero screens to show.</h2>
+        <h2 class="case-section__heading" id="the-costly-decision-weeks-of-work">The costly decision: weeks of work with zero screens to show.</h2>
         <p class="case-section__text">My first deliverable was research infrastructure. I set up Maze prototype testing and ran a baseline before touching the interface, so that every future design argument could be settled with behavior instead of seniority. The baseline was unambiguous: only 2 of the 10 participants could tell what to do when they landed on the node-based canvas where models are wired together.</p>
         <p class="case-section__text">It cost what these decisions always cost: progress reviews with nothing visual to show, and a roadmap that looked stalled from the outside. I defended it with one argument: without a baseline, we would ship a prettier product and never know whether it was a better one.</p>
         <p class="case-section__text">In parallel, I audited accessibility across the product, focusing on data visualization and error communication, and prioritized the findings by user impact.</p>
@@ -199,7 +208,7 @@
     <!-- Design Decisions -->
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">The data pointed where opinion hadn’t.</h2>
+        <h2 class="case-section__heading" id="the-data-pointed-where-opinion-hadn">The data pointed where opinion hadn’t.</h2>
         <p class="case-section__text">Task analysis and session data located the real failure points: <strong>configuration</strong> and <strong>results interpretation</strong>. Together with the first arrival on the canvas, where only 2 of 10 participants knew what to do, that gave the redesign a target: onboarding and tool selection first, then configuration and results.</p>
         <p class="case-section__text"><strong>Progressive disclosure for AI configuration.</strong> I restructured the configuration flow so that basic settings were front and center, while advanced parameters were accessible but not overwhelming. This reduced cognitive load for new users while preserving flexibility for power users.</p>
         <p class="case-section__text"><strong>Transparent AI feedback.</strong> Instead of treating AI processing as a black box, I designed inline progress indicators, confidence scores, and natural-language explanations of what the AI was doing at each step. Users could see what the AI recommended and <em>why</em>.</p>
@@ -220,7 +229,7 @@
     <!-- Design System -->
     <div class="case-section section--alt">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">A design system built to scale.</h2>
+        <h2 class="case-section__heading" id="a-design-system-built-to-scale">A design system built to scale.</h2>
         <p class="case-section__text">I architected a scalable Figma design system built on three pillars:</p>
         <p class="case-section__text"><strong>Figma Variables:</strong> design tokens for color, spacing, typography, and elevation, enabling theme switching and systematic updates across the entire product.</p>
         <p class="case-section__text"><strong>Auto Layout architecture:</strong> every component built with responsive Auto Layout, ensuring consistent behavior across breakpoints without manual adjustment.</p>
@@ -258,7 +267,7 @@
     <!-- Team Recommendations -->
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">What the team says.</h2>
+        <h2 class="case-section__heading" id="what-the-team-says">What the team says.</h2>
         <div class="case-recommendations">
           <div class="case-recommendation">
             <blockquote class="case-recommendation__quote">&ldquo;Juan took full ownership of the design architecture, from wireframes to final UI, and always approached problems with a user-first mindset that really elevated our products. He wasn't just sending over designs &mdash; he was actively involved in shaping the product, open to feedback, and always ready to iterate. If you're looking for a UI/UX designer who can think strategically, design beautifully, and work seamlessly with developers, Juan's your guy.&rdquo;</blockquote>
@@ -284,18 +293,19 @@
     <!-- Reflection -->
     <div class="case-section">
       <div class="case-section__inner">
-        <h2 class="case-section__heading">Reflection.</h2>
+        <h2 class="case-section__heading" id="reflection">Reflection.</h2>
         <p class="case-section__text">If I did it again, I would pair the Maze tests with production funnel instrumentation, so the before and after could be checked against real usage at scale.</p>
         <p class="case-section__text">This project shaped how I approach design: every screen is a hypothesis to be validated.</p>
       </div>
     </div>
 
-    <a href="case-nvidia.html" class="next-project">
-      <div>
+    <a href="case-nvidia.html" class="next-project" style="--tint:#8FAE4A">
+        <div class="next-project__copy">
         <p class="next-project__label">Next case study</p>
         <p class="next-project__title">NVIDIA: redesigning decision-making for a global supply chain &rarr;</p>
       </div>
-    </a>
+        <div class="next-stage" aria-hidden="true"><img class="stage__br stage__br--l" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"><img class="next-stage__cover" src="assets/mocks/nvidia-redacted.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><img class="stage__br stage__br--r" src="assets/brand/stage-bracket.webp" alt="" width="640" height="1800" decoding="async" loading="lazy"></div>
+      </a>
     </article>
 
   </main>
@@ -329,5 +339,6 @@
     <button class="lightbox__close" aria-label="Close">&times;</button>
   </div>
 
+  <script src="js/dock.js?v=7" defer></script>
 </body>
 </html>

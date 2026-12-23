@@ -27,11 +27,11 @@
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/favicon-180-apple-touch.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" href="assets/mocks/hero-reel-poster.webp" as="image" type="image/webp" fetchpriority="high">
   <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/jdc-tokens.css?v=1">
   <link rel="stylesheet" href="css/jdc-brackets.css?v=1">
-  <link rel="stylesheet" href="css/preview.css?v=30">
+  <link rel="stylesheet" href="css/preview.css?v=33">
+  <link rel="stylesheet" href="css/motion.css?v=21">
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -60,7 +60,7 @@
       </span>
     </a>
     <nav aria-label="Primary navigation">
-      <a href="#work" aria-current="true">Work</a>
+      <a href="#work" aria-current="true">Work</a><a class="nav-ds" href="#design-systems">Design systems</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
       <a href="assets/Juan_David_Colorado_CV.pdf?v=16" target="_blank" rel="noopener noreferrer">Resume ↗</a>
@@ -82,14 +82,22 @@
         <p class="hero__avail">Based in Medellín, Colombia (UTC-5), working US hours.</p>
       </div>
 
-      <div class="hero__stage" aria-label="Selected product artifact: HaloPT">
-        <a class="stage-card stage-card--composed" href="case-halopt.html" aria-label="HaloPT case study. Silent reel of the live halopt.com site scrolling.">
-          <video class="hero-reel" autoplay muted loop playsinline preload="auto" poster="assets/mocks/hero-reel-poster.webp" width="1600" height="1200" aria-hidden="true" tabindex="-1">
-            <source src="assets/mocks/hero-reel.webm" type="video/webm">
-            <source src="assets/mocks/hero-reel.mp4" type="video/mp4">
-          </video>
-          <img class="hero-reel__still" src="assets/mocks/hero-reel-poster.webp" alt="HaloPT product: the clinic desk board in a browser window" width="1600" height="1200" decoding="async">
-        </a>
+      <div class="pulse" aria-hidden="true">
+        <div class="pulse__cam">
+          <img class="pulse__off" src="assets/brand/table-off-3072.webp" srcset="assets/brand/table-off-1600.webp 1600w, assets/brand/table-off-3072.webp 3072w" sizes="(max-width:680px) 1400px, 3000px" alt="" width="3072" height="1024" decoding="async">
+          <img class="pulse__line" src="assets/brand/table-on-3072.webp" srcset="assets/brand/table-on-1600.webp 1600w, assets/brand/table-on-3072.webp 3072w" sizes="(max-width:680px) 1400px, 3000px" alt="" width="3072" height="1024" decoding="async">
+          <div class="pulse__object"><img src="assets/brand/holder-off-1536.webp" srcset="assets/brand/holder-off-900.webp 900w, assets/brand/holder-off-1536.webp 1536w" sizes="(max-width:680px) 294px, 660px" alt="" width="1536" height="1280" decoding="async"></div>
+          <div class="pulse__object pulse__ember"><img src="assets/brand/holder-ember-1536.webp" srcset="assets/brand/holder-ember-900.webp 900w, assets/brand/holder-ember-1536.webp 1536w" sizes="(max-width:680px) 294px, 660px" alt="" width="1536" height="1280" decoding="async"></div>
+          <div class="pulse__object pulse__lit"><img src="assets/brand/holder-on-1536.webp" srcset="assets/brand/holder-on-900.webp 900w, assets/brand/holder-on-1536.webp 1536w" sizes="(max-width:680px) 294px, 660px" alt="" width="1536" height="1280" decoding="async" fetchpriority="high">
+            <svg viewBox="0 -256 1536 1280" fill="none"><g fill="#8FAF72"><circle cx="500" cy="384" r="42"/><rect x="566" y="358" width="250" height="18" rx="9"/><rect x="566" y="392" width="160" height="14" rx="7" opacity=".55"/><rect x="882" y="622" width="206" height="54" rx="27"/><rect x="458" y="640" width="190" height="16" rx="8" opacity=".55"/></g>
+            <path class="ui__area" d="M458 566C510 540 540 500 592 506S664 548 714 536 800 452 858 456 930 506 976 494 1046 424 1080 404V588H458Z" fill="#8FAF72" fill-opacity=".2"/>
+            <path class="ui__chart" pathLength="100" d="M458 566C510 540 540 500 592 506S664 548 714 536 800 452 858 456 930 506 976 494 1046 424 1080 404" stroke="#7B9F5E" stroke-width="10" stroke-linecap="round"/><circle class="ui__dot" cx="1080" cy="404" r="15" fill="#C23E22"/></svg></div>
+          <svg class="pulse__draw" viewBox="0 0 3072 1024" fill="none">
+            <defs><path id="beat" pathLength="1000" d="M0 676H1750C1840 676 1874 674 1898 660C1914 650 1919 634 1929 634C1940 634 1940 657 1950 657C1963 657 1964 546 1975 546C1987 546 1988 693 1999 693C2009 693 2009 632 2023 632C2041 632 2036 672 2110 672H2203"/></defs>
+            <g transform="translate(-70 0)" stroke-linejoin="round"><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="64" stroke-opacity="0.006"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="60" stroke-opacity="0.0076"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="56" stroke-opacity="0.0092"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="52" stroke-opacity="0.0108"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="48" stroke-opacity="0.0124"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="44" stroke-opacity="0.014"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="40" stroke-opacity="0.0156"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="36" stroke-opacity="0.0172"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="32" stroke-opacity="0.0188"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="28" stroke-opacity="0.0204"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="24" stroke-opacity="0.022"/><use href="#beat" class="beat__ink" stroke="#E8641E" stroke-width="20" stroke-opacity="0.0236"/><use href="#beat" class="beat__ink" stroke="#F07A28" stroke-width="16" stroke-opacity="0.07"/><use href="#beat" class="beat__ink" stroke="#F58A35" stroke-width="12.5" stroke-opacity="0.14"/><use href="#beat" class="beat__ink" stroke="#F9A44E" stroke-width="9.5" stroke-opacity="0.3"/><use href="#beat" class="beat__ink" stroke="#FFBE6A" stroke-width="6.6" stroke-opacity="0.85"/><use href="#beat" class="beat__ink" stroke="#FFE9BF" stroke-width="3.4" stroke-opacity="1"/>
+            <g class="beat__tip"><g stroke="#F0953A"><use href="#beat" stroke-width="160" stroke-opacity="0.002"/><use href="#beat" stroke-width="154" stroke-opacity="0.001"/><use href="#beat" stroke-width="149" stroke-opacity="0.002"/><use href="#beat" stroke-width="143" stroke-opacity="0.002"/><use href="#beat" stroke-width="138" stroke-opacity="0.003"/><use href="#beat" stroke-width="132" stroke-opacity="0.004"/><use href="#beat" stroke-width="126" stroke-opacity="0.005"/><use href="#beat" stroke-width="121" stroke-opacity="0.007"/><use href="#beat" stroke-width="115" stroke-opacity="0.009"/><use href="#beat" stroke-width="110" stroke-opacity="0.011"/><use href="#beat" stroke-width="104" stroke-opacity="0.014"/><use href="#beat" stroke-width="98" stroke-opacity="0.018"/><use href="#beat" stroke-width="93" stroke-opacity="0.021"/><use href="#beat" stroke-width="87" stroke-opacity="0.026"/><use href="#beat" stroke-width="82" stroke-opacity="0.031"/><use href="#beat" stroke-width="76" stroke-opacity="0.036"/><use href="#beat" stroke-width="70" stroke-opacity="0.042"/><use href="#beat" stroke-width="65" stroke-opacity="0.048"/><use href="#beat" stroke-width="59" stroke-opacity="0.054"/><use href="#beat" stroke-width="54" stroke-opacity="0.060"/><use href="#beat" stroke-width="48" stroke-opacity="0.065"/><use href="#beat" stroke-width="42" stroke-opacity="0.070"/><use href="#beat" stroke-width="37" stroke-opacity="0.073"/><use href="#beat" stroke-width="31" stroke-opacity="0.074"/><use href="#beat" stroke-width="26" stroke-opacity="0.072"/><use href="#beat" stroke-width="20" stroke-opacity="0.066"/></g><use href="#beat" stroke="#FFF6E2" stroke-width="11"/></g></g>
+          </svg>
+        </div>
       </div>
     </section>
 
@@ -100,7 +108,8 @@
         <p>Each case opens with a one-minute summary: the problem, my role, the key decision, what shipped and what the evidence shows. Open any of them for the full decision trail.</p>
       </header>
 
-      <article class="project project--light">
+      <div class="show" id="show"><div class="show__pin">
+      <article id="case-universal-login" style="--tint:#D4523B" class="project project--light">
         <span class="project__index" aria-hidden="true"><span class="jdc-br">Case 01</span></span>
         <a class="project__visual" href="case-universal-login.html">
           <img src="assets/mocks/universal-login-hero.webp" alt="Symplast Universal Login: the final desktop sign-in and the mobile upgrade-your-sign-in screen" width="2400" height="1350" loading="lazy" decoding="async">
@@ -118,7 +127,7 @@
         </div>
       </article>
 
-      <article class="project project--green">
+      <article id="case-symplast" style="--tint:#E0674A" class="project project--green">
         <span class="project__index" aria-hidden="true"><span class="jdc-br">Case 02</span></span>
         <a class="project__visual" href="case-symplast.html">
           <img src="assets/mocks/symplast-hero.webp" alt="Symplast design system: component board, assembled sign-in and the same components in the new and legacy brands" width="2400" height="1350" loading="lazy" decoding="async">
@@ -136,7 +145,7 @@
         </div>
       </article>
 
-      <article class="project project--light">
+      <article id="case-ai-recorder" style="--tint:#F2A245" class="project project--light">
         <span class="project__index" aria-hidden="true"><span class="jdc-br">Case 03</span></span>
         <a class="project__visual" href="case-ai-recorder.html">
           <img src="assets/mocks/ai-recorder-hero.webp" alt="Symplast AI Assistant: the recording state on a laptop and the floating mic and waveform indicator on a phone" width="2400" height="1350" loading="lazy" decoding="async">
@@ -154,7 +163,7 @@
         </div>
       </article>
 
-      <article class="project project--dark">
+      <article id="case-halopt" style="--tint:#6FA98B" class="project project--dark">
         <span class="project__index" aria-hidden="true"><span class="jdc-br">Case 04</span></span>
         <a class="project__visual" href="case-halopt.html">
           <img src="assets/mocks/halopt-hero.webp" alt="HaloPT clinic desk on a laptop and the patient app on two phones" width="2400" height="1350" loading="lazy" decoding="async">
@@ -172,7 +181,7 @@
         </div>
       </article>
 
-      <article class="project project--light">
+      <article id="case-solving-ai" style="--tint:#E9A23B" class="project project--light">
         <span class="project__index" aria-hidden="true"><span class="jdc-br">Case 05</span></span>
         <a class="project__visual" href="case-solving-ai.html">
           <img src="assets/mocks/solvingai-hero.webp" alt="Solving AI workflow builder on a laptop" width="2400" height="1350" loading="lazy" decoding="async">
@@ -189,7 +198,7 @@
         </div>
       </article>
 
-      <article class="project project--dark">
+      <article id="case-nvidia" style="--tint:#8FAE4A" class="project project--dark">
         <span class="project__index" aria-hidden="true"><span class="jdc-br">Case 06</span></span>
         <a class="project__visual" href="case-nvidia.html">
           <img src="assets/mocks/nvidia-redacted.webp" alt="Redacted recreation of the NVIDIA supply-chain assistant" width="2400" height="1350" loading="lazy" decoding="async">
@@ -205,7 +214,33 @@
           <a class="text-link project__open" href="case-nvidia.html">Open case study <span>↗</span></a>
         </div>
       </article>
+      </div></div>
 
+    </section>
+
+    <section class="scan" id="design-systems" aria-labelledby="scan-title">
+      <div class="scan__pin">
+        <div class="scan__copy">
+          <p class="eyebrow">Design systems</p>
+          <h2 id="scan-title">An agent reads what you <span class="jdc-br">wrote</span></h2>
+          <p class="scan__lede">Not what you meant. So my tokens carry their reason along with their value, and the person, the engineer and the agent all work from the same file.</p>
+          <a class="text-link" href="ds-halopt.html">Explore a system I built <span>↗</span></a>
+        </div>
+        <div class="scan__stage" aria-hidden="true">
+          <div class="scan__in">
+            <div class="scan__ui">
+              <div class="scan__card scan__card--a"><b>File this note?</b><p>Signing locks it.<br>Add an addendum later.</p><i>Sign and file</i></div>
+              <div class="scan__card scan__card--b"><strong>Right knee</strong><p>Visit 5 of 18</p><i>Signed</i></div>
+            </div>
+            <div class="scan__code"><div class="scan__card scan__card--a"></div><div class="scan__card scan__card--b"></div></div>
+            <div class="scan__chips">
+              <div class="scan__card scan__card--a"><span class="c1" style="--at:.85;--z:70;--c:#16100D">ink</span><span class="c2" style="--at:.75;--z:130;--c:#37312E">ink-2</span><span class="c3" style="--at:.38;--z:190;--c:#3D765C">sage</span></div>
+              <div class="scan__card scan__card--b"><span class="c5" style="--at:.69;--z:110;--c:#074F35">sage-deep<em>"Locked / signed accent"</em></span></div>
+            </div>
+            <div class="scan__beam"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="more" id="more">
@@ -214,19 +249,19 @@
         <h2>More work</h2>
       </header>
       <div class="more-grid">
-        <a class="more-card more-card--wide" href="case-pd-design-team.html">
+        <a id="case-pd-design-team" class="more-card more-card--wide" href="case-pd-design-team.html">
           <span class="more-card__image"><img src="assets/pd-design-team/cover.webp" alt="pd-design-team: a lead skill routing work to design specialists" width="1600" height="800" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Open source · AI agent skills</span>
           <strong>pd-design-team: a product-design team for AI agents</strong>
           <span class="more-card__copy">Specialist skills for research, flows, UI, writing, design systems and QA that AI coding agents can run.</span>
         </a>
-        <a class="more-card" href="case-bucket.html">
+        <a id="case-bucket" class="more-card" href="case-bucket.html">
           <span class="more-card__image"><img src="assets/mocks/bucket-hero.webp" alt="Bucket.io funnel builder mockup" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Ideaware · Client: Bucket.io</span>
           <strong>AI configuration turned into a guided funnel</strong>
           <span class="more-card__copy">Journey, four-step flow, two directions and a component library.</span>
         </a>
-        <a class="more-card" href="case-yma.html">
+        <a id="case-yma" class="more-card" href="case-yma.html">
           <span class="more-card__image"><img src="assets/mocks/yma-hero.webp" alt="YMA scoring product on tablet and phone" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">CodeBranch · YMA / Smartel</span>
           <strong>A scoring product across mobile, tablet and desktop</strong>
@@ -241,19 +276,19 @@
         <h2>Identity systems,<br>taken into code.</h2>
       </header>
       <div class="more-grid more-grid--three">
-        <a class="more-card more-card--bruja" href="case-bruja.html">
+        <a id="case-bruja" class="more-card more-card--bruja" href="case-bruja.html">
           <span class="more-card__image"><img src="assets/mocks/bruja-hero.webp" alt="Bruja Mística knot logo, manual spreads and label proposals" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Brand identity · Bruja Mística</span>
           <strong>A knot drawn to hold together, from logo to label</strong>
           <span class="more-card__copy">Ten knot routes narrowed to one logo, tested down to 24 px, then applied to a ten-spread manual, web designs, labels and a reseller sheet.</span>
         </a>
-        <a class="more-card" href="case-arquimadera.html">
+        <a id="case-arquimadera" class="more-card" href="case-arquimadera.html">
           <span class="more-card__image"><img src="assets/mocks/arquimadera-hero.webp" alt="Arquimadera interiors studio website on desktop and phone" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Live site · Design system + SEO</span>
           <strong>Designed to be found, built to show the work</strong>
           <span class="more-card__copy">A print-inspired design system and fast static site; Lighthouse scored 96 mobile and 100 desktop on 14 Dec 2026, with early search results.</span>
         </a>
-        <a class="more-card" href="case-recruiting-concierges.html">
+        <a id="case-recruiting-concierges" class="more-card" href="case-recruiting-concierges.html">
           <span class="more-card__image"><img src="assets/mocks/rc-hero.webp" alt="Recruiting Concierges identity v2 and Ember landing page proposals" width="2400" height="1350" loading="lazy" decoding="async"></span>
           <span class="more-card__meta">Brand identity v2 · Landing proposals</span>
           <strong>Identity and landing pages for Recruiting Concierges</strong>
@@ -326,7 +361,7 @@
       </ol>
     </section>
 
-    <section class="writing" aria-labelledby="writing-title">
+    <section class="writing" id="writing" aria-labelledby="writing-title">
       <a class="writing-card" href="note-first-prove-it.html">
         <div>
           <p class="writing-card__meta">Working principle · 4 min read</p>
@@ -340,6 +375,10 @@
     </section>
 
     <section class="contact" id="contact">
+      <div class="dawn" aria-hidden="true">
+        <img class="dawn__off" src="assets/brand/dawn-off.webp" alt="" width="1486" height="1301" loading="lazy" decoding="async">
+        <img class="dawn__on" src="assets/brand/dawn-on.webp" alt="" width="1486" height="1301" loading="lazy" decoding="async">
+      </div>
       <span class="contact__brand" aria-label="Juan Colorado">JUAN COLORADO</span>
       <p class="eyebrow">Available now</p>
       <h2>Looking for a senior<br>product designer?</h2>
@@ -357,7 +396,8 @@
       <a class="footer-social" href="https://github.com/JuanColoradoV" target="_blank" rel="noopener noreferrer" aria-label="Juan Colorado on GitHub"><img src="assets/brand/github-mark.svg" alt="" width="24" height="24"><span>GitHub</span></a>
     </div>
   </footer>
-  <script src="js/hero-reel.js" defer></script>
-  <script src="js/nav-spy.js" defer></script>
+  <script src="js/nav-spy.js?v=2" defer></script>
+  <script src="js/scan.js?v=2" defer></script>
+  <script src="js/show.js?v=8" defer></script>
 </body>
 </html>
