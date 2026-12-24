@@ -1,0 +1,32 @@
+/* Same brief, twelve years later: a poster that builds itself. u = one art pixel. */
+.case-v2 .ev-hero{display:flow-root;padding-bottom:clamp(2rem,4vw,3.5rem)}
+.ev{--u:calc(100cqw/1750);--ax:750;--ay:-368;--W:1750;--H:1125;container-type:inline-size;position:relative;width:min(100%,1320px);aspect-ratio:1750/1125;margin:clamp(2rem,4vw,3.5rem) auto 0;overflow:hidden;background:#0026D0;isolation:isolate}
+.ev>*{position:absolute}
+.ev__wall{left:0;width:100%;top:calc(var(--ay)*var(--u2));height:calc(1536*var(--u2));background:url(../assets/evolution/wall.png) 0 0/100% 100%}
+.ev__in{inset:0;--u2:calc(100cqw/1750)}
+.ev__in>*{position:absolute}
+.ev__glow{left:calc(var(--ax)*var(--u2));top:calc(var(--ay)*var(--u2));width:calc(1024*var(--u2));height:calc(1536*var(--u2));background:url(../assets/evolution/tower.webp) 0 0/100% 100%;-webkit-mask:linear-gradient(90deg,transparent,#000 18%);mask:linear-gradient(90deg,transparent,#000 18%)}
+/* While building, this layer only shows the floor light; the cut-out pieces complete the picture. */
+.ev__glow.ev__floor{-webkit-mask:linear-gradient(transparent 88%,#000 95%),linear-gradient(90deg,transparent,#000 18%);-webkit-mask-composite:source-in;mask:linear-gradient(transparent 88%,#000 95%) intersect,linear-gradient(90deg,transparent,#000 18%)}
+.ev__p{left:calc((var(--ax) + var(--x))*var(--u2));top:calc((var(--ay) + var(--y))*var(--u2));width:calc(var(--w)*var(--u2));height:auto;max-width:none}
+.ev__l{left:calc(var(--x)*var(--u2));top:calc(var(--y)*var(--u2));width:calc(var(--w)*var(--u2));height:auto;max-width:none;transform:rotate(var(--r))}
+.ev__in canvas{inset:0;width:100%;height:100%}.ev__dim{inset:0;background:#07083a;opacity:0}
+.ev-live .ev .ev__p,.ev-live .ev .ev__l{will-change:transform}
+.ev__ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:1.25rem 0 0}
+.ev__ctl button{min-height:44px;padding:0 1.25rem;border:1px solid currentColor;border-radius:999px;background:none;color:#F4EFE6;font:500 1rem/1 var(--jdc-sans);cursor:pointer}
+.ev__ctl button:hover{background:#F4EFE6;color:#17140F}.ev__ctl button:focus-visible{outline:3px solid #E9A23B;outline-offset:3px}
+html:not(.ev-live) .ev__ctl{display:none}
+.ev-pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,4vw,4rem);max-width:980px;margin:0 auto;padding:clamp(3rem,6vw,6rem) 24px}
+.ev-pair figure,.ev-ways figure{margin:0}.ev-pair img{display:block;width:100%;height:auto;aspect-ratio:1/2;object-fit:cover}
+.ev-pair figcaption{margin-top:1rem;color:var(--case-ink);font-size:clamp(1.25rem,2vw,1.6rem);font-weight:600;letter-spacing:-.02em}
+.ev-say{position:relative;overflow:hidden;isolation:isolate;padding:clamp(5rem,12vw,11rem) 24px;background:#1A1AA8;color:#FFF3DC}
+.ev-say::before{content:"";position:absolute;inset:-35%;z-index:-1;background:radial-gradient(60% 120% at 12% 10%,#A3148F 0,transparent 70%),radial-gradient(55% 130% at 88% 100%,#8A2BE8 0,transparent 70%),radial-gradient(40% 90% at 60% 0%,#2F3BFF 0,transparent 75%),#1A1AA8;animation:ev-drift 9s ease-in-out infinite alternate}
+@keyframes ev-drift{from{transform:translate3d(-9%,-6%,0) rotate(-4deg)}to{transform:translate3d(9%,7%,0) rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){.ev-say::before{animation:none}}
+.ev-say p{max-width:1180px;margin:0 auto;font-size:clamp(2.75rem,8.4vw,7.5rem);font-weight:600;line-height:1;letter-spacing:-.05em;text-wrap:balance}
+.ev-ways{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.25rem,2.5vw,2.25rem);max-width:1180px;margin:0 auto;padding:0 24px clamp(4rem,7vw,7rem)}
+.ev-ways img{display:block;width:100%;height:auto}.ev-ways .is-pick img{outline:4px solid #C23E22;outline-offset:6px}
+.ev-ways strong{display:block;margin-top:1.5rem;color:var(--case-ink);font-size:1.35rem;letter-spacing:-.02em}.ev-ways figcaption span{display:block;margin-top:.4rem;color:#4A4339;font-size:1.0625rem;line-height:1.55}
+html[data-theme="dark"] .ev-ways figcaption span{color:#B8AFA2}
+@media(max-width:700px){.ev{aspect-ratio:1024/1900;--W:1024;--H:1900;--ax:0;--ay:364}.ev__in{--u2:calc(100cqw/1024)}.ev__glow.ev__floor{-webkit-mask:linear-gradient(transparent 88%,#000 95%);mask:linear-gradient(transparent 88%,#000 95%)}.ev .ev__l{left:calc(var(--mx)*var(--u2));top:calc(var(--my)*var(--u2));width:calc(var(--mw)*var(--u2))}.ev-ways{grid-template-columns:1fr;max-width:420px}}
+@media print{.ev__ctl{display:none}}
