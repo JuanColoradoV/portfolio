@@ -12,7 +12,7 @@
 .ev__l{left:calc(var(--x)*var(--u2));top:calc(var(--y)*var(--u2));width:calc(var(--w)*var(--u2));height:auto;max-width:none;transform:rotate(var(--r))}
 .ev__in canvas{inset:0;width:100%;height:100%}.ev__dim{inset:0;background:#07083a;opacity:0}
 .ev-live .ev .ev__p,.ev-live .ev .ev__l{will-change:transform}
-.ev__ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:1.25rem 0 0}
+.ev__ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:clamp(1.5rem,2.5vw,2.25rem) 0;padding-bottom:clamp(1rem,2vw,1.75rem)}
 .ev__ctl button{min-height:44px;padding:0 1.25rem;border:1px solid currentColor;border-radius:999px;background:none;color:#F4EFE6;font:500 1rem/1 var(--jdc-sans);cursor:pointer}
 .ev__ctl button:hover{background:#F4EFE6;color:#17140F}.ev__ctl button:focus-visible{outline:3px solid #E9A23B;outline-offset:3px}
 html:not(.ev-live) .ev__ctl{display:none}
